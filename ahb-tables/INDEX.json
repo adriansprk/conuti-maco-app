@@ -8229,22 +8229,6 @@
         "lines_count": 42
       },
       {
-        "pruefidentifikator": "17111",
-        "description": "Bestellanforderung Änderung Prognosegrundlage/ Gerätekonfiguration",
-        "direction": "LF → NB",
-        "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 55
-      },
-      {
-        "pruefidentifikator": "17112",
-        "description": "Bestellanforderung Änderung Gerätekonfiguration",
-        "direction": "NB → MSB",
-        "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 53
-      },
-      {
         "pruefidentifikator": "17113",
         "description": "Reklamation von Werten",
         "direction": "LF → MSB (Strom), NB → MSB (Strom), ÜNB → MSB (Strom), MSB → MSB (Strom)",
@@ -8315,22 +8299,6 @@
         "versionsnummer": "1.1b",
         "veroeffentlichungsdatum": "2026-06-29",
         "lines_count": 62
-      },
-      {
-        "pruefidentifikator": "17124",
-        "description": "Weiterleitung/Bestellung Änderung Zählzeitdefinition",
-        "direction": "NB → MSB",
-        "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 47
-      },
-      {
-        "pruefidentifikator": "17125",
-        "description": "Bestellung Konfigurationsänderung aufgrund Änderung Zählzeitdefinition",
-        "direction": "MSB → MSB",
-        "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 44
       },
       {
         "pruefidentifikator": "17126",
@@ -12953,14 +12921,6 @@
         "versionsnummer": "1.1a",
         "veroeffentlichungsdatum": "2025-10-01",
         "lines_count": 66
-      },
-      "FV2610": {
-        "pruefidentifikator": "17111",
-        "description": "Bestellanforderung Änderung Prognosegrundlage/ Gerätekonfiguration",
-        "direction": "LF → NB",
-        "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 55
       }
     },
     "17112": {
@@ -12979,14 +12939,6 @@
         "versionsnummer": "1.1a",
         "veroeffentlichungsdatum": "2025-10-01",
         "lines_count": 86
-      },
-      "FV2610": {
-        "pruefidentifikator": "17112",
-        "description": "Bestellanforderung Änderung Gerätekonfiguration",
-        "direction": "NB → MSB",
-        "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 53
       }
     },
     "17113": {
@@ -13257,14 +13209,6 @@
         "versionsnummer": "1.1a",
         "veroeffentlichungsdatum": "2025-10-01",
         "lines_count": 58
-      },
-      "FV2610": {
-        "pruefidentifikator": "17124",
-        "description": "Weiterleitung/Bestellung Änderung Zählzeitdefinition",
-        "direction": "NB → MSB",
-        "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 47
       }
     },
     "17125": {
@@ -13283,14 +13227,6 @@
         "versionsnummer": "1.1a",
         "veroeffentlichungsdatum": "2025-10-01",
         "lines_count": 55
-      },
-      "FV2610": {
-        "pruefidentifikator": "17125",
-        "description": "Bestellung Konfigurationsänderung aufgrund Änderung Zählzeitdefinition",
-        "direction": "MSB → MSB",
-        "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 44
       }
     },
     "17126": {

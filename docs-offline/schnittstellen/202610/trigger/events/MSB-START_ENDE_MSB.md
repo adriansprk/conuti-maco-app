@@ -47,10 +47,11 @@ Das Ereignis löst die Nachricht aus. Der Marktpartner antwortet mit einer der g
 | [55051](/schnittstellen/202610/pruefi/UTILMD/PI_55051) | [55052](/schnittstellen/202610/pruefi/UTILMD/PI_55052), [55053](/schnittstellen/202610/pruefi/UTILMD/PI_55053) | `POST /updateProcessData` |
 | `44051` | — | — |
 
-Dieses Ereignis löst einen Schritt in dieser Rollensicht aus:
+Dieses Ereignis löst Schritte in diesen Rollensichten aus:
 
 | Prozess | Beteiligter | Regelwerk | Sparte |
 |---|---|---|---|
+| [Ende Messstellenbetrieb vom MSB an NB](/prozessdoku/202610/MSB--MSBA/awh-wim-gas-2-0-ende-messstellenbetrieb-vom-msb-an-nb) | MSBA | AWH WiM Gas 2.0 | Gas |
 | [Ende Messstellenbetrieb](/prozessdoku/202610/MSB--MSBA/WiM-Teil1-ende-messstellenbetrieb) | MSBA | WiM Strom Teil 1 | Strom |
 
 ## Transaktionsdaten

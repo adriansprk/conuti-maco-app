@@ -10,7 +10,7 @@ Alle wesentlichen Änderungen an den MACO APP Schnittstellen werden in dieser Da
 
 ## [1.3.5] - 02. September 2026
 ### Hinzugefügt
-- [Lokation identifizieren](https://doc.macoapp.de/lokation-identifizieren-40403306e0.md) (`POST /identifyLocation`): 
+- [Lokation identifizieren](https://doc.macoapp.de/marktlokation-identifizieren-40403306e0.md) (`POST /identifyLocation`): 
 Identifiziert zu einem definierten Stichtag alle zugehörigen Marktlokationen (MaLo) bzw. Messlokationen (MeLo) anhand übergebener Identifikationsmerkmale.
 
 

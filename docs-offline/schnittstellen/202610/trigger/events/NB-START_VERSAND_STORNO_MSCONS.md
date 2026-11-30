@@ -23,6 +23,15 @@ Das Ereignis löst die Nachricht aus.
 |---|---|---|
 | [13006](/schnittstellen/202610/pruefi/MSCONS/PI_13006) | — | — |
 
+Dieses Ereignis löst Schritte in diesen Rollensichten aus:
+
+| Prozess | Beteiligter | Regelwerk | Sparte |
+|---|---|---|---|
+| [Übermittlung des Lieferscheins zur Netznutzungsabrechnung](/prozessdoku/202610/NB/GPKE-Teil2-uebermittlung-des-lieferscheins-zur-netznutzungsabrechnung) | NB | GPKE Teil 2 | Strom |
+| [Abrechnung der Netznutzung](/prozessdoku/202610/NB/geli-gas-2-0-abrechnung-der-netznutzung) | NB | GeLi Gas 2.0 | Gas |
+| [Anforderung und Bereitstellung von Messwerten](/prozessdoku/202610/NB/geli-gas-2-0-anforderung-und-bereitstellung-von-messwerten) | NB | GeLi Gas 2.0 | Gas |
+| [Stornierung von Zählerständen vom NB](/prozessdoku/202610/NB/WiM-Teil2-stornierung-von-zaehlerstaenden-vom-nb) | NB | WiM Strom Teil 2 | Strom |
+
 ## Transaktionsdaten
 
 Der Umschlag der Nachricht. Pflichtfelder müssen beim Trigger-Aufruf gesetzt sein.

@@ -25,7 +25,7 @@ Der LF bzw. MSB stellt fest, dass ihm eine
 
 ### Reklamation einer Definition des NB
 
-<Schrittskizze sicht={{"label": "NB"}} zeilen={[{"art": "empfangen", "label": "MSB", "weg": "AS4", "nachrichten": [{"nr": "17122", "titel": "Reklamation einer Definition"}]}, {"art": "aperak", "werte": ["Z33"]}, {"art": "erstellen"}, {"art": "lesen_verarbeitung", "schnittstellen": [{"label": "LESEN_ANFRAGE_BASIS"}, {"label": "LESEN_AUFTRAG_BASIS"}, {"label": "LESEN_LEISTUNGSKURVENDEFINITION_BASIS"}, {"label": "LESEN_REKLAMATION_BASIS"}, {"label": "LESEN_SCHALTZEITDEFINITION_BASIS"}, {"label": "LESEN_ZAEHLZEITDEFINITION_BASIS"}]}]} />
+<Schrittskizze sicht={{"label": "NB"}} zeilen={[{"art": "empfangen", "label": "MSB", "weg": "AS4", "nachrichten": [{"nr": "17122", "titel": "Reklamation einer Definition"}]}, {"art": "aperak", "werte": ["Z33"]}, {"art": "erstellen"}, {"art": "lesen_verarbeitung", "schnittstellen": [{"label": "LESEN_ANFRAGE_BASIS"}, {"label": "Auftrag lesen"}, {"label": "LESEN_LEISTUNGSKURVENDEFINITION_BASIS"}, {"label": "LESEN_REKLAMATION_BASIS"}, {"label": "LESEN_SCHALTZEITDEFINITION_BASIS"}, {"label": "Zaehlzeitdefinition lesen"}]}]} />
 
 <div data-teil="pruefis">
 
@@ -67,11 +67,11 @@ Legt im Backend einen neuen Vorgang mit den Daten der eingegangenen Nachricht an
 
 **Daten für die Verarbeitung laden**
 - `LESEN_ANFRAGE_BASIS`
-- `LESEN_AUFTRAG_BASIS`
+- [Auftrag lesen](/api/202610/backend-lesen/getorderbasic#auftrag-lesen) `GET /getOrderBasic` <OpenPlaygroundButton server={"https://mock.macoapp.de"} url={"/getOrderBasic"} method={"get"} queryParams={[{"name": "parameter1", "isRequired": true, "defaultValue": "1000000001", "defaultActive": true, "type": "string"}, {"name": "command", "isRequired": false, "defaultValue": "LESEN_AUFTRAG_BASIS", "type": "string"}]} security={[{"bearer": []}]}>Ausprobieren</OpenPlaygroundButton>
 - `LESEN_LEISTUNGSKURVENDEFINITION_BASIS`
 - `LESEN_REKLAMATION_BASIS`
 - `LESEN_SCHALTZEITDEFINITION_BASIS`
-- `LESEN_ZAEHLZEITDEFINITION_BASIS`
+- [Zaehlzeitdefinition lesen ](/api/202610/backend-lesen/getdefinitioncounting#zaehlzeitdefinition-lesen) `GET /getDefinitionCounting` <OpenPlaygroundButton server={"https://mock.macoapp.de"} url={"/getDefinitionCounting"} method={"get"} queryParams={[{"name": "parameter1", "isRequired": true, "defaultValue": "74018657187", "defaultActive": true, "type": "string"}, {"name": "parameter2", "isRequired": false, "defaultValue": "MALO", "enum": ["MALO", "MELO", "NELO", "TECHNISCHE_RESSOURCE", "STEUERBARE_RESOURCE", "TRANCHE"], "type": "string"}, {"name": "parameter3", "isRequired": true, "defaultValue": "2024-06-28T12:18:00Z", "defaultActive": true, "type": "string"}, {"name": "parameter4", "isRequired": false, "defaultValue": "2024-06-28T12:18:00Z", "type": "string"}]} security={[{"bearer": []}]}>Ausprobieren</OpenPlaygroundButton>
 
 </li>
 
@@ -86,7 +86,7 @@ Legt im Backend einen neuen Vorgang mit den Daten der eingegangenen Nachricht an
 
 ### Ablehnung der Reklamation
 
-<Schrittskizze sicht={{"label": "NB"}} zeilen={[{"art": "lesen_verarbeitung", "schnittstellen": [{"label": "LESEN_ANFRAGE_BASIS"}, {"label": "LESEN_AUFTRAG_BASIS"}, {"label": "LESEN_LEISTUNGSKURVENDEFINITION_BASIS"}, {"label": "LESEN_REKLAMATION_BASIS"}, {"label": "LESEN_SCHALTZEITDEFINITION_BASIS"}, {"label": "LESEN_ZAEHLZEITDEFINITION_BASIS"}]}, {"art": "senden", "label": "MSB", "weg": "AS4", "nachrichten": [{"nr": "19123", "titel": "Ablehnung Reklamation einer Definition"}]}, {"art": "fortschreiben"}]} />
+<Schrittskizze sicht={{"label": "NB"}} zeilen={[{"art": "lesen_verarbeitung", "schnittstellen": [{"label": "LESEN_ANFRAGE_BASIS"}, {"label": "Auftrag lesen"}, {"label": "LESEN_LEISTUNGSKURVENDEFINITION_BASIS"}, {"label": "LESEN_REKLAMATION_BASIS"}, {"label": "LESEN_SCHALTZEITDEFINITION_BASIS"}, {"label": "Zaehlzeitdefinition lesen"}]}, {"art": "senden", "label": "MSB", "weg": "AS4", "nachrichten": [{"nr": "19123", "titel": "Ablehnung Reklamation einer Definition"}]}, {"art": "fortschreiben"}]} />
 
 <div data-teil="pruefis">
 
@@ -106,11 +106,11 @@ Legt im Backend einen neuen Vorgang mit den Daten der eingegangenen Nachricht an
 
 **Daten für die Verarbeitung laden**
 - `LESEN_ANFRAGE_BASIS`
-- `LESEN_AUFTRAG_BASIS`
+- [Auftrag lesen](/api/202610/backend-lesen/getorderbasic#auftrag-lesen) `GET /getOrderBasic` <OpenPlaygroundButton server={"https://mock.macoapp.de"} url={"/getOrderBasic"} method={"get"} queryParams={[{"name": "parameter1", "isRequired": true, "defaultValue": "1000000001", "defaultActive": true, "type": "string"}, {"name": "command", "isRequired": false, "defaultValue": "LESEN_AUFTRAG_BASIS", "type": "string"}]} security={[{"bearer": []}]}>Ausprobieren</OpenPlaygroundButton>
 - `LESEN_LEISTUNGSKURVENDEFINITION_BASIS`
 - `LESEN_REKLAMATION_BASIS`
 - `LESEN_SCHALTZEITDEFINITION_BASIS`
-- `LESEN_ZAEHLZEITDEFINITION_BASIS`
+- [Zaehlzeitdefinition lesen ](/api/202610/backend-lesen/getdefinitioncounting#zaehlzeitdefinition-lesen) `GET /getDefinitionCounting` <OpenPlaygroundButton server={"https://mock.macoapp.de"} url={"/getDefinitionCounting"} method={"get"} queryParams={[{"name": "parameter1", "isRequired": true, "defaultValue": "74018657187", "defaultActive": true, "type": "string"}, {"name": "parameter2", "isRequired": false, "defaultValue": "MALO", "enum": ["MALO", "MELO", "NELO", "TECHNISCHE_RESSOURCE", "STEUERBARE_RESOURCE", "TRANCHE"], "type": "string"}, {"name": "parameter3", "isRequired": true, "defaultValue": "2024-06-28T12:18:00Z", "defaultActive": true, "type": "string"}, {"name": "parameter4", "isRequired": false, "defaultValue": "2024-06-28T12:18:00Z", "type": "string"}]} security={[{"bearer": []}]}>Ausprobieren</OpenPlaygroundButton>
 
 </li>
 

@@ -24,6 +24,20 @@ Das Ereignis löst die Nachricht aus.
 | `31003` | — | — |
 | `31004` | — | — |
 
+Dieses Ereignis löst Schritte in diesen Rollensichten aus:
+
+| Prozess | Beteiligter | Regelwerk | Sparte |
+|---|---|---|---|
+| [Abrechnung Leistungen des Preisblatts B des MSB zwischen MSB und LF](/prozessdoku/202604/MSB/awh-prozesse-zur-anderung-der-technik-an-lokationen-abrechnung-leistungen-des-preisblatts-b-des-msb-zwischen-msb-und-lf) | MSB | AWH Prozesse zur Änderung der Technik an Lokationen | Strom |
+| [Abrechnung Leistungen des Preisblatts B des MSB zwischen MSB und NB](/prozessdoku/202604/MSB/awh-prozesse-zur-anderung-der-technik-an-lokationen-abrechnung-leistungen-des-preisblatts-b-des-msb-zwischen-msb-und-nb) | MSB | AWH Prozesse zur Änderung der Technik an Lokationen | Strom |
+| [Abrechnung von Dienstleistungen im Messwesen](/prozessdoku/202604/MSB--MSBA/awh-wim-gas-2-0-abrechnung-von-dienstleistungen-im-messwesen) | MSBA | AWH WiM Gas 2.0 | Gas |
+| [Abrechnung Leistungen des Preisblatts A des MSB zwischen MSB und LF](/prozessdoku/202604/MSB/GPKE-Teil3-abrechnung-leistungen-des-preisblatts-a-des-msb-zwischen-msb-und-lf) | MSB | GPKE Teil 3 | Strom |
+| [Abrechnung Leistungen des Preisblatts A des MSB zwischen MSB und NB](/prozessdoku/202604/MSB/GPKE-Teil3-abrechnung-leistungen-des-preisblatts-a-des-msb-zwischen-msb-und-nb) | MSB | GPKE Teil 3 | Strom |
+| [Abrechnung Messstellenbetrieb gegenüber dem LF](/prozessdoku/202604/MSB/WiM-Teil1-abrechnung-messstellenbetrieb-gegenueber-dem-lf) | MSB-MALO | WiM Strom Teil 1 | Strom |
+| [Abrechnung Messstellenbetrieb mit iMS gegenüber dem NB](/prozessdoku/202604/MSB/WiM-Teil1-abrechnung-messstellenbetrieb-mit-ims-gegenueber-dem-nb) | MSB-MALO | WiM Strom Teil 1 | Strom |
+| [Abrechnung von Dienstleistungen](/prozessdoku/202604/MSB--MSBA/WiM-Teil1-abrechnung-von-dienstleistungen) | MSBA | WiM Strom Teil 1 | Strom |
+| [Abrechnung einer für den ESA erbrachten Leistung](/prozessdoku/202604/MSB/WiM-Teil2-abrechnung-einer-fuer-den-esa-erbrachten-leistung) | MSB | WiM Strom Teil 2 | Strom |
+
 ## Transaktionsdaten
 
 Der Umschlag der Nachricht. Pflichtfelder müssen beim Trigger-Aufruf gesetzt sein.

@@ -23,6 +23,12 @@ Das Ereignis löst die Nachricht aus.
 |---|---|---|
 | [17131](/schnittstellen/202610/pruefi/ORDERS/PI_17131) | — | — |
 
+Dieses Ereignis löst einen Schritt in dieser Rollensicht aus:
+
+| Prozess | Beteiligter | Regelwerk | Sparte |
+|---|---|---|---|
+| [Bestellung einer Konfiguration vom LF an MSB](/prozessdoku/202610/LF/GPKE-Teil3-bestellung-einer-konfiguration-vom-lf-an-msb) | LF | GPKE Teil 3 | Strom |
+
 ## Transaktionsdaten
 
 Der Umschlag der Nachricht. Pflichtfelder müssen beim Trigger-Aufruf gesetzt sein.

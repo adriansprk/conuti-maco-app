@@ -23,6 +23,13 @@ Das Ereignis löst die Nachricht aus.
 |---|---|---|
 | `17201` | — | — |
 
+Dieses Ereignis löst Schritte in diesen Rollensichten aus:
+
+| Prozess | Beteiligter | Regelwerk | Sparte |
+|---|---|---|---|
+| [Beendigung eines Abonnements von normierten Profilen und Profilscharen vom LF bzw. ÜNB an NB](/prozessdoku/202604/LF/MaBiS-beendigung-eines-abonnements-von-normierten-profilen-und-profilscharen-vom-lf-bzw-uenb-an-nb) | LF | MaBiS | Strom |
+| [Start eines Abonnements von normierten Profilen und Profilscharen vom LF bzw. ÜNB an NB](/prozessdoku/202604/LF/MaBiS-start-eines-abonnements-von-normierten-profilen-und-profilscharen-vom-lf-bzw-uenb-an-nb) | LF | MaBiS | Strom |
+
 ## Transaktionsdaten
 
 Der Umschlag der Nachricht. Pflichtfelder müssen beim Trigger-Aufruf gesetzt sein.

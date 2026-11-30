@@ -62,8 +62,8 @@ paths:
               schema:
                 type: object
                 properties: {}
-                x--orders: []
-                x--ignore-properties: []
+                x-apidog-orders: []
+                x-apidog-ignore-properties: []
           headers: {}
           x-apidog-name: Bad Request
       security:
@@ -145,15 +145,7 @@ components:
                   - lokationsadresse
                   - katasterinformation
                   - geokoordinaten
-                x--orders:
-                  - boTyp
-                  - versionStruktur
-                  - marktlokationsId
-                  - energierichtung
-                  - lokationsadresse
-                  - katasterinformation
-                  - geokoordinaten
-                x--ignore-properties: []
+                x-apidog-ignore-properties: []
             TRANCHE:
               type: array
               items:
@@ -187,11 +179,7 @@ components:
                   - boTyp
                   - versionStruktur
                   - tranchenId
-                x--orders:
-                  - boTyp
-                  - versionStruktur
-                  - tranchenId
-                x--ignore-properties: []
+                x-apidog-ignore-properties: []
             MESSLOKATION:
               type: array
               items:
@@ -225,11 +213,7 @@ components:
                   - boTyp
                   - versionStruktur
                   - messlokationsId
-                x--orders:
-                  - boTyp
-                  - versionStruktur
-                  - messlokationsId
-                x--ignore-properties: []
+                x-apidog-ignore-properties: []
             ZAEHLER:
               type: array
               items:
@@ -262,11 +246,7 @@ components:
                   - boTyp
                   - versionStruktur
                   - zaehlernummer
-                x--orders:
-                  - boTyp
-                  - versionStruktur
-                  - zaehlernummer
-                x--ignore-properties: []
+                x-apidog-ignore-properties: []
             ENERGIELIEFERVERTRAG:
               type: array
               items:
@@ -372,10 +352,7 @@ components:
                             x-apidog-orders:
                               - exRefName
                               - exRefWert
-                            x--orders:
-                              - exRefName
-                              - exRefWert
-                            x--ignore-properties: []
+                            x-apidog-ignore-properties: []
                       x-apidog-orders:
                         - boTyp
                         - versionStruktur
@@ -385,16 +362,7 @@ components:
                         - gewerbekennzeichnung
                         - geschaeftspartnerrolle
                         - externeReferenzen
-                      x--orders:
-                        - boTyp
-                        - versionStruktur
-                        - anrede
-                        - name1
-                        - name2
-                        - gewerbekennzeichnung
-                        - geschaeftspartnerrolle
-                        - externeReferenzen
-                      x--ignore-properties: []
+                      x-apidog-ignore-properties: []
                 required:
                   - boTyp
                   - versionStruktur
@@ -403,12 +371,7 @@ components:
                   - versionStruktur
                   - vertragsart
                   - vertragspartner2
-                x--orders:
-                  - boTyp
-                  - versionStruktur
-                  - vertragsart
-                  - vertragspartner2
-                x--ignore-properties: []
+                x-apidog-ignore-properties: []
           required:
             - MARKTLOKATION
           x-apidog-orders:
@@ -417,13 +380,7 @@ components:
             - MESSLOKATION
             - ZAEHLER
             - ENERGIELIEFERVERTRAG
-          x--orders:
-            - MARKTLOKATION
-            - TRANCHE
-            - MESSLOKATION
-            - ZAEHLER
-            - ENERGIELIEFERVERTRAG
-          x--ignore-properties: []
+          x-apidog-ignore-properties: []
         transaktionsdaten:
           type: object
           description: >
@@ -484,9 +441,7 @@ components:
                 - rollencodenummer
               x-apidog-orders:
                 - rollencodenummer
-              x--orders:
-                - rollencodenummer
-              x--ignore-properties: []
+              x-apidog-ignore-properties: []
             empfaenger:
               type: object
               description: >-
@@ -504,9 +459,7 @@ components:
                 - rollencodenummer
               x-apidog-orders:
                 - rollencodenummer
-              x--orders:
-                - rollencodenummer
-              x--ignore-properties: []
+              x-apidog-ignore-properties: []
           required:
             - vorgangsnummer
             - ausfuehrungsdatum
@@ -519,24 +472,14 @@ components:
             - idempodenzschluessel
             - absender
             - empfaenger
-          x--orders:
-            - vorgangsnummer
-            - nachrichtendatum
-            - ausfuehrungsdatum
-            - idempodenzschluessel
-            - absender
-            - empfaenger
-          x--ignore-properties: []
+          x-apidog-ignore-properties: []
       required:
         - stammdaten
         - transaktionsdaten
       x-apidog-orders:
         - stammdaten
         - transaktionsdaten
-      x--orders:
-        - stammdaten
-        - transaktionsdaten
-      x--ignore-properties: []
+      x-apidog-ignore-properties: []
       x-apidog-folder: ''
     Geokoordinaten:
       title: Geokoordinaten
@@ -571,15 +514,7 @@ components:
         - zone
         - hochwert
         - rechtswert
-      x--orders:
-        - breitengrad
-        - laengengrad
-        - ostwert
-        - nordwert
-        - zone
-        - hochwert
-        - rechtswert
-      x--ignore-properties: []
+      x-apidog-ignore-properties: []
       x-apidog-folder: ''
     Zone:
       title: Zone
@@ -607,11 +542,7 @@ components:
         - gemarkung_flur
         - flurstueck
         - flurstueckNummer
-      x--orders:
-        - gemarkung_flur
-        - flurstueck
-        - flurstueckNummer
-      x--ignore-properties: []
+      x-apidog-ignore-properties: []
       x-apidog-folder: ''
     Adresse:
       title: Adresse
@@ -658,18 +589,7 @@ components:
         - landescode
         - ortsteil
         - zusatzInformation
-      x--orders:
-        - postleitzahl
-        - ort
-        - strasse
-        - hausnummer
-        - postfach
-        - adresszusatz
-        - coErgaenzung
-        - landescode
-        - ortsteil
-        - zusatzInformation
-      x--ignore-properties: []
+      x-apidog-ignore-properties: []
       x-apidog-folder: ''
     AdresszusatzInformation:
       title: AdresszusatzInformation
@@ -696,13 +616,7 @@ components:
         - zusatz3
         - zusatz4
         - zusatz5
-      x--orders:
-        - zusatz1
-        - zusatz2
-        - zusatz3
-        - zusatz4
-        - zusatz5
-      x--ignore-properties: []
+      x-apidog-ignore-properties: []
       x-apidog-folder: ''
     Landescode:
       title: Landescode
@@ -1159,21 +1073,7 @@ components:
               - trefferStillgelegt
               - trefferNetzgebiet
               - trefferNetzgebiet3KJ
-            x--orders:
-              - lokationsId
-              - trefferMaloid
-              - trefferTrancheId
-              - trefferAdresse1
-              - trefferKundennummer
-              - trefferName
-              - trefferGeraetenummer
-              - trefferMeloid
-              - trefferAdresse2
-              - trefferMakorelevant
-              - trefferStillgelegt
-              - trefferNetzgebiet
-              - trefferNetzgebiet3KJ
-            x--ignore-properties: []
+            x-apidog-ignore-properties: []
       required:
         - maloIdentDaten
       x-apidog-orders:
@@ -1193,9 +1093,7 @@ components:
               trefferStillgelegt: false
               trefferNetzgebiet: true
               trefferNetzgebiet3KJ: true
-      x--orders:
-        - maloIdentDaten
-      x--ignore-properties: []
+      x-apidog-ignore-properties: []
       x-apidog-folder: ''
   securitySchemes:
     bearer:

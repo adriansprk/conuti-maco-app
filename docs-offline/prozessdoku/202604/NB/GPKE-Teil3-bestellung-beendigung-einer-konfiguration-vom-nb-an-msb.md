@@ -22,7 +22,7 @@ Der NB bzw. LF bestellt beim MSB der direkt betroffenen Lokation eine Beendigung
 
 ### Bestellung Beendigung einer Konfiguration auf Ebene der direkt betroffenen Lokation
 
-<Schrittskizze sicht={{"label": "NB"}} zeilen={[{"art": "lesen_verarbeitung", "schnittstellen": [{"label": "LESEN_ANFRAGE_BASIS"}, {"label": "LESEN_AUFTRAG_BASIS"}]}, {"art": "senden", "label": "MSB", "weg": "AS4", "nachrichten": [{"nr": "17129", "titel": "Bestellung Beendigung einer Konfiguration"}]}, {"art": "fortschreiben"}]} />
+<Schrittskizze sicht={{"label": "NB"}} zeilen={[{"art": "lesen_verarbeitung", "schnittstellen": [{"label": "LESEN_ANFRAGE_BASIS"}, {"label": "Auftrag lesen"}]}, {"art": "senden", "label": "MSB", "weg": "AS4", "nachrichten": [{"nr": "17129", "titel": "Bestellung Beendigung einer Konfiguration"}]}, {"art": "fortschreiben"}]} />
 
 <div data-teil="pruefis">
 
@@ -42,7 +42,7 @@ Der NB bzw. LF bestellt beim MSB der direkt betroffenen Lokation eine Beendigung
 
 **Daten für die Verarbeitung laden**
 - `LESEN_ANFRAGE_BASIS`
-- `LESEN_AUFTRAG_BASIS`
+- [Auftrag lesen](/api/202604/backend-lesen/getorderbasic#auftrag-lesen) `GET /getOrderBasic` <OpenPlaygroundButton server={"https://mock.macoapp.de"} url={"/getOrderBasic"} method={"get"} queryParams={[{"name": "parameter1", "isRequired": true, "defaultValue": "1000000001", "defaultActive": true, "type": "string"}, {"name": "command", "isRequired": false, "defaultValue": "LESEN_AUFTRAG_BASIS", "type": "string"}]} security={[{"bearer": []}]}>Ausprobieren</OpenPlaygroundButton>
 
 </li>
 

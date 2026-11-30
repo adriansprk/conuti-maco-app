@@ -4,20 +4,17 @@ Das Backend eines NB bedient zwei Gruppen von Aufrufen. Die erste gilt nur für 
 
 ## Nur für NB
 
-| Operation | Bereich | Aufruf | deutsche Benennung | Quellen | Regeln NB |
-|---|---|---|---|---|---|
-| Identifizierung der MaLo | MaloIdent NB (Backend) | `POST /identifyMarketlocation` | `/lesenMaloidentBasis` | maco-api.yaml · maloident-netzbetreiber.json · doc.macoapp.de | — |
-| Stammdaten der identifiz. MaLo | MaloIdent NB (Backend) | `GET /getMaloidentMarketlocation` | `/lesenMaloidentMarktlokation` | maco-api.yaml · maloident-netzbetreiber.json · doc.macoapp.de | — |
-| Prozessdaten aktualiseren | Prozessdaten NB (Backend) | `POST /prozessdaten/nb/update` | — | maco-api.yaml · doc.macoapp.de | — |
-| Prozessdaten erstellen | Prozessdaten NB (Backend) | `POST /prozessdaten/nb/create` | `/erstellenProzessdaten` | maco-api.yaml · macoapp-schreiben.json · doc.macoapp.de | — |
+| Operation | Bereich | Aufruf | Quellen | Regeln NB |
+|---|---|---|---|---|
+| Identifizierung der MaLo | MaloIdent NB (Backend) | `POST /identifyMarketlocation` | maco-api.yaml · doc.macoapp.de | — |
+| Stammdaten der identifiz. MaLo | MaloIdent NB (Backend) | `GET /getMaloidentMarketlocation` | maco-api.yaml · doc.macoapp.de | — |
+| Prozessdaten aktualiseren | Prozessdaten NB (Backend) | `POST /prozessdaten/nb/update` | maco-api.yaml · doc.macoapp.de | — |
+| Prozessdaten erstellen | Prozessdaten NB (Backend) | `POST /prozessdaten/nb/create` | maco-api.yaml · doc.macoapp.de | — |
 
 ### Identifizierung der MaLo
 
-Triggert den Versand einer MaloIdent Anfrage via API-Webdienst an den Netzbetreiber durch die MaloIdent APP. Die Anfrage wird identifiziert durch den Eventnamen **START_MALOIDENT**. Zusätzlich ist eine eindeutige ID **prozessId** aus dem Backend mit zu übergeben, mit der die spätere Antwort vom Netzbetreiber wieder an das Backend übergeben werden kann.
-
 | Was | Aufruf | Kommando | Quelle |
 |---|---|---|---|
-| deutsche Benennung | `POST /lesenMaloidentBasis` | `LESEN_MALOIDENT_BASIS` | `maloident-netzbetreiber.json` |
 | ausgelieferte Benennung | `POST /identifyMarketlocation` | `LESEN_MALOIDENT_BASIS` | `doc.macoapp.de` |
 | rollengegliederte Benennung | `POST /identifyMarketlocation` | `MALOIDENT_IDENTIFIZIERUNG_DER_MALO` | `maco-api.yaml` |
 
@@ -31,11 +28,8 @@ Triggert den Versand einer MaloIdent Anfrage via API-Webdienst an den Netzbetrei
 
 ### Stammdaten der identifiz. MaLo
 
-Lesen der Stammdaten der identifierten Marktlokation für die positive Antwort mittels LokationsId (Parameter1) zum Zeitpunkt (Parameter2)
-
 | Was | Aufruf | Kommando | Quelle |
 |---|---|---|---|
-| deutsche Benennung | `GET /lesenMaloidentMarktlokation` | `LESEN_MALOIDENT_MARKTLOKATION` | `maloident-netzbetreiber.json` |
 | ausgelieferte Benennung | `GET /getMaloidentMarketlocation` | `LESEN_MALOIDENT_MARKTLOKATION` | `doc.macoapp.de` |
 | rollengegliederte Benennung | `GET /getMaloidentMarketlocation` | `MALOIDENT_STAMMDATEN_DER_IDENTIFIZ_MALO` | `maco-api.yaml` |
 
@@ -67,21 +61,12 @@ Lesen der Stammdaten der identifierten Marktlokation für die positive Antwort m
 
 ### Prozessdaten erstellen
 
-Verbuchung von Daten aus Marktprozesen im Backend
-
 | Was | Aufruf | Kommando | Quelle |
 |---|---|---|---|
-| deutsche Benennung | `POST /erstellenProzessdaten` | `ERSTELLEN_PROZESSDATEN` | `macoapp-schreiben.json` |
 | ausgelieferte Benennung | `POST /createProcessData` | `ERSTELLEN_PROZESSDATEN` | `doc.macoapp.de` |
 | rollengegliederte Benennung | `POST /prozessdaten/nb/create` | `PROZESSDATEN_CREATE_NB` | `maco-api.yaml` |
 
 **Rolle:** NB — belegt durch doc.macoapp.de und maco-api.yaml.
-
-:::note{title="Drei Namen für einen Aufruf"}
-
-Die drei Quellen benennen diesen Aufruf verschieden. Verbindlich für die BPMN-Diagramme dieser Doku ist die deutsche Benennung: die Diagramme sind mit ihr beschriftet.
-
-:::
 
 **Anfragekörper:** `ProcessData`
 
@@ -91,42 +76,37 @@ Die drei Quellen benennen diesen Aufruf verschieden. Verbindlich für die BPMN-D
 
 ## Für alle Rollen gleich
 
-Diese 32 Operationen nennt keine Quelle rollengebunden — ein NB stellt sie genauso bereit wie jede andere Rolle. Die letzte Spalte zählt, an wie vielen Regeln der NB-Konnektortabelle sie tatsächlich aufgerufen werden (Formatversion 202604).
+Diese 27 Operationen nennt keine Quelle rollengebunden — ein NB stellt sie genauso bereit wie jede andere Rolle. Die letzte Spalte zählt, an wie vielen Regeln der NB-Konnektortabelle sie tatsächlich aufgerufen werden (Formatversion 202604).
 
-| Operation | Bereich | Aufruf | deutsche Benennung | Quellen | Regeln NB |
-|---|---|---|---|---|---|
-| Avis lesen | BO4E Lesen (Backend) | `GET /getAvisBasic` | `/lesenAvisBasis` | maco-api.yaml · macoapp-lesen.json · doc.macoapp.de | 1 |
-| Berechnungsformel lesen | BO4E Lesen (Backend) | `GET /getCalculationFormulaBasic` | `/lesenBerechnungsformelBasis` | maco-api.yaml · macoapp-lesen.json · doc.macoapp.de | — |
-| Bilanzierung lesen | BO4E Lesen (Backend) | `GET /getAccountingBasic` | `/lesenBilanzierungBasis` | maco-api.yaml · macoapp-lesen.json · doc.macoapp.de | 25 |
-| Energieliefervertrag lesen | BO4E Lesen (Backend) | `GET /getEnergySupplyContractBasic` | `/lesenEnergieliefervertragBasis` | maco-api.yaml · macoapp-lesen.json · doc.macoapp.de | — |
-| Energiemengen aus Abrechnungskontext lesen | BO4E Lesen (Backend) | `GET /getEnergyAmount` | `/lesenEnergiemengeEnergiemenge` | maco-api.yaml · macoapp-lesen.json · doc.macoapp.de | — |
-| Kommunikationsdaten des Serviceanbieters lesen | BO4E Lesen (Backend) | `GET /getCommunicationDataBasic` | `/lesenKommunikationsdatenBasis` | maco-api.yaml · macoapp-lesen.json · doc.macoapp.de | 2 |
-| Lastgangs einer Lokation lesen | BO4E Lesen (Backend) | `GET /getEnergyAmountLoadCurve` | `/lesenEnergiemengeLastgang` | maco-api.yaml · macoapp-lesen.json · doc.macoapp.de | — |
-| Leistungskurvendefinition lesen | BO4E Lesen (Backend) | `GET /getDefinitionPerformance` | — | doc.macoapp.de | — |
-| Lokationsbündel lesen | BO4E Lesen (Backend) | `GET /getLocationBundleBasic` | `/lesenLokationsbundBasis` | maco-api.yaml · macoapp-lesen.json · doc.macoapp.de | 10 |
-| Marktlokation lesen | BO4E Lesen (Backend) | `GET /getMarketLocationBasic` | `/lesenMarktlokationBasis` | maco-api.yaml · macoapp-lesen.json · doc.macoapp.de | 101 |
-| Messlokation lesen | BO4E Lesen (Backend) | `GET /getMeterLocationBasic` | `/lesenMesslokationBasis` | maco-api.yaml · macoapp-lesen.json · doc.macoapp.de | 50 |
-| Messstellenbetriebsvertrag lesen | BO4E Lesen (Backend) | `GET /getMeasuringPointOperationContractBasic` | `/lesenMessstellenbetriebsvertragBasis` | maco-api.yaml · macoapp-lesen.json · doc.macoapp.de | — |
-| Netzlokation lesen | BO4E Lesen (Backend) | `GET /getGridLocationBasic` | `/lesenNetzlokationBasis` | maco-api.yaml · macoapp-lesen.json · doc.macoapp.de | 19 |
-| Netznutzungsvertrag lesen | BO4E Lesen (Backend) | `GET /getGridUsageContractBasic` | `/lesenNetznutzungsvertragBasis` | maco-api.yaml · macoapp-lesen.json · doc.macoapp.de | — |
-| Preisblatt lesen | BO4E Lesen (Backend) | `GET /getPriceSheetBasic` | — | maco-api.yaml · doc.macoapp.de | 1 |
-| Schaltzeitdefinition lesen | BO4E Lesen (Backend) | `GET /getDefinitionSwitch` | — | doc.macoapp.de | — |
-| Steuerbare Ressource lesen | BO4E Lesen (Backend) | `GET /getControllableResourceBasic` | `/lesenSteuerbareRessourceBasis` | maco-api.yaml · macoapp-lesen.json · doc.macoapp.de | 10 |
-| Technische Ressource lesen | BO4E Lesen (Backend) | `GET /getTechnicalResourceBasic` | `/lesenTechnischeRessourceBasis` | maco-api.yaml · macoapp-lesen.json · doc.macoapp.de | 10 |
-| Tranche lesen | BO4E Lesen (Backend) | `GET /getTrancheBasic` | `/lesenTrancheBasis` | maco-api.yaml · macoapp-lesen.json · doc.macoapp.de | 15 |
-| Zaehlzeitdefinition lesen | BO4E Lesen (Backend) | `GET /getDefinitionCounting` | — | doc.macoapp.de | — |
-| Zähler lesen | BO4E Lesen (Backend) | `GET /getCounterBasic` | `/lesenZaehlerBasis` | maco-api.yaml · macoapp-lesen.json · doc.macoapp.de | 24 |
-| Zählerstand einer Lokation lesen | BO4E Lesen (Backend) | `GET /getEnergyAmountMeterReading` | `/lesenEnergiemengeZaehlerstand` | maco-api.yaml · macoapp-lesen.json · doc.macoapp.de | — |
-| Empfang einer Marktnachricht | MCS-Eingang | `POST /receive` | — | maco-api.yaml | — |
-| Absenderdaten lesen | Obsolet | `GET /lesenMarktteilnehmerAbsender` | `/lesenMarktteilnehmerAbsender` | maco-api.yaml · macoapp-lesen.json | — |
-| Empfängerdaten lesen | Obsolet | `GET /lesenMarktteilnehmerEmpfaenger` | `/lesenMarktteilnehmerEmpfaenger` | maco-api.yaml · macoapp-lesen.json | — |
-| Verwendungszeitraum einer Marktlokation ermitteln | Obsolet | `GET /getMarketlokationAllocationPeriod` | — | maco-api.yaml | — |
-| Zuordnungsemächtigung lesen (UNKNOWN) | Prozessdaten | `POST /prozessdaten/unknown/update` | — | maco-api.yaml | — |
-| Zuordnungsemächtigung lesen | Prozessdaten lesen (Backend) | `GET /getAllocationAuthorization` | — | doc.macoapp.de | — |
-| LESEN_MARKTLOKATION_VERWENDUNGSZEITRAUM | nur macoapp-lesen.json | `GET /lesenMarktlokationVerwendungszeitraum` | `/lesenMarktlokationVerwendungszeitraum` | macoapp-lesen.json | — |
-| AKTUALISIEREN_MDOC_BASIS | nur macoapp-schreiben.json | `POST /aktualisierenMdocBasis` | `/aktualisierenMdocBasis` | macoapp-schreiben.json | — |
-| ERSTELLEN_PROZESSDATEN_MALOIDENTANTWORT_NEGATIV | nur maloident-lieferant.json | `POST /erstellenProzessdatenMaloidentantwortNegativ` | `/erstellenProzessdatenMaloidentantwortNegativ` | maloident-lieferant.json | — |
-| ERSTELLEN_PROZESSDATEN_MALOIDENTANTWORT_POSITIV | nur maloident-lieferant.json | `POST /erstellenProzessdatenMaloidentantwortPositiv` | `/erstellenProzessdatenMaloidentantwortPositiv` | maloident-lieferant.json | — |
+| Operation | Bereich | Aufruf | Quellen | Regeln NB |
+|---|---|---|---|---|
+| Avis lesen | BO4E Lesen (Backend) | `GET /getAvisBasic` | maco-api.yaml · doc.macoapp.de | 1 |
+| Berechnungsformel lesen | BO4E Lesen (Backend) | `GET /getCalculationFormulaBasic` | maco-api.yaml · doc.macoapp.de | — |
+| Bilanzierung lesen | BO4E Lesen (Backend) | `GET /getAccountingBasic` | maco-api.yaml · doc.macoapp.de | 25 |
+| Energieliefervertrag lesen | BO4E Lesen (Backend) | `GET /getEnergySupplyContractBasic` | maco-api.yaml · doc.macoapp.de | — |
+| Energiemengen aus Abrechnungskontext lesen | BO4E Lesen (Backend) | `GET /getEnergyAmount` | maco-api.yaml · doc.macoapp.de | — |
+| Kommunikationsdaten des Serviceanbieters lesen | BO4E Lesen (Backend) | `GET /getCommunicationDataBasic` | maco-api.yaml · doc.macoapp.de | 2 |
+| Lastgangs einer Lokation lesen | BO4E Lesen (Backend) | `GET /getEnergyAmountLoadCurve` | maco-api.yaml · doc.macoapp.de | — |
+| Leistungskurvendefinition lesen | BO4E Lesen (Backend) | `GET /getDefinitionPerformance` | doc.macoapp.de | — |
+| Lokationsbündel lesen | BO4E Lesen (Backend) | `GET /getLocationBundleBasic` | maco-api.yaml · doc.macoapp.de | 10 |
+| Marktlokation lesen | BO4E Lesen (Backend) | `GET /getMarketlocationBasic` | maco-api.yaml · doc.macoapp.de | 101 |
+| Messlokation lesen | BO4E Lesen (Backend) | `GET /getMeterLocationBasic` | maco-api.yaml · doc.macoapp.de | 50 |
+| Messstellenbetriebsvertrag lesen | BO4E Lesen (Backend) | `GET /getMeasuringPointOperationContractBasic` | maco-api.yaml · doc.macoapp.de | — |
+| Netzlokation lesen | BO4E Lesen (Backend) | `GET /getGridLocationBasic` | maco-api.yaml · doc.macoapp.de | 19 |
+| Netznutzungsvertrag lesen | BO4E Lesen (Backend) | `GET /getGridUsageContractBasic` | maco-api.yaml · doc.macoapp.de | — |
+| Preisblatt lesen | BO4E Lesen (Backend) | `GET /getPriceSheetBasic` | maco-api.yaml · doc.macoapp.de | 1 |
+| Schaltzeitdefinition lesen | BO4E Lesen (Backend) | `GET /getDefinitionSwitch` | doc.macoapp.de | — |
+| Steuerbare Ressource lesen | BO4E Lesen (Backend) | `GET /getControllableResourceBasic` | maco-api.yaml · doc.macoapp.de | 10 |
+| Technische Ressource lesen | BO4E Lesen (Backend) | `GET /getTechnicalResourceBasic` | maco-api.yaml · doc.macoapp.de | 10 |
+| Tranche lesen | BO4E Lesen (Backend) | `GET /getTrancheBasic` | maco-api.yaml · doc.macoapp.de | 15 |
+| Zaehlzeitdefinition lesen | BO4E Lesen (Backend) | `GET /getDefinitionCounting` | doc.macoapp.de | — |
+| Zähler lesen | BO4E Lesen (Backend) | `GET /getCounterBasic` | maco-api.yaml · doc.macoapp.de | 24 |
+| Zählerstand einer Lokation lesen | BO4E Lesen (Backend) | `GET /getEnergyAmountMeterReading` | maco-api.yaml · doc.macoapp.de | — |
+| Empfang einer Marktnachricht | MCS-Eingang | `POST /receive` | maco-api.yaml | — |
+| Absenderdaten lesen | Obsolet | `GET /lesenMarktteilnehmerAbsender` | maco-api.yaml | — |
+| Empfängerdaten lesen | Obsolet | `GET /lesenMarktteilnehmerEmpfaenger` | maco-api.yaml | — |
+| Zuordnungsemächtigung lesen (UNKNOWN) | Prozessdaten | `POST /prozessdaten/unknown/update` | maco-api.yaml | — |
+| Zuordnungsemächtigung lesen | Prozessdaten lesen (Backend) | `GET /getAllocationAuthorization` | doc.macoapp.de | — |
 
 ## Fehler und Wiederholung
 

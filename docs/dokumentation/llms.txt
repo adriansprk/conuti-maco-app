@@ -9,6 +9,8 @@
 ## Einstieg
 
 - [Prozesse Strom](https://dokumentation.macoapp.de/prozesse/strom.md): Die Strom-Prozesse der Marktkommunikation nach Marktrolle: LF, NB, MSB und weitere.
+- [ECS_LIEFERBEGINN: Lieferantenwechsel in 24 Stunden](https://dokumentation.macoapp.de/steuerprozesse/202604/ECS-lieferbeginn.md): Ein Trigger-Ereignis, und die MACO APP wickelt MaloIdent, Kündigung und Anmeldung nacheinander ab.
+- [ECS_LIEFERBEGINN: Lieferantenwechsel in 24 Stunden](https://dokumentation.macoapp.de/steuerprozesse/202610/ECS-lieferbeginn.md): Ein Trigger-Ereignis, und die MACO APP wickelt MaloIdent, Kündigung und Anmeldung nacheinander ab.
 
 ## Marktrolle LF — Lieferant
 
@@ -538,9 +540,9 @@ Die drei Referenzebenen sind hier nur gezählt, nicht aufgezählt: einzeln stehe
 
 ## Optional
 
-- [Vollständiger Index](https://dokumentation.macoapp.de/llms-index.txt): alle 3891 Seiten beider Formatversionen, eine Zeile je Seite.
+- [Vollständiger Index](https://dokumentation.macoapp.de/llms-index.txt): alle 3895 Seiten beider Formatversionen, eine Zeile je Seite.
 
 ### Kein `llms-full.txt`, und warum
 
-Der Volltext aller 3891 Zwillinge zusammen sind 116.7 MB. Das passt in kein Kontextfenster, und eine Datei, die niemand ganz liest, ist schlechter als der Verweis auf die eine Seite, die gebraucht wird. Wer den Volltext einer Seite will, holt ihren Zwilling; wer sucht, nimmt die Suche der Auslieferung.
+Der Volltext aller 3895 Zwillinge zusammen sind 117.0 MB. Das passt in kein Kontextfenster, und eine Datei, die niemand ganz liest, ist schlechter als der Verweis auf die eine Seite, die gebraucht wird. Wer den Volltext einer Seite will, holt ihren Zwilling; wer sucht, nimmt die Suche der Auslieferung.
 

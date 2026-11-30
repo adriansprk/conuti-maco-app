@@ -9,7 +9,7 @@ Downloaded from [ahb-tabellen.hochfrequenz.de](https://ahb-tabellen.hochfrequenz
 
 - **FV2510**: 488 Prüfidentifikatoren
 - **FV2604**: 495 Prüfidentifikatoren
-- **FV2610**: 487 Prüfidentifikatoren
+- **FV2610**: 483 Prüfidentifikatoren
 
 ## How to Use (for Agents)
 
@@ -1065,8 +1065,6 @@ Downloaded from [ahb-tabellen.hochfrequenz.de](https://ahb-tabellen.hochfrequenz
 | 17103 | Anforderung Brennwert / Zustandszahl | LF → NB | 1.1b | 2026-06-29 | 54 |
 | 17104 | Anfrage vom MSB Gas | MSB (Gas) → NB (Strom) | 1.1b | 2026-06-29 | 60 |
 | 17110 | Anforderung Allokationsliste | LF → NB | 1.1b | 2026-06-29 | 42 |
-| 17111 | Bestellanforderung Änderung Prognosegrundlage/ Ge… | LF → NB | 1.1b | 2026-06-29 | 55 |
-| 17112 | Bestellanforderung Änderung Gerätekonfiguration | NB → MSB | 1.1b | 2026-06-29 | 53 |
 | 17113 | Reklamation von Werten | LF → MSB (Strom), NB → MSB (Strom), ÜNB →… | 1.1b | 2026-06-29 | 88 |
 | 17115 | Sperrauftrag | LF → NB | 1.1b | 2026-06-29 | 76 |
 | 17116 | Anfrage Sperrung | NB → MSB | 1.1b | 2026-06-29 | 72 |
@@ -1076,8 +1074,6 @@ Downloaded from [ahb-tabellen.hochfrequenz.de](https://ahb-tabellen.hochfrequenz
 | 17121 | Bestellung Änderung | NB → MSB | 1.1b | 2026-06-29 | 126 |
 | 17122 | Reklamation einer Definition | LF → NB, MSB → NB, MSB → LF, NB → LF | 1.1b | 2026-06-29 | 67 |
 | 17123 | Bestellung Änderung Zählzeitdefinition | LF → NB, LF → MSB | 1.1b | 2026-06-29 | 62 |
-| 17124 | Weiterleitung/Bestellung Änderung Zählzeitdefinit… | NB → MSB | 1.1b | 2026-06-29 | 47 |
-| 17125 | Bestellung Konfigurationsänderung aufgrund Änderu… | MSB → MSB | 1.1b | 2026-06-29 | 44 |
 | 17126 | Anfrage Stammdaten Messlokation (Gas) | MSB → NB (Gas) | 1.1b | 2026-06-29 | 66 |
 | 17128 | Reklamation einer Konfiguration | NB → MSB, LF → MSB, MSB → MSB | 1.1b | 2026-06-29 | 137 |
 | 17129 | Bestellung Beendigung einer Konfiguration | NB → MSB, LF → MSB, MSB → MSB | 1.1b | 2026-06-29 | 47 |

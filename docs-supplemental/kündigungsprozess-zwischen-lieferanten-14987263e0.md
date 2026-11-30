@@ -138,50 +138,22 @@ components:
               required:
                 - prozessId
                 - eventname
-              x-apidog-ignore-properties: []
+              x--orders:
+                - prozessId
+                - eventname
+              x--ignore-properties: []
           x-apidog-refs: {}
           x-apidog-orders:
             - zusatzdaten
           required:
             - zusatzdaten
-          x-apidog-ignore-properties: []
+          x--orders:
+            - zusatzdaten
+          x--ignore-properties: []
       x-apidog-folder: ''
     PI_55016:
       type: object
       properties:
-        stammdaten:
-          type: object
-          properties:
-            MARKTLOKATION:
-              type: array
-              items:
-                type: object
-                properties:
-                  marktlokationsId:
-                    type: string
-                    description: >-
-                      Die ID der Marktlokation der der zu sperrende Zähler
-                      zugeordnet ist. | EDIFACT: SG4.IDE+24.SG5.LOC+Z16
-                    pattern: \d{11}
-                x-apidog-orders:
-                  - marktlokationsId
-                x-apidog-ignore-properties: []
-            TRANCHE:
-              type: array
-              items:
-                type: object
-                properties:
-                  tranchenId:
-                    type: string
-                    description: 'tranchenId | EDIFACT: SG4.IDE+24.SG5.LOC+Z21'
-                    pattern: \d{11}
-                x-apidog-orders:
-                  - tranchenId
-                x-apidog-ignore-properties: []
-          x-apidog-orders:
-            - MARKTLOKATION
-            - TRANCHE
-          x-apidog-ignore-properties: []
         transaktionsdaten:
           type: object
           properties:
@@ -194,24 +166,6 @@ components:
             absender:
               type: object
               properties:
-                boTyp:
-                  type: string
-                versionStruktur:
-                  type: string
-                rollencodenummer:
-                  type: string
-                  description: 'Gibt die Codenummer der Marktrolle an. | EDIFACT: SG2.NAD+MS'
-                rollencodetyp:
-                  type: string
-                  title: Rollencodetyp
-                  description: 'Rollencodetyp | EDIFACT: SG2.NAD+MS'
-                  enum:
-                    - BDEW
-                    - GS1
-                    - GLN
-                    - DVGW
-                marktrolle:
-                  type: string
                 rufnummern:
                   type: array
                   items:
@@ -223,7 +177,8 @@ components:
                         description: 'EDIFACT: SG2.NAD+MS.SG3.CTA.COM+[EM|FX|TE|AJ|AL]'
                         x-apidog-orders: []
                         properties: {}
-                        x-apidog-ignore-properties: []
+                        x--orders: []
+                        x--ignore-properties: []
                       nummerntyp:
                         type: string
                         title: Rufnummernart
@@ -241,7 +196,13 @@ components:
                     x-apidog-orders:
                       - rufnummer
                       - nummerntyp
-                    x-apidog-ignore-properties: []
+                    x--orders:
+                      - rufnummer
+                      - nummerntyp
+                    x--ignore-properties: []
+                rollencodenummer:
+                  type: string
+                  description: 'Gibt die Codenummer der Marktrolle an. | EDIFACT: SG2.NAD+MS'
                 ansprechpartner:
                   type: object
                   properties:
@@ -258,7 +219,25 @@ components:
                   x-apidog-orders:
                     - nachname
                     - eMailAdresse
-                  x-apidog-ignore-properties: []
+                  x--orders:
+                    - nachname
+                    - eMailAdresse
+                  x--ignore-properties: []
+                rollencodetyp:
+                  type: string
+                  title: Rollencodetyp
+                  description: 'Rollencodetyp | EDIFACT: SG2.NAD+MS'
+                  enum:
+                    - BDEW
+                    - GS1
+                    - GLN
+                    - DVGW
+                marktrolle:
+                  type: string
+                boTyp:
+                  type: string
+                versionStruktur:
+                  type: string
               x-apidog-orders:
                 - boTyp
                 - versionStruktur
@@ -268,22 +247,23 @@ components:
                 - rufnummern
                 - ansprechpartner
               required:
-                - boTyp
-                - versionStruktur
                 - rollencodenummer
                 - rollencodetyp
                 - marktrolle
-              x-apidog-ignore-properties: []
+                - boTyp
+                - versionStruktur
+              x--orders:
+                - rufnummern
+                - rollencodenummer
+                - ansprechpartner
+                - rollencodetyp
+                - marktrolle
+                - boTyp
+                - versionStruktur
+              x--ignore-properties: []
             empfaenger:
               type: object
               properties:
-                boTyp:
-                  type: string
-                versionStruktur:
-                  type: string
-                rollencodenummer:
-                  type: string
-                  description: 'Gibt die Codenummer der Marktrolle an. | EDIFACT: SG2.NAD+MR'
                 rollencodetyp:
                   type: string
                   title: Rollencodetyp
@@ -293,7 +273,14 @@ components:
                     - GS1
                     - GLN
                     - DVGW
+                rollencodenummer:
+                  type: string
+                  description: 'Gibt die Codenummer der Marktrolle an. | EDIFACT: SG2.NAD+MR'
                 marktrolle:
+                  type: string
+                versionStruktur:
+                  type: string
+                boTyp:
                   type: string
               x-apidog-orders:
                 - boTyp
@@ -302,12 +289,18 @@ components:
                 - rollencodetyp
                 - marktrolle
               required:
-                - boTyp
-                - versionStruktur
-                - rollencodenummer
                 - rollencodetyp
+                - rollencodenummer
                 - marktrolle
-              x-apidog-ignore-properties: []
+                - versionStruktur
+                - boTyp
+              x--orders:
+                - rollencodetyp
+                - rollencodenummer
+                - marktrolle
+                - versionStruktur
+                - boTyp
+              x--ignore-properties: []
             endezumtermin:
               type: string
               description: 'Kündigungsdatum / DTM+471 | EDIFACT: SG4.IDE+24.DTM+471'
@@ -340,15 +333,67 @@ components:
             - transaktionsgrundergaenzung
             - transaktionsgrund
             - sparte
-          x-apidog-ignore-properties: []
+          x--orders:
+            - vertragsende
+            - freitext
+            - absender
+            - empfaenger
+            - endezumtermin
+            - transaktionsgrundergaenzung
+            - transaktionsgrund
+            - sparte
+          x--ignore-properties: []
+        stammdaten:
+          type: object
+          properties:
+            MARKTLOKATION:
+              type: array
+              items:
+                type: object
+                properties:
+                  marktlokationsId:
+                    type: string
+                    description: >-
+                      Die ID der Marktlokation der der zu sperrende Zähler
+                      zugeordnet ist. | EDIFACT: SG4.IDE+24.SG5.LOC+Z16
+                    pattern: \d{11}
+                x-apidog-orders:
+                  - marktlokationsId
+                x--orders:
+                  - marktlokationsId
+                x--ignore-properties: []
+            TRANCHE:
+              type: array
+              items:
+                type: object
+                properties:
+                  tranchenId:
+                    type: string
+                    description: 'tranchenId | EDIFACT: SG4.IDE+24.SG5.LOC+Z21'
+                    pattern: \d{11}
+                x-apidog-orders:
+                  - tranchenId
+                x--orders:
+                  - tranchenId
+                x--ignore-properties: []
+          x-apidog-orders:
+            - MARKTLOKATION
+            - TRANCHE
+          x--orders:
+            - MARKTLOKATION
+            - TRANCHE
+          x--ignore-properties: []
       required:
-        - stammdaten
         - transaktionsdaten
+        - stammdaten
       description: 55016 - LFN an LFA - Kündigung
       x-apidog-orders:
         - stammdaten
         - transaktionsdaten
-      x-apidog-ignore-properties: []
+      x--orders:
+        - transaktionsdaten
+        - stammdaten
+      x--ignore-properties: []
       x-apidog-folder: ''
     EVENT_SUCCESS:
       type: object
@@ -376,7 +421,10 @@ components:
       x-apidog-orders:
         - businessKey
         - message
-      x-apidog-ignore-properties: []
+      x--orders:
+        - businessKey
+        - message
+      x--ignore-properties: []
       x-apidog-folder: ''
     EVENT_FAIL:
       type: object
@@ -395,7 +443,10 @@ components:
       x-apidog-orders:
         - errorCode
         - message
-      x-apidog-ignore-properties: []
+      x--orders:
+        - errorCode
+        - message
+      x--ignore-properties: []
       x-apidog-folder: ''
   securitySchemes:
     bearer:

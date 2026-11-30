@@ -1,6 +1,6 @@
 {
   "version": "4.0.0-strom-source-index",
-  "manifest_sha256": "452909d1a307891188c7c87843f94a96a319a275165e3e428c69f2358592c1c0",
+  "manifest_sha256": "8a988fb9dbc5fb25b70cdd840d2d4ebe92748eef29b6e659c33a906143340464",
   "description": "Strom source discovery only. Read the linked pages; do not infer process branches from SVG order.",
   "source_files": {
     "new": 3445,
@@ -157,11 +157,7 @@
         "docs-offline/prozessdoku/202604/NB/WiM-Teil2-stornierung-von-zaehlerstaenden-vom-nb.md",
         "docs-offline/prozessdoku/202604/NB/WiM-Teil2-stornierung-werte-vom-msb-der-marktlokation.md",
         "docs-offline/prozessdoku/202604/UENB/WiM-Teil2-stornierung-werte-vom-msb-der-marktlokation.md",
-        "docs-offline/schnittstellen/202610/trigger/events/LF-START_VERSAND_STORNO_MSCONS.md",
-        "docs-offline/schnittstellen/202610/trigger/events/MSB-START_VERSAND_STORNO_MSCONS.md",
         "docs-offline/schnittstellen/202610/trigger/events/NB-START_VERSAND_STORNO_MSCONS.md",
-        "docs-offline/schnittstellen/202604/trigger/events/LF-START_VERSAND_STORNO_MSCONS.md",
-        "docs-offline/schnittstellen/202604/trigger/events/MSB-START_VERSAND_STORNO_MSCONS.md",
         "docs-offline/schnittstellen/202604/trigger/events/NB-START_VERSAND_STORNO_MSCONS.md",
         "docs-supplemental/prozessdaten-aktualiseren-14017182e0.md",
         "docs-supplemental/prozessdaten-erstellen-14017183e0.md",
@@ -6469,6 +6465,7 @@
         "docs-offline/bo4e/202610/com/Lastprofil.md",
         "docs-offline/bo4e/202610/com/Menge.md",
         "docs-offline/bo4e/202610/com/Vertragskonditionen.md",
+        "docs-offline/steuerprozesse/202610/ECS-lieferbeginn.md",
         "docs-offline/bo4e/202604/bo/Ansprechpartner.md",
         "docs-offline/bo4e/202604/bo/Bilanzierung.md",
         "docs-offline/bo4e/202604/bo/Bilanzkreis.md",
@@ -6486,7 +6483,8 @@
         "docs-offline/bo4e/202604/com/Lastprofil.md",
         "docs-offline/bo4e/202604/com/Menge.md",
         "docs-offline/bo4e/202604/com/Rufnummer.md",
-        "docs-offline/bo4e/202604/com/Vertragskonditionen.md"
+        "docs-offline/bo4e/202604/com/Vertragskonditionen.md",
+        "docs-offline/steuerprozesse/202604/ECS-lieferbeginn.md"
       ],
       "44002": [
         "docs-offline/referenz/202610/ebd/E_3007.md",
@@ -6512,6 +6510,7 @@
         "docs-offline/bo4e/202610/com/Vertragskonditionen.md",
         "docs-offline/bo4e/202610/com/Zaehlwerk.md",
         "docs-offline/bo4e/202610/com/Zeitraum.md",
+        "docs-offline/steuerprozesse/202610/ECS-lieferbeginn.md",
         "docs-offline/bo4e/202604/bo/Ansprechpartner.md",
         "docs-offline/bo4e/202604/bo/Bilanzierung.md",
         "docs-offline/bo4e/202604/bo/Bilanzkreis.md",
@@ -6534,7 +6533,8 @@
         "docs-offline/bo4e/202604/com/Tagesparameter.md",
         "docs-offline/bo4e/202604/com/Vertragskonditionen.md",
         "docs-offline/bo4e/202604/com/Zaehlwerk.md",
-        "docs-offline/bo4e/202604/com/Zeitraum.md"
+        "docs-offline/bo4e/202604/com/Zeitraum.md",
+        "docs-offline/steuerprozesse/202604/ECS-lieferbeginn.md"
       ],
       "44003": [
         "docs-offline/referenz/202610/ebd/E_3005.md",
@@ -6544,11 +6544,13 @@
         "docs-offline/bo4e/202610/bo/Marktlokation.md",
         "docs-offline/bo4e/202610/bo/Marktteilnehmer.md",
         "docs-offline/bo4e/202610/cdoc/Transaktionsdaten.md",
+        "docs-offline/steuerprozesse/202610/ECS-lieferbeginn.md",
         "docs-offline/bo4e/202604/bo/Ansprechpartner.md",
         "docs-offline/bo4e/202604/bo/Marktlokation.md",
         "docs-offline/bo4e/202604/bo/Marktteilnehmer.md",
         "docs-offline/bo4e/202604/cdoc/Transaktionsdaten.md",
-        "docs-offline/bo4e/202604/com/Rufnummer.md"
+        "docs-offline/bo4e/202604/com/Rufnummer.md",
+        "docs-offline/steuerprozesse/202604/ECS-lieferbeginn.md"
       ],
       "44004": [
         "docs-offline/schnittstellen/202610/trigger/events/LF-START_LIEFERENDE.md",
@@ -6805,6 +6807,7 @@
         "docs-offline/bo4e/202610/com/Adresse.md",
         "docs-offline/bo4e/202610/com/AdresszusatzInformation.md",
         "docs-offline/bo4e/202610/com/ExterneReferenz.md",
+        "docs-offline/steuerprozesse/202610/ECS-lieferbeginn.md",
         "docs-offline/bo4e/202604/bo/Ansprechpartner.md",
         "docs-offline/bo4e/202604/bo/Geschaeftspartner.md",
         "docs-offline/bo4e/202604/bo/Marktlokation.md",
@@ -6816,7 +6819,8 @@
         "docs-offline/bo4e/202604/com/Adresse.md",
         "docs-offline/bo4e/202604/com/AdresszusatzInformation.md",
         "docs-offline/bo4e/202604/com/ExterneReferenz.md",
-        "docs-offline/bo4e/202604/com/Rufnummer.md"
+        "docs-offline/bo4e/202604/com/Rufnummer.md",
+        "docs-offline/steuerprozesse/202604/ECS-lieferbeginn.md"
       ],
       "44017": [
         "docs-offline/schnittstellen/202610/trigger/events/LF-START_KUENDIGUNG.md",
@@ -6832,6 +6836,7 @@
         "docs-offline/bo4e/202610/com/AdresszusatzInformation.md",
         "docs-offline/bo4e/202610/com/ExterneReferenz.md",
         "docs-offline/bo4e/202610/com/Menge.md",
+        "docs-offline/steuerprozesse/202610/ECS-lieferbeginn.md",
         "docs-offline/bo4e/202604/bo/Ansprechpartner.md",
         "docs-offline/bo4e/202604/bo/Geschaeftspartner.md",
         "docs-offline/bo4e/202604/bo/Marktlokation.md",
@@ -6842,7 +6847,8 @@
         "docs-offline/bo4e/202604/com/AdresszusatzInformation.md",
         "docs-offline/bo4e/202604/com/ExterneReferenz.md",
         "docs-offline/bo4e/202604/com/Menge.md",
-        "docs-offline/bo4e/202604/com/Rufnummer.md"
+        "docs-offline/bo4e/202604/com/Rufnummer.md",
+        "docs-offline/steuerprozesse/202604/ECS-lieferbeginn.md"
       ],
       "44018": [
         "docs-offline/schnittstellen/202610/trigger/events/LF-START_KUENDIGUNG.md",
@@ -6854,13 +6860,15 @@
         "docs-offline/bo4e/202610/cdoc/Transaktionsdaten.md",
         "docs-offline/bo4e/202610/com/Vertragskonditionen.md",
         "docs-offline/bo4e/202610/com/Zeitraum.md",
+        "docs-offline/steuerprozesse/202610/ECS-lieferbeginn.md",
         "docs-offline/bo4e/202604/bo/Ansprechpartner.md",
         "docs-offline/bo4e/202604/bo/Marktlokation.md",
         "docs-offline/bo4e/202604/bo/Marktteilnehmer.md",
         "docs-offline/bo4e/202604/cdoc/Transaktionsdaten.md",
         "docs-offline/bo4e/202604/com/Rufnummer.md",
         "docs-offline/bo4e/202604/com/Vertragskonditionen.md",
-        "docs-offline/bo4e/202604/com/Zeitraum.md"
+        "docs-offline/bo4e/202604/com/Zeitraum.md",
+        "docs-offline/steuerprozesse/202604/ECS-lieferbeginn.md"
       ],
       "44019": [
         "docs-offline/bo4e/202610/bo/Bilanzierung.md",
@@ -8215,6 +8223,7 @@
         "docs-offline/bo4e/202610/com/Produktpaket.md",
         "docs-offline/bo4e/202610/com/Rufnummer.md",
         "docs-offline/bo4e/202610/com/Vertragskonditionen.md",
+        "docs-offline/steuerprozesse/202610/ECS-lieferbeginn.md",
         "docs-offline/bo4e/202604/bo/Ansprechpartner.md",
         "docs-offline/bo4e/202604/bo/Geschaeftspartner.md",
         "docs-offline/bo4e/202604/bo/Marktlokation.md",
@@ -8227,7 +8236,8 @@
         "docs-offline/bo4e/202604/com/Produkt.md",
         "docs-offline/bo4e/202604/com/Produktpaket.md",
         "docs-offline/bo4e/202604/com/Rufnummer.md",
-        "docs-offline/bo4e/202604/com/Vertragskonditionen.md"
+        "docs-offline/bo4e/202604/com/Vertragskonditionen.md",
+        "docs-offline/steuerprozesse/202604/ECS-lieferbeginn.md"
       ],
       "55002": [
         "docs-offline/schnittstellen/202610/pruefi/UTILMD/PI_55002.md",
@@ -8269,6 +8279,7 @@
         "docs-offline/bo4e/202610/bo/TechnischeRessource.md",
         "docs-offline/bo4e/202610/bo/Vertrag.md",
         "docs-offline/bo4e/202610/cdoc/Transaktionsdaten.md",
+        "docs-offline/steuerprozesse/202610/ECS-lieferbeginn.md",
         "docs-offline/bo4e/202604/bo/Ansprechpartner.md",
         "docs-offline/bo4e/202604/bo/Marktlokation.md",
         "docs-offline/bo4e/202604/bo/Marktteilnehmer.md",
@@ -8278,7 +8289,8 @@
         "docs-offline/bo4e/202604/bo/TechnischeRessource.md",
         "docs-offline/bo4e/202604/bo/Vertrag.md",
         "docs-offline/bo4e/202604/cdoc/Transaktionsdaten.md",
-        "docs-offline/bo4e/202604/com/Rufnummer.md"
+        "docs-offline/bo4e/202604/com/Rufnummer.md",
+        "docs-offline/steuerprozesse/202604/ECS-lieferbeginn.md"
       ],
       "55003": [
         "docs-offline/schnittstellen/202610/pruefi/UTILMD/PI_55003.md",
@@ -8318,10 +8330,12 @@
         "docs-offline/bo4e/202610/cdoc/Transaktionsdaten.md",
         "docs-offline/bo4e/202610/com/Produkt.md",
         "docs-offline/bo4e/202610/com/Produktpaket.md",
+        "docs-offline/steuerprozesse/202610/ECS-lieferbeginn.md",
         "docs-offline/bo4e/202604/bo/Ansprechpartner.md",
         "docs-offline/bo4e/202604/bo/Marktteilnehmer.md",
         "docs-offline/bo4e/202604/cdoc/Transaktionsdaten.md",
-        "docs-offline/bo4e/202604/com/Rufnummer.md"
+        "docs-offline/bo4e/202604/com/Rufnummer.md",
+        "docs-offline/steuerprozesse/202604/ECS-lieferbeginn.md"
       ],
       "55004": [
         "docs-offline/schnittstellen/202610/pruefi/UTILMD/PI_55004.md",
@@ -8798,12 +8812,14 @@
         "docs-offline/bo4e/202610/bo/Tranche.md",
         "docs-offline/bo4e/202610/bo/Vertrag.md",
         "docs-offline/bo4e/202610/cdoc/Transaktionsdaten.md",
+        "docs-offline/steuerprozesse/202610/ECS-lieferbeginn.md",
         "docs-offline/bo4e/202604/bo/Ansprechpartner.md",
         "docs-offline/bo4e/202604/bo/Marktlokation.md",
         "docs-offline/bo4e/202604/bo/Tranche.md",
         "docs-offline/bo4e/202604/bo/Vertrag.md",
         "docs-offline/bo4e/202604/cdoc/Transaktionsdaten.md",
-        "docs-offline/bo4e/202604/com/Rufnummer.md"
+        "docs-offline/bo4e/202604/com/Rufnummer.md",
+        "docs-offline/steuerprozesse/202604/ECS-lieferbeginn.md"
       ],
       "55017": [
         "docs-offline/schnittstellen/202610/pruefi/UTILMD/PI_55017.md",
@@ -8826,11 +8842,13 @@
         "docs-offline/bo4e/202610/bo/Vertrag.md",
         "docs-offline/bo4e/202610/cdoc/Transaktionsdaten.md",
         "docs-offline/bo4e/202610/com/Menge.md",
+        "docs-offline/steuerprozesse/202610/ECS-lieferbeginn.md",
         "docs-offline/bo4e/202604/bo/Ansprechpartner.md",
         "docs-offline/bo4e/202604/bo/Vertrag.md",
         "docs-offline/bo4e/202604/cdoc/Transaktionsdaten.md",
         "docs-offline/bo4e/202604/com/Menge.md",
-        "docs-offline/bo4e/202604/com/Rufnummer.md"
+        "docs-offline/bo4e/202604/com/Rufnummer.md",
+        "docs-offline/steuerprozesse/202604/ECS-lieferbeginn.md"
       ],
       "55018": [
         "docs-offline/schnittstellen/202610/pruefi/UTILMD/PI_55018.md",
@@ -8853,11 +8871,13 @@
         "docs-offline/bo4e/202610/cdoc/Transaktionsdaten.md",
         "docs-offline/bo4e/202610/com/Vertragskonditionen.md",
         "docs-offline/bo4e/202610/com/Zeitraum.md",
+        "docs-offline/steuerprozesse/202610/ECS-lieferbeginn.md",
         "docs-offline/bo4e/202604/bo/Ansprechpartner.md",
         "docs-offline/bo4e/202604/cdoc/Transaktionsdaten.md",
         "docs-offline/bo4e/202604/com/Rufnummer.md",
         "docs-offline/bo4e/202604/com/Vertragskonditionen.md",
-        "docs-offline/bo4e/202604/com/Zeitraum.md"
+        "docs-offline/bo4e/202604/com/Zeitraum.md",
+        "docs-offline/steuerprozesse/202604/ECS-lieferbeginn.md"
       ],
       "55022": [
         "docs-offline/schnittstellen/202610/pruefi/UTILMD/PI_55022.md",
@@ -9972,6 +9992,7 @@
         "docs-offline/bo4e/202610/com/Abtretungserklaerung.md",
         "docs-offline/bo4e/202610/com/Produkt.md",
         "docs-offline/bo4e/202610/com/Produktpaket.md",
+        "docs-offline/steuerprozesse/202610/ECS-lieferbeginn.md",
         "docs-offline/bo4e/202604/bo/Ansprechpartner.md",
         "docs-offline/bo4e/202604/bo/Marktlokation.md",
         "docs-offline/bo4e/202604/bo/Tranche.md",
@@ -9980,7 +10001,8 @@
         "docs-offline/bo4e/202604/com/Abtretungserklaerung.md",
         "docs-offline/bo4e/202604/com/Produkt.md",
         "docs-offline/bo4e/202604/com/Produktpaket.md",
-        "docs-offline/bo4e/202604/com/Rufnummer.md"
+        "docs-offline/bo4e/202604/com/Rufnummer.md",
+        "docs-offline/steuerprozesse/202604/ECS-lieferbeginn.md"
       ],
       "55078": [
         "docs-offline/schnittstellen/202610/pruefi/UTILMD/PI_55078.md",
@@ -10019,6 +10041,7 @@
         "docs-offline/bo4e/202610/bo/Vertrag.md",
         "docs-offline/bo4e/202610/cdoc/Transaktionsdaten.md",
         "docs-offline/bo4e/202610/com/Menge.md",
+        "docs-offline/steuerprozesse/202610/ECS-lieferbeginn.md",
         "docs-offline/bo4e/202604/bo/Ansprechpartner.md",
         "docs-offline/bo4e/202604/bo/Marktlokation.md",
         "docs-offline/bo4e/202604/bo/Marktteilnehmer.md",
@@ -10030,7 +10053,8 @@
         "docs-offline/bo4e/202604/bo/Vertrag.md",
         "docs-offline/bo4e/202604/cdoc/Transaktionsdaten.md",
         "docs-offline/bo4e/202604/com/Menge.md",
-        "docs-offline/bo4e/202604/com/Rufnummer.md"
+        "docs-offline/bo4e/202604/com/Rufnummer.md",
+        "docs-offline/steuerprozesse/202604/ECS-lieferbeginn.md"
       ],
       "55080": [
         "docs-offline/schnittstellen/202610/pruefi/UTILMD/PI_55080.md",
@@ -10065,9 +10089,11 @@
         "docs-offline/bo4e/202610/cdoc/Transaktionsdaten.md",
         "docs-offline/bo4e/202610/com/Produkt.md",
         "docs-offline/bo4e/202610/com/Produktpaket.md",
+        "docs-offline/steuerprozesse/202610/ECS-lieferbeginn.md",
         "docs-offline/bo4e/202604/bo/Ansprechpartner.md",
         "docs-offline/bo4e/202604/cdoc/Transaktionsdaten.md",
-        "docs-offline/bo4e/202604/com/Rufnummer.md"
+        "docs-offline/bo4e/202604/com/Rufnummer.md",
+        "docs-offline/steuerprozesse/202604/ECS-lieferbeginn.md"
       ],
       "55095": [
         "docs-offline/schnittstellen/202610/pruefi/UTILMD/PI_55095.md",
@@ -15658,6 +15684,8 @@
       "START_ABO_PROFILE": [
         "docs-offline/prozessdoku/202610/LF/MaBiS-beendigung-eines-abonnements-von-normierten-profilen-und-profilscharen-vom-lf-bzw-uenb-an-nb.md",
         "docs-offline/prozessdoku/202610/LF/MaBiS-start-eines-abonnements-von-normierten-profilen-und-profilscharen-vom-lf-bzw-uenb-an-nb.md",
+        "docs-offline/prozessdoku/202604/LF/MaBiS-beendigung-eines-abonnements-von-normierten-profilen-und-profilscharen-vom-lf-bzw-uenb-an-nb.md",
+        "docs-offline/prozessdoku/202604/LF/MaBiS-start-eines-abonnements-von-normierten-profilen-und-profilscharen-vom-lf-bzw-uenb-an-nb.md",
         "docs-offline/schnittstellen/202610/trigger/events/LF-START_ABO_PROFILE.md",
         "docs-offline/schnittstellen/202604/trigger/events/LF-START_ABO_PROFILE.md",
         "docs-supplemental/start-eines-abonnements-von-normierten-profilen-und-profilscharen-vom-lf-bzw-ünb-an-nb-2430570m0.md",
@@ -16094,7 +16122,13 @@
         "docs-offline/bo4e/202604/cdoc/Transaktionsdaten.md",
         "docs-offline/bo4e/202604/cdoc/Zusatzdaten.md"
       ],
+      "START_BESTELLUNG_ANGEB": [
+        "docs-offline/prozessdoku/202610/LF/GPKE-Teil3-bestellung-einer-konfiguration-vom-lf-an-msb.md",
+        "docs-offline/prozessdoku/202604/LF/GPKE-Teil3-bestellung-einer-konfiguration-vom-lf-an-msb.md"
+      ],
       "START_BESTELLUNG_ANGEBOT_KONFIGURATION": [
+        "docs-offline/prozessdoku/202610/LF/GPKE-Teil3-bestellung-einer-konfiguration-vom-lf-an-msb.md",
+        "docs-offline/prozessdoku/202604/LF/GPKE-Teil3-bestellung-einer-konfiguration-vom-lf-an-msb.md",
         "docs-offline/schnittstellen/202610/trigger/events/LF-START_BESTELLUNG_ANGEBOT_KONFIGURATION.md",
         "docs-offline/schnittstellen/202604/trigger/events/LF-START_BESTELLUNG_ANGEBOT_KONFIGURATION.md",
         "docs-supplemental/bestellung-einer-konfiguration-vom-lf-an-msb-lf-1677424m0.md",
@@ -16497,7 +16531,9 @@
       "START_KUENDIGUNG": [
         "docs-offline/prozessdoku/202610/LF--LFN/GPKE-Teil2-kuendigung.md",
         "docs-offline/prozessdoku/202604/LF--LFN/GPKE-Teil2-kuendigung.md",
+        "docs-offline/schnittstellen/202610/trigger/events/LF-ECS_LIEFERBEGINN.md",
         "docs-offline/schnittstellen/202610/trigger/events/LF-START_KUENDIGUNG.md",
+        "docs-offline/schnittstellen/202604/trigger/events/LF-ECS_LIEFERBEGINN.md",
         "docs-offline/schnittstellen/202604/trigger/events/LF-START_KUENDIGUNG.md",
         "docs-supplemental/changelog.md",
         "docs-supplemental/kündigungsprozess-zwischen-lieferanten-14987263e0.md",
@@ -16537,7 +16573,9 @@
         "docs-offline/prozessdoku/202610/LF/GPKE-Teil2-neuanlage.md",
         "docs-offline/prozessdoku/202604/LF--LFN/GPKE-Teil2-lieferbeginn.md",
         "docs-offline/prozessdoku/202604/LF/GPKE-Teil2-neuanlage.md",
+        "docs-offline/schnittstellen/202610/trigger/events/LF-ECS_LIEFERBEGINN.md",
         "docs-offline/schnittstellen/202610/trigger/events/LF-START_LIEFERBEGINN.md",
+        "docs-offline/schnittstellen/202604/trigger/events/LF-ECS_LIEFERBEGINN.md",
         "docs-offline/schnittstellen/202604/trigger/events/LF-START_LIEFERBEGINN.md",
         "docs-supplemental/changelog.md",
         "docs-supplemental/lieferbeginn-14992210e0.md",
@@ -16588,10 +16626,13 @@
         "docs-offline/bo4e/202604/cdoc/Zusatzdaten.md"
       ],
       "START_MALOIDENT": [
+        "docs-offline/prozessdoku/202610/LF/GPKE-Teil2-ermittlung-der-malo-id-der-marktlokation.md",
+        "docs-offline/prozessdoku/202604/LF/GPKE-Teil2-ermittlung-der-malo-id-der-marktlokation.md",
+        "docs-offline/schnittstellen/202610/trigger/events/LF-ECS_LIEFERBEGINN.md",
         "docs-offline/schnittstellen/202610/trigger/events/LF-START_MALOIDENT.md",
+        "docs-offline/schnittstellen/202604/trigger/events/LF-ECS_LIEFERBEGINN.md",
         "docs-offline/schnittstellen/202604/trigger/events/LF-START_MALOIDENT.md",
         "docs-offline/schnittstellen/backend-api/lf.md",
-        "docs-offline/schnittstellen/backend-api/nb.md",
         "docs-supplemental/changelog.md",
         "docs-supplemental/identifikation-einer-marktlokation-14987188e0.md",
         "docs-supplemental/identifikation-einer-marktlokation-16024919e0.md",
@@ -17011,7 +17052,13 @@
         "docs-offline/bo4e/202604/cdoc/Transaktionsdaten.md",
         "docs-offline/bo4e/202604/cdoc/Zusatzdaten.md"
       ],
+      "START_VERSAND_BEED_WE": [
+        "docs-offline/prozessdoku/202610/MSB/WiM-Teil2-beendigung-der-uebermittlung-von-werten-an-esa-durch-msb.md",
+        "docs-offline/prozessdoku/202604/MSB/WiM-Teil2-beendigung-der-uebermittlung-von-werten-an-esa-durch-msb.md"
+      ],
       "START_VERSAND_BEED_WERTE": [
+        "docs-offline/prozessdoku/202610/MSB/WiM-Teil2-beendigung-der-uebermittlung-von-werten-an-esa-durch-msb.md",
+        "docs-offline/prozessdoku/202604/MSB/WiM-Teil2-beendigung-der-uebermittlung-von-werten-an-esa-durch-msb.md",
         "docs-offline/schnittstellen/202610/trigger/events/MSB-START_VERSAND_BEED_WERTE.md",
         "docs-offline/schnittstellen/202604/trigger/events/MSB-START_VERSAND_BEED_WERTE.md",
         "docs-offline/bo4e/202610/cdoc/Transaktionsdaten.md",
@@ -17154,7 +17201,15 @@
         "docs-offline/prozessdoku/202610/MSB/WiM-Teil1-abrechnung-messstellenbetrieb-mit-ims-gegenueber-dem-nb.md",
         "docs-offline/prozessdoku/202610/MSB/WiM-Teil2-abrechnung-einer-fuer-den-esa-erbrachten-leistung.md",
         "docs-offline/prozessdoku/202610/MSB/awh-prozesse-zur-anderung-der-technik-an-lokationen-abrechnung-leistungen-des-preisblatts-b-des-msb-zwischen-msb-und-lf.md",
-        "docs-offline/prozessdoku/202610/MSB/awh-prozesse-zur-anderung-der-technik-an-lokationen-abrechnung-leistungen-des-preisblatts-b-des-msb-zwischen-msb-und-nb.md"
+        "docs-offline/prozessdoku/202610/MSB/awh-prozesse-zur-anderung-der-technik-an-lokationen-abrechnung-leistungen-des-preisblatts-b-des-msb-zwischen-msb-und-nb.md",
+        "docs-offline/prozessdoku/202604/MSB--MSBA/WiM-Teil1-abrechnung-von-dienstleistungen.md",
+        "docs-offline/prozessdoku/202604/MSB/GPKE-Teil3-abrechnung-leistungen-des-preisblatts-a-des-msb-zwischen-msb-und-lf.md",
+        "docs-offline/prozessdoku/202604/MSB/GPKE-Teil3-abrechnung-leistungen-des-preisblatts-a-des-msb-zwischen-msb-und-nb.md",
+        "docs-offline/prozessdoku/202604/MSB/WiM-Teil1-abrechnung-messstellenbetrieb-gegenueber-dem-lf.md",
+        "docs-offline/prozessdoku/202604/MSB/WiM-Teil1-abrechnung-messstellenbetrieb-mit-ims-gegenueber-dem-nb.md",
+        "docs-offline/prozessdoku/202604/MSB/WiM-Teil2-abrechnung-einer-fuer-den-esa-erbrachten-leistung.md",
+        "docs-offline/prozessdoku/202604/MSB/awh-prozesse-zur-anderung-der-technik-an-lokationen-abrechnung-leistungen-des-preisblatts-b-des-msb-zwischen-msb-und-lf.md",
+        "docs-offline/prozessdoku/202604/MSB/awh-prozesse-zur-anderung-der-technik-an-lokationen-abrechnung-leistungen-des-preisblatts-b-des-msb-zwischen-msb-und-nb.md"
       ],
       "START_VERSAND_RECHNUNG": [
         "docs-offline/prozessdoku/202610/MSB--MSBA/WiM-Teil1-abrechnung-von-dienstleistungen.md",
@@ -17165,6 +17220,14 @@
         "docs-offline/prozessdoku/202610/MSB/WiM-Teil2-abrechnung-einer-fuer-den-esa-erbrachten-leistung.md",
         "docs-offline/prozessdoku/202610/MSB/awh-prozesse-zur-anderung-der-technik-an-lokationen-abrechnung-leistungen-des-preisblatts-b-des-msb-zwischen-msb-und-lf.md",
         "docs-offline/prozessdoku/202610/MSB/awh-prozesse-zur-anderung-der-technik-an-lokationen-abrechnung-leistungen-des-preisblatts-b-des-msb-zwischen-msb-und-nb.md",
+        "docs-offline/prozessdoku/202604/MSB--MSBA/WiM-Teil1-abrechnung-von-dienstleistungen.md",
+        "docs-offline/prozessdoku/202604/MSB/GPKE-Teil3-abrechnung-leistungen-des-preisblatts-a-des-msb-zwischen-msb-und-lf.md",
+        "docs-offline/prozessdoku/202604/MSB/GPKE-Teil3-abrechnung-leistungen-des-preisblatts-a-des-msb-zwischen-msb-und-nb.md",
+        "docs-offline/prozessdoku/202604/MSB/WiM-Teil1-abrechnung-messstellenbetrieb-gegenueber-dem-lf.md",
+        "docs-offline/prozessdoku/202604/MSB/WiM-Teil1-abrechnung-messstellenbetrieb-mit-ims-gegenueber-dem-nb.md",
+        "docs-offline/prozessdoku/202604/MSB/WiM-Teil2-abrechnung-einer-fuer-den-esa-erbrachten-leistung.md",
+        "docs-offline/prozessdoku/202604/MSB/awh-prozesse-zur-anderung-der-technik-an-lokationen-abrechnung-leistungen-des-preisblatts-b-des-msb-zwischen-msb-und-lf.md",
+        "docs-offline/prozessdoku/202604/MSB/awh-prozesse-zur-anderung-der-technik-an-lokationen-abrechnung-leistungen-des-preisblatts-b-des-msb-zwischen-msb-und-nb.md",
         "docs-offline/schnittstellen/202610/trigger/events/MSB-START_VERSAND_RECHNUNG.md",
         "docs-offline/schnittstellen/202604/trigger/events/MSB-START_VERSAND_RECHNUNG.md",
         "docs-offline/bo4e/202610/cdoc/ProcessData.md",
@@ -17273,14 +17336,32 @@
         "docs-offline/bo4e/202604/cdoc/Transaktionsdaten.md",
         "docs-offline/bo4e/202604/cdoc/Zusatzdaten.md"
       ],
+      "START_VERSAND_STORNO_": [
+        "docs-offline/prozessdoku/202610/LF/WiM-Teil2-stornierung-von-zaehlerstaenden-vom-lf.md",
+        "docs-offline/prozessdoku/202610/MSB--MSB-MELO/WiM-Teil2-stornierung-werte-vom-msb-der-messlokation.md",
+        "docs-offline/prozessdoku/202610/MSB/WiM-Teil2-stornierung-werte-vom-msb-der-marktlokation.md",
+        "docs-offline/prozessdoku/202610/NB/GPKE-Teil2-uebermittlung-des-lieferscheins-zur-netznutzungsabrechnung.md",
+        "docs-offline/prozessdoku/202610/NB/WiM-Teil2-stornierung-von-zaehlerstaenden-vom-nb.md",
+        "docs-offline/prozessdoku/202604/LF/WiM-Teil2-stornierung-von-zaehlerstaenden-vom-lf.md",
+        "docs-offline/prozessdoku/202604/MSB--MSB-MELO/WiM-Teil2-stornierung-werte-vom-msb-der-messlokation.md",
+        "docs-offline/prozessdoku/202604/MSB/WiM-Teil2-stornierung-werte-vom-msb-der-marktlokation.md",
+        "docs-offline/prozessdoku/202604/NB/GPKE-Teil2-uebermittlung-des-lieferscheins-zur-netznutzungsabrechnung.md",
+        "docs-offline/prozessdoku/202604/NB/WiM-Teil2-stornierung-von-zaehlerstaenden-vom-nb.md"
+      ],
       "START_VERSAND_STORNO_MSCONS": [
         "docs-offline/schnittstellen/202610/pruefi/MSCONS/PI_13006.md",
         "docs-offline/schnittstellen/202604/pruefi/MSCONS/PI_13006.md",
-        "docs-offline/schnittstellen/202610/trigger/events/LF-START_VERSAND_STORNO_MSCONS.md",
-        "docs-offline/schnittstellen/202610/trigger/events/MSB-START_VERSAND_STORNO_MSCONS.md",
+        "docs-offline/prozessdoku/202610/LF/WiM-Teil2-stornierung-von-zaehlerstaenden-vom-lf.md",
+        "docs-offline/prozessdoku/202610/MSB--MSB-MELO/WiM-Teil2-stornierung-werte-vom-msb-der-messlokation.md",
+        "docs-offline/prozessdoku/202610/MSB/WiM-Teil2-stornierung-werte-vom-msb-der-marktlokation.md",
+        "docs-offline/prozessdoku/202610/NB/GPKE-Teil2-uebermittlung-des-lieferscheins-zur-netznutzungsabrechnung.md",
+        "docs-offline/prozessdoku/202610/NB/WiM-Teil2-stornierung-von-zaehlerstaenden-vom-nb.md",
+        "docs-offline/prozessdoku/202604/LF/WiM-Teil2-stornierung-von-zaehlerstaenden-vom-lf.md",
+        "docs-offline/prozessdoku/202604/MSB--MSB-MELO/WiM-Teil2-stornierung-werte-vom-msb-der-messlokation.md",
+        "docs-offline/prozessdoku/202604/MSB/WiM-Teil2-stornierung-werte-vom-msb-der-marktlokation.md",
+        "docs-offline/prozessdoku/202604/NB/GPKE-Teil2-uebermittlung-des-lieferscheins-zur-netznutzungsabrechnung.md",
+        "docs-offline/prozessdoku/202604/NB/WiM-Teil2-stornierung-von-zaehlerstaenden-vom-nb.md",
         "docs-offline/schnittstellen/202610/trigger/events/NB-START_VERSAND_STORNO_MSCONS.md",
-        "docs-offline/schnittstellen/202604/trigger/events/LF-START_VERSAND_STORNO_MSCONS.md",
-        "docs-offline/schnittstellen/202604/trigger/events/MSB-START_VERSAND_STORNO_MSCONS.md",
         "docs-offline/schnittstellen/202604/trigger/events/NB-START_VERSAND_STORNO_MSCONS.md",
         "docs-supplemental/änderungsprotokoll-bo4e-objekte-1259115m0.md",
         "docs-supplemental/übermittlung-des-lieferscheins-zur-netznutzungsabrechnung-rolle-nb-1946224m0.md",
@@ -56076,12 +56157,25 @@
         "has_mermaid": false,
         "has_svg": false
       },
+      "docs-offline/schnittstellen/202604/trigger/events/LF-ECS_LIEFERBEGINN.md": {
+        "path": "docs-offline/schnittstellen/202604/trigger/events/LF-ECS_LIEFERBEGINN.md",
+        "source": "new",
+        "url": "https://dokumentation.macoapp.de/schnittstellen/202604/trigger/events/LF-ECS_LIEFERBEGINN.md",
+        "version": "202604",
+        "industry": "shared",
+        "role": null,
+        "perspective": null,
+        "kind": "interface",
+        "title": "[LF] ECS_LIEFERBEGINN",
+        "has_mermaid": false,
+        "has_svg": false
+      },
       "docs-offline/schnittstellen/202604/trigger/events/LF-START_ABO_PROFILE.md": {
         "path": "docs-offline/schnittstellen/202604/trigger/events/LF-START_ABO_PROFILE.md",
         "source": "new",
         "url": "https://dokumentation.macoapp.de/schnittstellen/202604/trigger/events/LF-START_ABO_PROFILE.md",
         "version": "202604",
-        "industry": "shared",
+        "industry": "strom",
         "role": null,
         "perspective": null,
         "kind": "interface",
@@ -56237,7 +56331,7 @@
         "source": "new",
         "url": "https://dokumentation.macoapp.de/schnittstellen/202604/trigger/events/LF-START_BESTELLUNG_ANGEBOT_KONFIGURATION.md",
         "version": "202604",
-        "industry": "shared",
+        "industry": "strom",
         "role": null,
         "perspective": null,
         "kind": "interface",
@@ -56393,7 +56487,7 @@
         "source": "new",
         "url": "https://dokumentation.macoapp.de/schnittstellen/202604/trigger/events/LF-START_MALOIDENT.md",
         "version": "202604",
-        "industry": "shared",
+        "industry": "strom",
         "role": null,
         "perspective": null,
         "kind": "interface",
@@ -56593,19 +56687,6 @@
         "perspective": null,
         "kind": "interface",
         "title": "[LF] START_VERSAND_STOERUNGSMELDUNG",
-        "has_mermaid": false,
-        "has_svg": false
-      },
-      "docs-offline/schnittstellen/202604/trigger/events/LF-START_VERSAND_STORNO_MSCONS.md": {
-        "path": "docs-offline/schnittstellen/202604/trigger/events/LF-START_VERSAND_STORNO_MSCONS.md",
-        "source": "new",
-        "url": "https://dokumentation.macoapp.de/schnittstellen/202604/trigger/events/LF-START_VERSAND_STORNO_MSCONS.md",
-        "version": "202604",
-        "industry": "shared",
-        "role": null,
-        "perspective": null,
-        "kind": "interface",
-        "title": "[LF] START_VERSAND_STORNO_MSCONS",
         "has_mermaid": false,
         "has_svg": false
       },
@@ -56822,7 +56903,7 @@
         "source": "new",
         "url": "https://dokumentation.macoapp.de/schnittstellen/202604/trigger/events/MSB-START_VERSAND_BEED_WERTE.md",
         "version": "202604",
-        "industry": "shared",
+        "industry": "strom",
         "role": null,
         "perspective": null,
         "kind": "interface",
@@ -56866,19 +56947,6 @@
         "perspective": null,
         "kind": "interface",
         "title": "[MSB] START_VERSAND_SDAE",
-        "has_mermaid": false,
-        "has_svg": false
-      },
-      "docs-offline/schnittstellen/202604/trigger/events/MSB-START_VERSAND_STORNO_MSCONS.md": {
-        "path": "docs-offline/schnittstellen/202604/trigger/events/MSB-START_VERSAND_STORNO_MSCONS.md",
-        "source": "new",
-        "url": "https://dokumentation.macoapp.de/schnittstellen/202604/trigger/events/MSB-START_VERSAND_STORNO_MSCONS.md",
-        "version": "202604",
-        "industry": "shared",
-        "role": null,
-        "perspective": null,
-        "kind": "interface",
-        "title": "[MSB] START_VERSAND_STORNO_MSCONS",
         "has_mermaid": false,
         "has_svg": false
       },
@@ -62537,6 +62605,19 @@
         "has_mermaid": false,
         "has_svg": false
       },
+      "docs-offline/schnittstellen/202610/trigger/events/LF-ECS_LIEFERBEGINN.md": {
+        "path": "docs-offline/schnittstellen/202610/trigger/events/LF-ECS_LIEFERBEGINN.md",
+        "source": "new",
+        "url": "https://dokumentation.macoapp.de/schnittstellen/202610/trigger/events/LF-ECS_LIEFERBEGINN.md",
+        "version": "202610",
+        "industry": "shared",
+        "role": null,
+        "perspective": null,
+        "kind": "interface",
+        "title": "[LF] ECS_LIEFERBEGINN",
+        "has_mermaid": false,
+        "has_svg": false
+      },
       "docs-offline/schnittstellen/202610/trigger/events/LF-START_ABO_PROFILE.md": {
         "path": "docs-offline/schnittstellen/202610/trigger/events/LF-START_ABO_PROFILE.md",
         "source": "new",
@@ -62698,7 +62779,7 @@
         "source": "new",
         "url": "https://dokumentation.macoapp.de/schnittstellen/202610/trigger/events/LF-START_BESTELLUNG_ANGEBOT_KONFIGURATION.md",
         "version": "202610",
-        "industry": "shared",
+        "industry": "strom",
         "role": null,
         "perspective": null,
         "kind": "interface",
@@ -62854,7 +62935,7 @@
         "source": "new",
         "url": "https://dokumentation.macoapp.de/schnittstellen/202610/trigger/events/LF-START_MALOIDENT.md",
         "version": "202610",
-        "industry": "shared",
+        "industry": "strom",
         "role": null,
         "perspective": null,
         "kind": "interface",
@@ -63083,19 +63164,6 @@
         "has_mermaid": false,
         "has_svg": false
       },
-      "docs-offline/schnittstellen/202610/trigger/events/LF-START_VERSAND_STORNO_MSCONS.md": {
-        "path": "docs-offline/schnittstellen/202610/trigger/events/LF-START_VERSAND_STORNO_MSCONS.md",
-        "source": "new",
-        "url": "https://dokumentation.macoapp.de/schnittstellen/202610/trigger/events/LF-START_VERSAND_STORNO_MSCONS.md",
-        "version": "202610",
-        "industry": "shared",
-        "role": null,
-        "perspective": null,
-        "kind": "interface",
-        "title": "[LF] START_VERSAND_STORNO_MSCONS",
-        "has_mermaid": false,
-        "has_svg": false
-      },
       "docs-offline/schnittstellen/202610/trigger/events/MSB-START_ANFORDERUNG_MESSWERTE.md": {
         "path": "docs-offline/schnittstellen/202610/trigger/events/MSB-START_ANFORDERUNG_MESSWERTE.md",
         "source": "new",
@@ -63309,7 +63377,7 @@
         "source": "new",
         "url": "https://dokumentation.macoapp.de/schnittstellen/202610/trigger/events/MSB-START_VERSAND_BEED_WERTE.md",
         "version": "202610",
-        "industry": "shared",
+        "industry": "strom",
         "role": null,
         "perspective": null,
         "kind": "interface",
@@ -63353,19 +63421,6 @@
         "perspective": null,
         "kind": "interface",
         "title": "[MSB] START_VERSAND_SDAE",
-        "has_mermaid": false,
-        "has_svg": false
-      },
-      "docs-offline/schnittstellen/202610/trigger/events/MSB-START_VERSAND_STORNO_MSCONS.md": {
-        "path": "docs-offline/schnittstellen/202610/trigger/events/MSB-START_VERSAND_STORNO_MSCONS.md",
-        "source": "new",
-        "url": "https://dokumentation.macoapp.de/schnittstellen/202610/trigger/events/MSB-START_VERSAND_STORNO_MSCONS.md",
-        "version": "202610",
-        "industry": "shared",
-        "role": null,
-        "perspective": null,
-        "kind": "interface",
-        "title": "[MSB] START_VERSAND_STORNO_MSCONS",
         "has_mermaid": false,
         "has_svg": false
       },
@@ -63875,6 +63930,32 @@
         "title": "Schlüssel und Zuordnung",
         "has_mermaid": false,
         "has_svg": false
+      },
+      "docs-offline/steuerprozesse/202604/ECS-lieferbeginn.md": {
+        "path": "docs-offline/steuerprozesse/202604/ECS-lieferbeginn.md",
+        "source": "new",
+        "url": "https://dokumentation.macoapp.de/steuerprozesse/202604/ECS-lieferbeginn.md",
+        "version": "202604",
+        "industry": "shared",
+        "role": null,
+        "perspective": null,
+        "kind": "other",
+        "title": "ECS_LIEFERBEGINN: Lieferantenwechsel in 24 Stunden",
+        "has_mermaid": false,
+        "has_svg": true
+      },
+      "docs-offline/steuerprozesse/202610/ECS-lieferbeginn.md": {
+        "path": "docs-offline/steuerprozesse/202610/ECS-lieferbeginn.md",
+        "source": "new",
+        "url": "https://dokumentation.macoapp.de/steuerprozesse/202610/ECS-lieferbeginn.md",
+        "version": "202610",
+        "industry": "shared",
+        "role": null,
+        "perspective": null,
+        "kind": "other",
+        "title": "ECS_LIEFERBEGINN: Lieferantenwechsel in 24 Stunden",
+        "has_mermaid": false,
+        "has_svg": true
       },
       "docs-supplemental/-lieferant-formatumstellung-01-10-2026-2216228m0.md": {
         "path": "docs-supplemental/-lieferant-formatumstellung-01-10-2026-2216228m0.md",
@@ -68356,6 +68437,10 @@
         "docs-offline/bo4e/202610/enum/Dienstleistungstyp.md",
         "docs-offline/bo4e/202604/enum/Dienstleistungstyp.md"
       ],
+      "ECS-lieferbeginn.md": [
+        "docs-offline/steuerprozesse/202610/ECS-lieferbeginn.md",
+        "docs-offline/steuerprozesse/202604/ECS-lieferbeginn.md"
+      ],
       "E_0003.md": [
         "docs-offline/referenz/202610/ebd/E_0003.md",
         "docs-offline/referenz/202604/ebd/E_0003.md"
@@ -70515,6 +70600,10 @@
         "docs-offline/bo4e/202610/enum/Kundentyp.md",
         "docs-offline/bo4e/202604/enum/Kundentyp.md"
       ],
+      "LF-ECS_LIEFERBEGINN.md": [
+        "docs-offline/schnittstellen/202610/trigger/events/LF-ECS_LIEFERBEGINN.md",
+        "docs-offline/schnittstellen/202604/trigger/events/LF-ECS_LIEFERBEGINN.md"
+      ],
       "LF-START_ABO_PROFILE.md": [
         "docs-offline/schnittstellen/202610/trigger/events/LF-START_ABO_PROFILE.md",
         "docs-offline/schnittstellen/202604/trigger/events/LF-START_ABO_PROFILE.md"
@@ -70681,10 +70770,6 @@
         "docs-offline/schnittstellen/202610/trigger/events/LF-START_VERSAND_STOERUNGSMELDUNG.md",
         "docs-offline/schnittstellen/202604/trigger/events/LF-START_VERSAND_STOERUNGSMELDUNG.md"
       ],
-      "LF-START_VERSAND_STORNO_MSCONS.md": [
-        "docs-offline/schnittstellen/202610/trigger/events/LF-START_VERSAND_STORNO_MSCONS.md",
-        "docs-offline/schnittstellen/202604/trigger/events/LF-START_VERSAND_STORNO_MSCONS.md"
-      ],
       "Landescode.md": [
         "docs-offline/bo4e/202610/enum/Landescode.md",
         "docs-offline/bo4e/202604/enum/Landescode.md"
@@ -70800,10 +70885,6 @@
       "MSB-START_VERSAND_SDAE.md": [
         "docs-offline/schnittstellen/202610/trigger/events/MSB-START_VERSAND_SDAE.md",
         "docs-offline/schnittstellen/202604/trigger/events/MSB-START_VERSAND_SDAE.md"
-      ],
-      "MSB-START_VERSAND_STORNO_MSCONS.md": [
-        "docs-offline/schnittstellen/202610/trigger/events/MSB-START_VERSAND_STORNO_MSCONS.md",
-        "docs-offline/schnittstellen/202604/trigger/events/MSB-START_VERSAND_STORNO_MSCONS.md"
       ],
       "MSBEigenschaft.md": [
         "docs-offline/bo4e/202610/enum/MSBEigenschaft.md",

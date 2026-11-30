@@ -23,6 +23,12 @@ Das Ereignis löst die Nachricht aus.
 |---|---|---|
 | `3001` | — | — |
 
+Dieses Ereignis löst einen Schritt in dieser Rollensicht aus:
+
+| Prozess | Beteiligter | Regelwerk | Sparte |
+|---|---|---|---|
+| [Ermittlung der MaLo-ID der Marktlokation](/prozessdoku/202610/LF/GPKE-Teil2-ermittlung-der-malo-id-der-marktlokation) | LF | GPKE Teil 2 | Strom |
+
 ## Transaktionsdaten
 
 Der Umschlag der Nachricht. Pflichtfelder müssen beim Trigger-Aufruf gesetzt sein.

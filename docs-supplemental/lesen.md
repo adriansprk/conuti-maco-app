@@ -4,6 +4,8 @@
 
 ## Docs
 
+- [Angebot lesen](https://doc.macoapp.de/angebot-lesen-46138982e0.md): 
+- [Auftrag lesen](https://doc.macoapp.de/auftrag-lesen-46139005e0.md): 
 - [Avis lesen](https://doc.macoapp.de/avis-lesen-14017011e0.md): Lesen des Avises mittels Avisnummer (Parameter1) 
 - [Berechnungsformel lesen](https://doc.macoapp.de/berechnungsformel-lesen-14017012e0.md): Lesen der Berechnunungsformel einer Lokation (Parameter1) vom Typ (Parameter2 - default MALO) zum Stichtag (Parameter3)
 - [Bilanzierung lesen](https://doc.macoapp.de/bilanzierung-lesen-14017013e0.md): Lesen einer Bilanzierung mittels LokationsId (Parameter1) zum Zeitpunkt (Parameter3)
@@ -28,4 +30,4 @@
 - [Schaltzeitdefinition lesen](https://doc.macoapp.de/schaltzeitdefinition-lesen-34260808e0.md): Lesen einer Schaltzeitdefinition anhand des Konfigurationsprodukt-Code (Parameter1) zum Zeitpunkt (Parameter3) | Reading a switchtime definition using konfigurationproduct-code (Parameter1) at the time (Parameter2)
 - [Leistungskurvendefinition lesen](https://doc.macoapp.de/leistungskurvendefinition-lesen-34262535e0.md): Lesen einer Leistungskurvendefinition anhand des Konfigurationsprodukt-Code (Parameter1) zum Zeitpunkt (Parameter3) | Reading a perfomance definition using konfigurationproduct-code (Parameter1) at the time (Parameter2)
 - [Zaehlzeitdefinition lesen ](https://doc.macoapp.de/zaehlzeitdefinition-lesen-34263168e0.md): Lesen einer Zaehlzeitdefinition anhand des Codes (Parameter1) zum Zeitpunkt (Parameter3) | Reading a perfomance definition using code (Parameter1) at the time (Parameter2)
-- [Lokation identifizieren](https://doc.macoapp.de/lokation-identifizieren-40403306e0.md): Identifiziert zu einem definierten Stichtag **alle** zugehörigen **Marktlokationen (MaLo)**
+- [Marktlokation identifizieren](https://doc.macoapp.de/marktlokation-identifizieren-40403306e0.md): Identifiziert zu einem definierten Stichtag **alle** zugehörigen **Marktlokationen (MaLo)**

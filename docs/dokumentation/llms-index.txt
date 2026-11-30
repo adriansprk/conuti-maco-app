@@ -2,7 +2,7 @@
 
 > Lokaler Strom-Ausschnitt der Conuti-Dokumentation; Gas-spezifische und gemischte Übersichtsseiten sind ausgeschlossen.
 
-> Alle 3891 Seiten der Auslieferung, eine Zeile je Seite, als Verweis auf den jeweiligen Markdown-Zwilling. Die Übersicht mit Einordnung steht in [llms.txt](https://dokumentation.macoapp.de/llms.txt).
+> Alle 3895 Seiten der Auslieferung, eine Zeile je Seite, als Verweis auf den jeweiligen Markdown-Zwilling. Die Übersicht mit Einordnung steht in [llms.txt](https://dokumentation.macoapp.de/llms.txt).
 
 ## Prozesse 202604 — LF
 
@@ -1140,9 +1140,9 @@
 
 ## Prüfidentifikatoren und Trigger-Ereignisse
 
-- [Backend-API — LF](https://dokumentation.macoapp.de/schnittstellen/backend-api/lf.md): Was das Backend eines LF für die MACO APP bereitstellen muss: 4 rollengebundene und 32 rollenneutrale Operationen.
-- [Backend-API — MSB](https://dokumentation.macoapp.de/schnittstellen/backend-api/msb.md): Was das Backend eines MSB für die MACO APP bereitstellen muss: 2 rollengebundene und 32 rollenneutrale Operationen.
-- [Backend-API — NB](https://dokumentation.macoapp.de/schnittstellen/backend-api/nb.md): Was das Backend eines NB für die MACO APP bereitstellen muss: 4 rollengebundene und 32 rollenneutrale Operationen.
+- [Backend-API — LF](https://dokumentation.macoapp.de/schnittstellen/backend-api/lf.md): Was das Backend eines LF für die MACO APP bereitstellen muss: 4 rollengebundene und 27 rollenneutrale Operationen.
+- [Backend-API — MSB](https://dokumentation.macoapp.de/schnittstellen/backend-api/msb.md): Was das Backend eines MSB für die MACO APP bereitstellen muss: 2 rollengebundene und 27 rollenneutrale Operationen.
+- [Backend-API — NB](https://dokumentation.macoapp.de/schnittstellen/backend-api/nb.md): Was das Backend eines NB für die MACO APP bereitstellen muss: 4 rollengebundene und 27 rollenneutrale Operationen.
 - [Nicht geführte Prüfidentifikatoren (202604)](https://dokumentation.macoapp.de/schnittstellen/202604/pruefi/nicht-gefuehrt.md): Welche 122 Prüfidentifikatoren die Formatversion 202604 nicht führt und warum — gerechnet aus Anwendungshandbuch und Spezifikationsquelle.
 - [Nicht geführte Prüfidentifikatoren (202610)](https://dokumentation.macoapp.de/schnittstellen/202610/pruefi/nicht-gefuehrt.md): Welche 100 Prüfidentifikatoren die Formatversion 202610 nicht führt und warum — gerechnet aus Anwendungshandbuch und Spezifikationsquelle.
 - [Prüfidentifikator 13002 — Zählerstand (Gas)](https://dokumentation.macoapp.de/schnittstellen/202604/pruefi/MSCONS/PI_13002.md): Zählerstand (Gas)
@@ -1942,7 +1942,9 @@
 - [Prüfidentifikator 99999 — APERAK](https://dokumentation.macoapp.de/schnittstellen/202604/pruefi/APERAK/PI_99999.md): Prüfidentifikator 99999 im EDIFACT-Format APERAK
 - [Prüfidentifikator 99999 — APERAK](https://dokumentation.macoapp.de/schnittstellen/202610/pruefi/APERAK/PI_99999.md): Prüfidentifikator 99999 im EDIFACT-Format APERAK
 - [Schlüssel und Zuordnung](https://dokumentation.macoapp.de/schnittstellen/schluessel.md): businessKey, prozessId und targetBusinessKey — wer sie vergibt, wo sie stehen, wann sie Pflicht sind, und wie Sie einen Vorgang wiederfinden.
-- [Schnittstellen-Katalog](https://dokumentation.macoapp.de/api.md): Sieben Schnittstellen der MACO APP, jede als eigene Spezifikation: 105 Prozessauslöser an einem einzigen Endpunkt und 31 Backend-Operationen aus den gepflegten Definitionen dieses Repos.
+- [Schnittstellen-Katalog](https://dokumentation.macoapp.de/api.md): Sieben Schnittstellen der MACO APP, jede als eigene Spezifikation: 106 Prozessauslöser an einem einzigen Endpunkt und 35 Backend-Operationen aus den gepflegten Definitionen dieses Repos.
+- [[LF] ECS_LIEFERBEGINN](https://dokumentation.macoapp.de/schnittstellen/202604/trigger/events/LF-ECS_LIEFERBEGINN.md): Kundenindividuelles Trigger-Event ECS_LIEFERBEGINN der Marktrolle LF
+- [[LF] ECS_LIEFERBEGINN](https://dokumentation.macoapp.de/schnittstellen/202610/trigger/events/LF-ECS_LIEFERBEGINN.md): Kundenindividuelles Trigger-Event ECS_LIEFERBEGINN der Marktrolle LF
 - [[LF] START_ABO_PROFILE](https://dokumentation.macoapp.de/schnittstellen/202604/trigger/events/LF-START_ABO_PROFILE.md): Trigger-Event START_ABO_PROFILE der Marktrolle LF
 - [[LF] START_ABO_PROFILE](https://dokumentation.macoapp.de/schnittstellen/202610/trigger/events/LF-START_ABO_PROFILE.md): Trigger-Event START_ABO_PROFILE der Marktrolle LF
 - [[LF] START_ABR_NN](https://dokumentation.macoapp.de/schnittstellen/202604/trigger/events/LF-START_ABR_NN.md): Trigger-Event START_ABR_NN der Marktrolle LF
@@ -2025,8 +2027,6 @@
 - [[LF] START_VERSAND_SDAE](https://dokumentation.macoapp.de/schnittstellen/202610/trigger/events/LF-START_VERSAND_SDAE.md): Trigger-Event START_VERSAND_SDAE der Marktrolle LF
 - [[LF] START_VERSAND_STOERUNGSMELDUNG](https://dokumentation.macoapp.de/schnittstellen/202604/trigger/events/LF-START_VERSAND_STOERUNGSMELDUNG.md): Trigger-Event START_VERSAND_STOERUNGSMELDUNG der Marktrolle LF
 - [[LF] START_VERSAND_STOERUNGSMELDUNG](https://dokumentation.macoapp.de/schnittstellen/202610/trigger/events/LF-START_VERSAND_STOERUNGSMELDUNG.md): Trigger-Event START_VERSAND_STOERUNGSMELDUNG der Marktrolle LF
-- [[LF] START_VERSAND_STORNO_MSCONS](https://dokumentation.macoapp.de/schnittstellen/202604/trigger/events/LF-START_VERSAND_STORNO_MSCONS.md): Trigger-Event START_VERSAND_STORNO_MSCONS der Marktrolle LF
-- [[LF] START_VERSAND_STORNO_MSCONS](https://dokumentation.macoapp.de/schnittstellen/202610/trigger/events/LF-START_VERSAND_STORNO_MSCONS.md): Trigger-Event START_VERSAND_STORNO_MSCONS der Marktrolle LF
 - [[MSB] START_ANFORDERUNG_MESSWERTE](https://dokumentation.macoapp.de/schnittstellen/202604/trigger/events/MSB-START_ANFORDERUNG_MESSWERTE.md): Trigger-Event START_ANFORDERUNG_MESSWERTE der Marktrolle MSB
 - [[MSB] START_ANFORDERUNG_MESSWERTE](https://dokumentation.macoapp.de/schnittstellen/202610/trigger/events/MSB-START_ANFORDERUNG_MESSWERTE.md): Trigger-Event START_ANFORDERUNG_MESSWERTE der Marktrolle MSB
 - [[MSB] START_ANGEBOT_GERAETEUEBERNAHME](https://dokumentation.macoapp.de/schnittstellen/202604/trigger/events/MSB-START_ANGEBOT_GERAETEUEBERNAHME.md): Trigger-Event START_ANGEBOT_GERAETEUEBERNAHME der Marktrolle MSB
@@ -2067,8 +2067,6 @@
 - [[MSB] START_VERSAND_RECHNUNG](https://dokumentation.macoapp.de/schnittstellen/202610/trigger/events/MSB-START_VERSAND_RECHNUNG.md): Trigger-Event START_VERSAND_RECHNUNG der Marktrolle MSB
 - [[MSB] START_VERSAND_SDAE](https://dokumentation.macoapp.de/schnittstellen/202604/trigger/events/MSB-START_VERSAND_SDAE.md): Trigger-Event START_VERSAND_SDAE der Marktrolle MSB
 - [[MSB] START_VERSAND_SDAE](https://dokumentation.macoapp.de/schnittstellen/202610/trigger/events/MSB-START_VERSAND_SDAE.md): Trigger-Event START_VERSAND_SDAE der Marktrolle MSB
-- [[MSB] START_VERSAND_STORNO_MSCONS](https://dokumentation.macoapp.de/schnittstellen/202604/trigger/events/MSB-START_VERSAND_STORNO_MSCONS.md): Trigger-Event START_VERSAND_STORNO_MSCONS der Marktrolle MSB
-- [[MSB] START_VERSAND_STORNO_MSCONS](https://dokumentation.macoapp.de/schnittstellen/202610/trigger/events/MSB-START_VERSAND_STORNO_MSCONS.md): Trigger-Event START_VERSAND_STORNO_MSCONS der Marktrolle MSB
 - [[NB] START_ABR_BK](https://dokumentation.macoapp.de/schnittstellen/202604/trigger/events/NB-START_ABR_BK.md): Trigger-Event START_ABR_BK der Marktrolle NB
 - [[NB] START_ABR_BK](https://dokumentation.macoapp.de/schnittstellen/202610/trigger/events/NB-START_ABR_BK.md): Trigger-Event START_ABR_BK der Marktrolle NB
 - [[NB] START_ABR_NN](https://dokumentation.macoapp.de/schnittstellen/202604/trigger/events/NB-START_ABR_NN.md): Trigger-Event START_ABR_NN der Marktrolle NB
@@ -3483,5 +3481,7 @@
 
 ## Einstieg und Orientierung
 
+- [ECS_LIEFERBEGINN: Lieferantenwechsel in 24 Stunden](https://dokumentation.macoapp.de/steuerprozesse/202604/ECS-lieferbeginn.md): Ein Trigger-Ereignis, und die MACO APP wickelt MaloIdent, Kündigung und Anmeldung nacheinander ab.
+- [ECS_LIEFERBEGINN: Lieferantenwechsel in 24 Stunden](https://dokumentation.macoapp.de/steuerprozesse/202610/ECS-lieferbeginn.md): Ein Trigger-Ereignis, und die MACO APP wickelt MaloIdent, Kündigung und Anmeldung nacheinander ab.
 - [Prozesse Strom](https://dokumentation.macoapp.de/prozesse/strom.md): Die Strom-Prozesse der Marktkommunikation nach Marktrolle: LF, NB, MSB und weitere.
 

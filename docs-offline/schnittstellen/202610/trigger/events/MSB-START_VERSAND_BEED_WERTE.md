@@ -23,6 +23,12 @@ Das Ereignis löst die Nachricht aus.
 |---|---|---|
 | `21042` | — | — |
 
+Dieses Ereignis löst einen Schritt in dieser Rollensicht aus:
+
+| Prozess | Beteiligter | Regelwerk | Sparte |
+|---|---|---|---|
+| [Beendigung der Übermittlung von Werten an ESA durch MSB](/prozessdoku/202610/MSB/WiM-Teil2-beendigung-der-uebermittlung-von-werten-an-esa-durch-msb) | MSB | WiM Strom Teil 2 | Strom |
+
 ## Transaktionsdaten
 
 Der Umschlag der Nachricht. Pflichtfelder müssen beim Trigger-Aufruf gesetzt sein.

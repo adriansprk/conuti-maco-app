@@ -71,7 +71,7 @@ check_git_repo() {
     elif [ "$behind" -gt 0 ]; then
         status_warn "$name: $behind commit(s) behind $upstream — run: cd $name && git pull"
         echo "  Incoming commits:"
-        git log --oneline "HEAD..$upstream" | head -5 | sed 's/^/    /'
+        git log --oneline "HEAD..$upstream" | sed -n '1,5p' | sed 's/^/    /'
         local more=$((behind - 5))
         if [ "$more" -gt 0 ]; then
             echo "    ... and $more more"
@@ -83,7 +83,7 @@ check_git_repo() {
     if [ "$tracked_hash" != "null" ] && [ "$current_hash" != "$tracked_hash" ]; then
         status_warn "$name: local HEAD differs from version-tracker (pulled but not synced?)"
         echo "  Changed since last sync:"
-        git diff --name-only "$tracked_hash" HEAD | head -15 | sed 's/^/    /'
+        git diff --name-only "$tracked_hash" HEAD | sed -n '1,15p' | sed 's/^/    /'
         local changed_count
         changed_count="$(git diff --name-only "$tracked_hash" HEAD | wc -l | tr -d ' ')"
         if [ "$changed_count" -gt 15 ]; then
@@ -103,7 +103,7 @@ check_git_repo() {
     dirty="$(git status --porcelain)"
     if [ -n "$dirty" ]; then
         status_info "$name: local modifications present (workspace patches, not remote updates)"
-        echo "$dirty" | head -10 | sed 's/^/    /'
+        echo "$dirty" | sed -n '1,10p' | sed 's/^/    /'
         local dirty_count
         dirty_count="$(echo "$dirty" | wc -l | tr -d ' ')"
         if [ "$dirty_count" -gt 10 ]; then
@@ -173,7 +173,7 @@ check_llm_txt() {
     else
         status_warn "$LLM_LOCAL differs from the Strom-scoped remote index — refresh its documentation source"
         echo "  Diff preview (first 20 lines):"
-        diff "$LLM_LOCAL" "$tmp" | head -20 | sed 's/^/    /' || true
+        diff "$LLM_LOCAL" "$tmp" | sed -n '1,20p' | sed 's/^/    /' || true
     fi
 }
 

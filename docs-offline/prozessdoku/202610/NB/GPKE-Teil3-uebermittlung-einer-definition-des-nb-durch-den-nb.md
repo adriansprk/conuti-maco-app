@@ -25,7 +25,7 @@ Alle LF und MSB erhalten immer die aktuellen
 
 ### Definition des NB
 
-<Schrittskizze sicht={{"label": "NB"}} zeilen={[{"art": "ausloeser", "werte": ["START_UEBERM_DEFINITION"]}, {"art": "lesen_verarbeitung", "schnittstellen": [{"label": "LESEN_ZAEHLZEITDEFINITION_BASIS"}, {"label": "LESEN_SCHALTZEITDEFINITION_BASIS"}, {"label": "LESEN_LEISTUNGSKURVENDEFINITION_BASIS"}]}, {"art": "senden", "label": "LF", "weg": "AS4", "nachrichten": [{"nr": "25005", "titel": "Übermittlung einer ausgerollten Zählzeitdefinition"}, {"nr": "25008", "titel": "Übermittlung einer ausgerollten Schaltzeitdefinition"}, {"nr": "25009", "titel": "Übermittlung einer ausgerollten Leistungskurvendefinition"}]}, {"art": "fortschreiben"}]} />
+<Schrittskizze sicht={{"label": "NB"}} zeilen={[{"art": "ausloeser", "werte": ["START_UEBERM_DEFINITION"]}, {"art": "lesen_verarbeitung", "schnittstellen": [{"label": "Zaehlzeitdefinition lesen"}, {"label": "LESEN_SCHALTZEITDEFINITION_BASIS"}, {"label": "LESEN_LEISTUNGSKURVENDEFINITION_BASIS"}]}, {"art": "senden", "label": "LF", "weg": "AS4", "nachrichten": [{"nr": "25005", "titel": "Übermittlung einer ausgerollten Zählzeitdefinition"}, {"nr": "25008", "titel": "Übermittlung einer ausgerollten Schaltzeitdefinition"}, {"nr": "25009", "titel": "Übermittlung einer ausgerollten Leistungskurvendefinition"}]}, {"art": "fortschreiben"}]} />
 
 <div data-teil="pruefis">
 
@@ -54,7 +54,7 @@ Das Backend stößt diesen Schritt mit diesem Ereignis an.
 <li data-teil="lesen" data-stufe="verarbeitung">
 
 **Daten für die Verarbeitung laden**
-- `LESEN_ZAEHLZEITDEFINITION_BASIS`
+- [Zaehlzeitdefinition lesen ](/api/202610/backend-lesen/getdefinitioncounting#zaehlzeitdefinition-lesen) `GET /getDefinitionCounting` <OpenPlaygroundButton server={"https://mock.macoapp.de"} url={"/getDefinitionCounting"} method={"get"} queryParams={[{"name": "parameter1", "isRequired": true, "defaultValue": "74018657187", "defaultActive": true, "type": "string"}, {"name": "parameter2", "isRequired": false, "defaultValue": "MALO", "enum": ["MALO", "MELO", "NELO", "TECHNISCHE_RESSOURCE", "STEUERBARE_RESOURCE", "TRANCHE"], "type": "string"}, {"name": "parameter3", "isRequired": true, "defaultValue": "2024-06-28T12:18:00Z", "defaultActive": true, "type": "string"}, {"name": "parameter4", "isRequired": false, "defaultValue": "2024-06-28T12:18:00Z", "type": "string"}]} security={[{"bearer": []}]}>Ausprobieren</OpenPlaygroundButton>
 - `LESEN_SCHALTZEITDEFINITION_BASIS`
 - `LESEN_LEISTUNGSKURVENDEFINITION_BASIS`
 
@@ -86,7 +86,7 @@ Schreibt den bestehenden Vorgang im Backend fort, nachdem die Nachricht erstellt
 
 ### Definition des NB
 
-<Schrittskizze sicht={{"label": "NB"}} zeilen={[{"art": "ausloeser", "werte": ["START_UEBERM_DEFINITION"]}, {"art": "lesen_verarbeitung", "schnittstellen": [{"label": "LESEN_LEISTUNGSKURVENDEFINITION_BASIS"}, {"label": "LESEN_ZAEHLZEITDEFINITION_BASIS"}, {"label": "LESEN_SCHALTZEITDEFINITION_BASIS"}]}, {"art": "senden", "label": "MSB", "weg": "AS4", "nachrichten": [{"nr": "25009", "titel": "Übermittlung einer ausgerollten Leistungskurvendefinition"}, {"nr": "25005", "titel": "Übermittlung einer ausgerollten Zählzeitdefinition"}, {"nr": "25008", "titel": "Übermittlung einer ausgerollten Schaltzeitdefinition"}]}, {"art": "fortschreiben"}]} />
+<Schrittskizze sicht={{"label": "NB"}} zeilen={[{"art": "ausloeser", "werte": ["START_UEBERM_DEFINITION"]}, {"art": "lesen_verarbeitung", "schnittstellen": [{"label": "LESEN_LEISTUNGSKURVENDEFINITION_BASIS"}, {"label": "Zaehlzeitdefinition lesen"}, {"label": "LESEN_SCHALTZEITDEFINITION_BASIS"}]}, {"art": "senden", "label": "MSB", "weg": "AS4", "nachrichten": [{"nr": "25009", "titel": "Übermittlung einer ausgerollten Leistungskurvendefinition"}, {"nr": "25005", "titel": "Übermittlung einer ausgerollten Zählzeitdefinition"}, {"nr": "25008", "titel": "Übermittlung einer ausgerollten Schaltzeitdefinition"}]}, {"art": "fortschreiben"}]} />
 
 <div data-teil="pruefis">
 
@@ -116,7 +116,7 @@ Das Backend stößt diesen Schritt mit diesem Ereignis an.
 
 **Daten für die Verarbeitung laden**
 - `LESEN_LEISTUNGSKURVENDEFINITION_BASIS`
-- `LESEN_ZAEHLZEITDEFINITION_BASIS`
+- [Zaehlzeitdefinition lesen ](/api/202610/backend-lesen/getdefinitioncounting#zaehlzeitdefinition-lesen) `GET /getDefinitionCounting` <OpenPlaygroundButton server={"https://mock.macoapp.de"} url={"/getDefinitionCounting"} method={"get"} queryParams={[{"name": "parameter1", "isRequired": true, "defaultValue": "74018657187", "defaultActive": true, "type": "string"}, {"name": "parameter2", "isRequired": false, "defaultValue": "MALO", "enum": ["MALO", "MELO", "NELO", "TECHNISCHE_RESSOURCE", "STEUERBARE_RESOURCE", "TRANCHE"], "type": "string"}, {"name": "parameter3", "isRequired": true, "defaultValue": "2024-06-28T12:18:00Z", "defaultActive": true, "type": "string"}, {"name": "parameter4", "isRequired": false, "defaultValue": "2024-06-28T12:18:00Z", "type": "string"}]} security={[{"bearer": []}]}>Ausprobieren</OpenPlaygroundButton>
 - `LESEN_SCHALTZEITDEFINITION_BASIS`
 
 </li>
