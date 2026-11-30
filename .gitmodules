@@ -8,7 +8,8 @@
 	branch = main
 [submodule "maco-api-documentation"]
 	path = maco-api-documentation
-	url = https://github.com/adriansprk/maco-api-documentation.git
+	url = https://github.com/conuti-gmbh/maco-api-documentation
+	branch = main
 [submodule "maco-edi-testfiles"]
 	path = maco-edi-testfiles
 	url = https://github.com/conuti-gmbh/maco-edi-testfiles
