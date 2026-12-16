@@ -21,7 +21,9 @@ import urllib.error
 sys.path.insert(0, str(Path(__file__).parent))
 from ahb_auth import auth_headers, where_from  # noqa: E402
 
-BASE_URL = "https://ahb-tabellen.hochfrequenz.de/api"
+# The canonical host: the .de host 301-redirects here and cross-origin redirects
+# drop the Authorization header, so the bearer token would be lost.
+BASE_URL = "https://ahb-tabellen.hochfrequenz.app/api"
 REPO_ROOT = Path(__file__).parent.parent
 TARGET_DIR = REPO_ROOT / "ahb-tables"
 

@@ -56,11 +56,20 @@ def get_token() -> str | None:
     return None
 
 
+# Cloudflare rejects the default "Python-urllib/x.y" agent with error 1010,
+# even when the bearer token is valid.
+DEFAULT_USER_AGENT = "curl/8.7.1"
+
+
 def auth_headers() -> dict[str, str]:
+    headers = {
+        "User-Agent": DEFAULT_USER_AGENT,
+        "Accept": "application/json",
+    }
     token = get_token()
-    if not token:
-        return {}
-    return {"Authorization": f"Bearer {token}"}
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    return headers
 
 
 def where_from() -> str:

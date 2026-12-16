@@ -19,7 +19,9 @@ from ahb_auth import auth_headers, get_token, where_from  # noqa: E402
 
 AHB_DIR = WORKSPACE_ROOT / "ahb-tables"
 EBD_DIR = WORKSPACE_ROOT / "ebd-diagrams"
-AHB_API = "https://ahb-tabellen.hochfrequenz.de/api"
+# The canonical host: the .de host 301-redirects here and cross-origin redirects
+# drop the Authorization header, so the bearer token would be lost.
+AHB_API = "https://ahb-tabellen.hochfrequenz.app/api"
 # The AHB API now sits behind an OAuth-protected MCP gateway and answers 401
 # (or 403 from Cloudflare) without a bearer token. Distinguish that from a real
 # network failure so upstream drift is reported as unverified instead of broken.
