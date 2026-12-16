@@ -13,6 +13,10 @@ from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).parent
 WORKSPACE_ROOT = SCRIPT_DIR.parent.parent
+sys.path.insert(0, str(SCRIPT_DIR.parent))
+
+from ahb_auth import auth_headers, get_token, where_from  # noqa: E402
+
 AHB_DIR = WORKSPACE_ROOT / "ahb-tables"
 EBD_DIR = WORKSPACE_ROOT / "ebd-diagrams"
 AHB_API = "https://ahb-tabellen.hochfrequenz.de/api"
@@ -23,7 +27,8 @@ AHB_AUTH_REQUIRED = "auth-required"
 
 
 def fetch_json(url: str, timeout: int = 30):
-    with urllib.request.urlopen(url, timeout=timeout) as resp:
+    request = urllib.request.Request(url, headers=auth_headers())
+    with urllib.request.urlopen(request, timeout=timeout) as resp:
         return json.loads(resp.read())
 
 
@@ -81,7 +86,6 @@ def probe_ahb_api_version(fv: str) -> int | str | None:
     except Exception:
         return None
     return len(data) if isinstance(data, list) else None
-
 
 def discover_new_ahb_api_versions(known: list[str]) -> list[str]:
     if not known:
@@ -158,9 +162,14 @@ def check(ahb_only: bool = False, ebd_only: bool = False) -> int:
                         print(f"ahb-tables: {fv} ok ({local} Prüfidentifikatoren)")
                 if auth_required:
                     ahb_unverified = True
+                    hint = (
+                        "set $AHB_API_TOKEN or $AHB_TOKEN_FILE / ahb.token.txt"
+                        if not get_token()
+                        else f"token from {where_from()} was rejected"
+                    )
                     print(
                         "ahb-tables: cannot check for newer format versions "
-                        "while the API requires authentication"
+                        f"while the API requires authentication ({hint})"
                     )
                 for fv in discover_new_ahb_api_versions(versions):
                     api = probe_ahb_api_version(fv)

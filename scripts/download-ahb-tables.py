@@ -18,6 +18,9 @@ from pathlib import Path
 import urllib.request
 import urllib.error
 
+sys.path.insert(0, str(Path(__file__).parent))
+from ahb_auth import auth_headers, where_from  # noqa: E402
+
 BASE_URL = "https://ahb-tabellen.hochfrequenz.de/api"
 REPO_ROOT = Path(__file__).parent.parent
 TARGET_DIR = REPO_ROOT / "ahb-tables"
@@ -25,7 +28,8 @@ TARGET_DIR = REPO_ROOT / "ahb-tables"
 
 def fetch_json(url: str, timeout: int = 30):
     try:
-        with urllib.request.urlopen(url, timeout=timeout) as resp:
+        request = urllib.request.Request(url, headers=auth_headers())
+        with urllib.request.urlopen(request, timeout=timeout) as resp:
             return json.loads(resp.read())
     except Exception:
         return None
