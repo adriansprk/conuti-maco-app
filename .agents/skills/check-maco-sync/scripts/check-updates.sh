@@ -199,7 +199,12 @@ if [ -d "$WORKSPACE_ROOT/ahb-tables" ] || [ -d "$WORKSPACE_ROOT/ebd-diagrams" ];
     if python3 "$SYNC_DIR/reference-data-status.py" check; then
         status_ok "ahb-tables and ebd-diagrams reference data look current"
     else
-        status_warn "ahb-tables and/or ebd-diagrams need refresh — see output above"
+        ref_rc=$?
+        if [ "$ref_rc" -eq 2 ]; then
+            status_info "ahb-tables unverified — upstream API requires a bearer token (not drift)"
+        else
+            status_warn "ahb-tables and/or ebd-diagrams need refresh — see output above"
+        fi
     fi
 else
     status_warn "ahb-tables/ and/or ebd-diagrams/ not found"

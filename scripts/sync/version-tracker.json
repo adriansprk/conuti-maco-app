@@ -6,8 +6,8 @@
     "maco-api-documentation": {
       "source": "git submodule or external repo",
       "path": "maco-api-documentation",
-      "last_synced": "2026-12-16T10:44:23Z",
-      "last_commit_hash": "29416f1ae3dae7a92b1ce9fa68dd02ee96bca17c",
+      "last_synced": "2026-12-16T13:40:35Z",
+      "last_commit_hash": "2341e5d8ceff705108c4aae7868501f2ebcc93f5",
       "tracked_files": {
         "build_script": {
           "path": "scripts/build-openapi-json.sh",
@@ -104,7 +104,7 @@
     "maco-edi-testfiles": {
       "source": "git submodule or external repo",
       "path": "maco-edi-testfiles",
-      "last_synced": "2026-12-16T10:44:23Z",
+      "last_synced": "2026-12-16T13:40:35Z",
       "last_commit_hash": "097af7c191883dcf26b6655dfba5cb744e139a81",
       "tracked_files": {
         "edi_test_files": {
@@ -155,8 +155,8 @@
     "ebd-diagrams": {
       "source": "git submodule (Hochfrequenz/machine-readable_entscheidungsbaumdiagramme)",
       "path": "ebd-diagrams",
-      "last_synced": "2026-12-16T10:44:23Z",
-      "last_commit_hash": "4232ec9090bf70202f1598a3b5c6c07c33c8f5da",
+      "last_synced": "2026-12-16T13:40:35Z",
+      "last_commit_hash": "38a9116d070e49cae0494aae1b42c39a764f2568",
       "latest_format_version": "FV2610",
       "format_versions": [
         "FV2304",
@@ -180,7 +180,7 @@
     "bo4e-schema": {
       "source": "git submodule (conuti-gmbh/bo4e-schema)",
       "path": "bo4e-schema",
-      "last_synced": "2026-12-16T10:44:23Z",
+      "last_synced": "2026-12-16T13:40:35Z",
       "last_commit_hash": "a00de6444b49e173b425e9219ee71cb5fc511d8d",
       "sync_actions": {
         "on_schema_change": [
@@ -192,7 +192,7 @@
     "cdoc-schema": {
       "source": "git submodule (conuti-gmbh/cdoc-schema)",
       "path": "cdoc-schema",
-      "last_synced": "2026-12-16T10:44:23Z",
+      "last_synced": "2026-12-16T13:40:35Z",
       "last_commit_hash": "2874c38bc067ab7ef9a94e9e9c094e88123339a1",
       "sync_actions": {
         "on_schema_change": [
@@ -204,7 +204,7 @@
     "ahb-tables": {
       "source": "Downloaded from ahb-tabellen.hochfrequenz.de (public API)",
       "path": "ahb-tables",
-      "last_synced": "2026-12-16T10:44:23Z",
+      "last_synced": "2026-12-16T13:40:35Z",
       "versions": [
         "FV2510",
         "FV2604",
@@ -226,7 +226,7 @@
     "docs-supplemental": {
       "source": "Preserved offline snapshot of doc.macoapp.de",
       "path": "docs-supplemental",
-      "last_synced": "2026-12-16T10:44:23Z",
+      "last_synced": "2026-12-16T13:40:35Z",
       "last_download_date": null,
       "tracked_files": {
         "prozessuebersicht": {
@@ -259,7 +259,7 @@
     "docs-offline": {
       "source": "https://dokumentation.macoapp.de/llms-index.txt",
       "path": "docs-offline",
-      "last_synced": "2026-12-16T10:44:23Z",
+      "last_synced": "2026-12-16T13:40:35Z",
       "page_count": 3447,
       "file_count": 3446,
       "indexes": [

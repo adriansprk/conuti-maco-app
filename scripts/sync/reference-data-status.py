@@ -7,6 +7,7 @@ import argparse
 import json
 import re
 import sys
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -15,6 +16,10 @@ WORKSPACE_ROOT = SCRIPT_DIR.parent.parent
 AHB_DIR = WORKSPACE_ROOT / "ahb-tables"
 EBD_DIR = WORKSPACE_ROOT / "ebd-diagrams"
 AHB_API = "https://ahb-tabellen.hochfrequenz.de/api"
+# The AHB API now sits behind an OAuth-protected MCP gateway and answers 401
+# (or 403 from Cloudflare) without a bearer token. Distinguish that from a real
+# network failure so upstream drift is reported as unverified instead of broken.
+AHB_AUTH_REQUIRED = "auth-required"
 
 
 def fetch_json(url: str, timeout: int = 30):
@@ -65,9 +70,14 @@ def count_ahb_files(fv: str) -> int:
     return len(list((AHB_DIR / fv).glob(f"AHB_{fv}_*.json")))
 
 
-def probe_ahb_api_version(fv: str) -> int | None:
+def probe_ahb_api_version(fv: str) -> int | str | None:
+    """Return the upstream Prüfi count, AHB_AUTH_REQUIRED, or None on error."""
     try:
         data = fetch_json(f"{AHB_API}/pruefidentifikatoren/{fv}")
+    except urllib.error.HTTPError as exc:
+        if exc.code in (401, 403):
+            return AHB_AUTH_REQUIRED
+        return None
     except Exception:
         return None
     return len(data) if isinstance(data, list) else None
@@ -85,7 +95,11 @@ def discover_new_ahb_api_versions(known: list[str]) -> list[str]:
     else:
         candidates.append(f"FV{year + 1:02d}04")
         candidates.append(f"FV{year + 1:02d}10")
-    return [fv for fv in candidates if fv not in known and probe_ahb_api_version(fv) is not None]
+    return [
+        fv
+        for fv in candidates
+        if fv not in known and isinstance(probe_ahb_api_version(fv), int)
+    ]
 
 
 def snapshot() -> dict:
@@ -107,7 +121,9 @@ def snapshot() -> dict:
 
 
 def check(ahb_only: bool = False, ebd_only: bool = False) -> int:
+    """0 = everything verified, 1 = drift/unreachable, 2 = AHB unverifiable (auth)."""
     issues = 0
+    ahb_unverified = False
     check_ahb = not ebd_only
     check_ebd = not ahb_only
 
@@ -121,9 +137,17 @@ def check(ahb_only: bool = False, ebd_only: bool = False) -> int:
                 print("ahb-tables: INDEX.json missing or has no versions")
                 issues += 1
             else:
+                auth_required: list[str] = []
                 for fv in versions:
                     local = count_ahb_files(fv)
                     api = probe_ahb_api_version(fv)
+                    if api == AHB_AUTH_REQUIRED:
+                        auth_required.append(fv)
+                        print(
+                            f"ahb-tables: {fv} unverified "
+                            f"(API requires a bearer token; local={local} Prüfidentifikatoren)"
+                        )
+                        continue
                     if api is None:
                         print(f"ahb-tables: could not query API for {fv}")
                         issues += 1
@@ -132,6 +156,12 @@ def check(ahb_only: bool = False, ebd_only: bool = False) -> int:
                         issues += 1
                     else:
                         print(f"ahb-tables: {fv} ok ({local} Prüfidentifikatoren)")
+                if auth_required:
+                    ahb_unverified = True
+                    print(
+                        "ahb-tables: cannot check for newer format versions "
+                        "while the API requires authentication"
+                    )
                 for fv in discover_new_ahb_api_versions(versions):
                     api = probe_ahb_api_version(fv)
                     print(
@@ -157,7 +187,9 @@ def check(ahb_only: bool = False, ebd_only: bool = False) -> int:
                 print("ebd-diagrams: no FV* directories found")
                 issues += 1
 
-    return 1 if issues else 0
+    if issues:
+        return 1
+    return 2 if ahb_unverified else 0
 
 
 def main() -> None:
