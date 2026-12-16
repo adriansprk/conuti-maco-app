@@ -1046,55 +1046,55 @@ Downloaded from [ahb-tabellen.hochfrequenz.de](https://ahb-tabellen.hochfrequenz
 | 13026 | EEG-Überführungs-ZR aufgrund Ausfallarbeit | MSCONS-Nachrichten können von verschieden… | 3.2 | 2026-04-01 | 101 |
 | 13027 | Werte nach Typ 2 | MSCONS-Nachrichten können von verschieden… | 3.2 | 2026-04-01 | 89 |
 | 13028 | Grundlage POG-Ermittlung | MSCONS-Nachrichten können von verschieden… | 3.2 | 2026-04-01 | 79 |
-| 15001 | Angebot Geräteübernahme | MSBA → MSBN | 1.1a | 2026-04-01 | 239 |
-| 15002 | Angebot Abrechnung Messstellenbetrieb MSB | MSB → LF | 1.1a | 2026-04-01 | 93 |
-| 15003 | Angebot zur Anfrage von Werten | MSB → ESA | 1.1a | 2026-04-01 | 128 |
-| 15004 | Angebot einer Konfiguration | MSB → NB, MSB → LF | 1.1a | 2026-04-01 | 138 |
-| 15005 | Angebot Änderung Technik | MSB → NB, MSB → LF | 1.1a | 2026-04-01 | 129 |
-| 17001 | Bestellung Geräteübernahmeangebot | MSBN → MSBA | 1.1b | 2026-06-29 | 79 |
-| 17002 | Weiterverpflichtung | NB → MSBA | 1.1b | 2026-06-29 | 51 |
-| 17004 | Anforderung von Werten | LF → MSB (Strom), LF → , NB → MSB (Strom)… | 1.1b | 2026-06-29 | 57 |
-| 17005 | Bestellung Rechnungsabwicklung MSB über LF | LF → MSB | 1.1b | 2026-06-29 | 51 |
-| 17006 | Beendigung Rechnungsabwicklung MSB über LF | LF → MSB, LF → , MSB → LF | 1.1b | 2026-06-29 | 54 |
-| 17007 | Bestellung von Werten | ESA → MSB | 1.1b | 2026-06-29 | 46 |
-| 17008 | Abbestellung von Werten | ESA → MSB | 1.1b | 2026-06-29 | 45 |
-| 17009 | Anzeige Gerätewechselabsicht | MSBN → MSBA | 1.1b | 2026-06-29 | 66 |
-| 17011 | Bestellung Angebot Änderung Technik | NB → MSB, LF → MSB | 1.1b | 2026-06-29 | 110 |
-| 17101 | Anfrage Stammdaten Marktlokation (Gas) | LF → NB (Gas) | 1.1b | 2026-06-29 | 69 |
-| 17102 | Anfrage von Werten | LF → MSB (Strom), LF → , LF → NB (Gas) | 1.1b | 2026-06-29 | 60 |
-| 17103 | Anforderung Brennwert / Zustandszahl | LF → NB | 1.1b | 2026-06-29 | 54 |
-| 17104 | Anfrage vom MSB Gas | MSB (Gas) → NB (Strom) | 1.1b | 2026-06-29 | 60 |
-| 17110 | Anforderung Allokationsliste | LF → NB | 1.1b | 2026-06-29 | 42 |
-| 17113 | Reklamation von Werten | LF → MSB (Strom), NB → MSB (Strom), ÜNB →… | 1.1b | 2026-06-29 | 88 |
-| 17115 | Sperrauftrag | LF → NB | 1.1b | 2026-06-29 | 76 |
-| 17116 | Anfrage Sperrung | NB → MSB | 1.1b | 2026-06-29 | 72 |
-| 17117 | Entsperrauftrag | LF → NB | 1.1b | 2026-06-29 | 71 |
-| 17118 | Bestellung einer Konfigurationsänderung | MSB → MSB | 1.1b | 2026-06-29 | 77 |
-| 17120 | Bestellung Änderung Prognosegrundlage | LF → NB | 1.1b | 2026-06-29 | 54 |
-| 17121 | Bestellung Änderung | NB → MSB | 1.1b | 2026-06-29 | 126 |
-| 17122 | Reklamation einer Definition | LF → NB, MSB → NB, MSB → LF, NB → LF | 1.1b | 2026-06-29 | 67 |
-| 17123 | Bestellung Änderung Zählzeitdefinition | LF → NB, LF → MSB | 1.1b | 2026-06-29 | 62 |
-| 17126 | Anfrage Stammdaten Messlokation (Gas) | MSB → NB (Gas) | 1.1b | 2026-06-29 | 66 |
-| 17128 | Reklamation einer Konfiguration | NB → MSB, LF → MSB, MSB → MSB | 1.1b | 2026-06-29 | 137 |
-| 17129 | Bestellung Beendigung einer Konfiguration | NB → MSB, LF → MSB, MSB → MSB | 1.1b | 2026-06-29 | 47 |
-| 17130 | Bestellung einer Konfiguration | NB → MSB, LF → MSB, MSB → MSB | 1.1b | 2026-06-29 | 124 |
-| 17131 | Bestellung Angebot einer Konfiguration | NB → MSB, LF → MSB | 1.1b | 2026-06-29 | 39 |
-| 17132 | Anfrage Stammdaten (Strom) | LF → NB, MSB → NB | 1.1b | 2026-06-29 | 41 |
-| 17133 | Bestellung Änderung Abrechnungsdaten | LF → NB | 1.1b | 2026-06-29 | 70 |
-| 17134 | Einrichtung Konfiguration Zuordnung LF von NB | NB → MSB | 1.1b | 2026-06-29 | 158 |
-| 17135 | Einrichtung Konfiguration Zuordnung LF von MSB | MSB → MSB | 1.1b | 2026-06-29 | 101 |
-| 17201 | Anforder. normierter Profile und Profilscharen | LF → NB | 1.1b | 2026-06-29 | 47 |
-| 17202 | Anforder. Lieferantenclearingliste | LF → NB, LF → ÜNB | 1.1b | 2026-06-29 | 58 |
-| 17203 | Anforder. Bilanzkreiszuordnungsliste | BKV → NB, BKV → ÜNB | 1.1b | 2026-06-29 | 58 |
-| 17204 | Anforder. Clearingliste BAS | BKV → BIKO | 1.1b | 2026-06-29 | 52 |
-| 17205 | Anforder. Clearingliste DZR | NB → BIKO | 1.1b | 2026-06-29 | 52 |
-| 17206 | Anforderung Bilanzierungsgebiets clearingliste | NB → ÜNB | 1.1b | 2026-06-29 | 58 |
-| 17207 | Ab-/Bestellung BK-SZR auf Aggregationsebene RZ | BKV → ÜNB | 1.1b | 2026-06-29 | 49 |
-| 17208 | Anforderung Clearingliste ÜNB-DZR | ÜNB → BIKO | 1.1b | 2026-06-29 | 52 |
-| 17209 | Anforderung Ausfallarbeit | anfNB → ANB | 1.1b | 2026-06-29 | 56 |
-| 17210 | Anforderung Lieferantenausfallarbeitsclearingliste | LF → NB | 1.1b | 2026-06-29 | 58 |
-| 17211 | Reklamation Profile bzw. Profilscharen | LF → NB | 1.1b | 2026-06-29 | 43 |
-| 17301 | Anforderung von Stammdaten bzw. Messwerten | UBA → NB | 1.1b | 2026-06-29 | 51 |
+| 15001 | Angebot Geräteübernahme | MSBA → MSBN | 1.1a | 2026-11-19 | 242 |
+| 15002 | Angebot Abrechnung Messstellenbetrieb MSB | MSB → LF | 1.1a | 2026-11-19 | 93 |
+| 15003 | Angebot zur Anfrage von Werten | MSB → ESA | 1.1a | 2026-11-19 | 128 |
+| 15004 | Angebot einer Konfiguration | MSB → NB, MSB → LF | 1.1a | 2026-11-19 | 138 |
+| 15005 | Angebot Änderung Technik | MSB → NB, MSB → LF | 1.1a | 2026-11-19 | 129 |
+| 17001 | Bestellung Geräteübernahmeangebot | MSBN → MSBA | 1.1b | 2026-11-19 | 79 |
+| 17002 | Weiterverpflichtung | NB → MSBA | 1.1b | 2026-11-19 | 51 |
+| 17004 | Anforderung von Werten | LF → MSB (Strom), LF → , NB → MSB (Strom)… | 1.1b | 2026-11-19 | 57 |
+| 17005 | Bestellung Rechnungsabwicklung MSB über LF | LF → MSB | 1.1b | 2026-11-19 | 51 |
+| 17006 | Beendigung Rechnungsabwicklung MSB über LF | LF → MSB, LF → , MSB → LF | 1.1b | 2026-11-19 | 54 |
+| 17007 | Bestellung von Werten | ESA → MSB | 1.1b | 2026-11-19 | 46 |
+| 17008 | Abbestellung von Werten | ESA → MSB | 1.1b | 2026-11-19 | 45 |
+| 17009 | Anzeige Gerätewechselabsicht | MSBN → MSBA | 1.1b | 2026-11-19 | 66 |
+| 17011 | Bestellung Angebot Änderung Technik | NB → MSB, LF → MSB | 1.1b | 2026-11-19 | 114 |
+| 17101 | Anfrage Stammdaten Marktlokation (Gas) | LF → NB (Gas) | 1.1b | 2026-11-19 | 69 |
+| 17102 | Anfrage von Werten | LF → MSB (Strom), LF → , LF → NB (Gas) | 1.1b | 2026-11-19 | 60 |
+| 17103 | Anforderung Brennwert / Zustandszahl | LF → NB | 1.1b | 2026-11-19 | 54 |
+| 17104 | Anfrage vom MSB Gas | MSB (Gas) → NB (Strom) | 1.1b | 2026-11-19 | 60 |
+| 17110 | Anforderung Allokationsliste | LF → NB | 1.1b | 2026-11-19 | 42 |
+| 17113 | Reklamation von Werten | LF → MSB (Strom), NB → MSB (Strom), ÜNB →… | 1.1b | 2026-11-19 | 88 |
+| 17115 | Sperrauftrag | LF → NB | 1.1b | 2026-11-19 | 76 |
+| 17116 | Anfrage Sperrung | NB → MSB | 1.1b | 2026-11-19 | 72 |
+| 17117 | Entsperrauftrag | LF → NB | 1.1b | 2026-11-19 | 71 |
+| 17118 | Bestellung einer Konfigurationsänderung | MSB → MSB | 1.1b | 2026-11-19 | 77 |
+| 17120 | Bestellung Änderung Prognosegrundlage | LF → NB | 1.1b | 2026-11-19 | 54 |
+| 17121 | Bestellung Änderung | NB → MSB | 1.1b | 2026-11-19 | 126 |
+| 17122 | Reklamation einer Definition | LF → NB, MSB → NB, MSB → LF, NB → LF | 1.1b | 2026-11-19 | 67 |
+| 17123 | Bestellung Änderung Zählzeitdefinition | LF → NB, LF → MSB | 1.1b | 2026-11-19 | 62 |
+| 17126 | Anfrage Stammdaten Messlokation (Gas) | MSB → NB (Gas) | 1.1b | 2026-11-19 | 66 |
+| 17128 | Reklamation einer Konfiguration | NB → MSB, LF → MSB, MSB → MSB | 1.1b | 2026-11-19 | 137 |
+| 17129 | Bestellung Beendigung einer Konfiguration | NB → MSB, LF → MSB, MSB → MSB | 1.1b | 2026-11-19 | 47 |
+| 17130 | Bestellung einer Konfiguration | NB → MSB, LF → MSB, MSB → MSB | 1.1b | 2026-11-19 | 124 |
+| 17131 | Bestellung Angebot einer Konfiguration | NB → MSB, LF → MSB | 1.1b | 2026-11-19 | 39 |
+| 17132 | Anfrage Stammdaten (Strom) | LF → NB, MSB → NB | 1.1b | 2026-11-19 | 41 |
+| 17133 | Bestellung Änderung Abrechnungsdaten | LF → NB | 1.1b | 2026-11-19 | 70 |
+| 17134 | Einrichtung Konfiguration Zuordnung LF von NB | NB → MSB | 1.1b | 2026-11-19 | 158 |
+| 17135 | Einrichtung Konfiguration Zuordnung LF von MSB | MSB → MSB | 1.1b | 2026-11-19 | 101 |
+| 17201 | Anforder. normierter Profile und Profilscharen | LF → NB | 1.1b | 2026-11-19 | 47 |
+| 17202 | Anforder. Lieferantenclearingliste | LF → NB, LF → ÜNB | 1.1b | 2026-11-19 | 58 |
+| 17203 | Anforder. Bilanzkreiszuordnungsliste | BKV → NB, BKV → ÜNB | 1.1b | 2026-11-19 | 58 |
+| 17204 | Anforder. Clearingliste BAS | BKV → BIKO | 1.1b | 2026-11-19 | 52 |
+| 17205 | Anforder. Clearingliste DZR | NB → BIKO | 1.1b | 2026-11-19 | 52 |
+| 17206 | Anforderung Bilanzierungsgebiets clearingliste | NB → ÜNB | 1.1b | 2026-11-19 | 58 |
+| 17207 | Ab-/Bestellung BK-SZR auf Aggregationsebene RZ | BKV → ÜNB | 1.1b | 2026-11-19 | 49 |
+| 17208 | Anforderung Clearingliste ÜNB-DZR | ÜNB → BIKO | 1.1b | 2026-11-19 | 52 |
+| 17209 | Anforderung Ausfallarbeit | anfNB → ANB | 1.1b | 2026-11-19 | 56 |
+| 17210 | Anforderung Lieferantenausfallarbeitsclearingliste | LF → NB | 1.1b | 2026-11-19 | 58 |
+| 17211 | Reklamation Profile bzw. Profilscharen | LF → NB | 1.1b | 2026-11-19 | 43 |
+| 17301 | Anforderung von Stammdaten bzw. Messwerten | UBA → NB | 1.1b | 2026-11-19 | 51 |
 | 19001 | Bestätigung Bestellung | MSBA → MSBN | 1.1b | 2026-04-01 | 76 |
 | 19002 | Ablehnung Bestellung | MSBA → MSBN | 1.1b | 2026-04-01 | 61 |
 | 19003 | Bestätigung Weiterverpflichtung | MSBA → NB | 1.1b | 2026-04-01 | 50 |
@@ -1224,283 +1224,283 @@ Downloaded from [ahb-tabellen.hochfrequenz.de](https://ahb-tabellen.hochfrequenz
 | 39000 | Stornierung Sperr-/Entsperrauftrag | LF → NB | 1.1 | 2026-04-01 | 43 |
 | 39001 | Weiterleitung der Stornierung | NB → MSB | 1.1 | 2026-04-01 | 47 |
 | 39002 | Stornierung der Bestellung | ESA → MSB | 1.1 | 2026-04-01 | 40 |
-| 44001 | Anmeldung NN | LF → NB | 1.2 | 2026-08-06 | 207 |
-| 44002 | Bestätigung Anmeldung | NB → LF | 1.2 | 2026-08-06 | 420 |
-| 44003 | Ablehnung Anmeldung | NB → LF | 1.2 | 2026-08-06 | 80 |
-| 44004 | Abmeldung NN | LF → NB | 1.2 | 2026-08-06 | 66 |
-| 44005 | Bestätigung Abmeldung | NB → LF | 1.2 | 2026-08-06 | 72 |
-| 44006 | Ablehnung Abmeldung | NB → LF | 1.2 | 2026-08-06 | 63 |
-| 44007 | Abmeldung NN vom NB | NB → LF | 1.2 | 2026-08-06 | 55 |
-| 44008 | Bestätigung Abmeldung vom NB | LF → NB | 1.2 | 2026-08-06 | 60 |
-| 44009 | Ablehnung Abmeldung vom NB | LF → NB | 1.2 | 2026-08-06 | 55 |
-| 44010 | Abmeldeanfrage des NB | NB → LF | 1.2 | 2026-08-06 | 62 |
-| 44011 | Bestätigung Abmeldeanfrage | LF → NB | 1.2 | 2026-08-06 | 58 |
-| 44012 | Ablehnung Abmeldeanfrage | LF → NB | 1.2 | 2026-08-06 | 54 |
-| 44013 | Anmeldung EOG | NB → LF | 1.2 | 2026-08-06 | 452 |
-| 44014 | Bestätigung EOG Anmeldung | LF → NB | 1.2 | 2026-08-06 | 423 |
-| 44015 | Ablehnung EOG Anmeldung | LF → NB | 1.2 | 2026-08-06 | 68 |
-| 44016 | Kündigung beim alten Lieferanten | LFN → LFA | 1.2 | 2026-08-06 | 85 |
-| 44017 | Bestätigung Kündigung | LFA → LFN | 1.2 | 2026-08-06 | 85 |
-| 44018 | Ablehnung Kündigung | LFA → LFN | 1.2 | 2026-08-06 | 73 |
-| 44019 | Bestandsliste zugeordnete Marktlokationenen | NB → LF | 1.2 | 2026-08-06 | 141 |
-| 44020 | Änderungsmeldung zur Bestandsliste | LF → NB | 1.2 | 2026-08-06 | 149 |
-| 44021 | Antwort auf Änderungsmeldung zur Bestandsliste | NB → LF | 1.2 | 2026-08-06 | 144 |
-| 44022 | Anfrage nach Stornierung | MSCONS-Nachrichten können von verschieden… | 1.2 | 2026-08-06 | 49 |
-| 44023 | Bestätigung Anfrage Stornierung | zurück → den Absender | 1.2 | 2026-08-06 | 50 |
-| 44024 | Ablehnung Anfrage Stornierung | zurück → den Absender | 1.2 | 2026-08-06 | 53 |
-| 44035 | Antwort auf die Geschäftsdatenanfrage | NB → LF | 1.2 | 2026-08-06 | 358 |
-| 44036 | Informationsmeldung über existierende Zuordnung | NB → LF | 1.2 | 2026-08-06 | 54 |
-| 44037 | Informationsmeldung zur Beendigung der Zuordnung | NB → LF | 1.2 | 2026-08-06 | 52 |
-| 44038 | Informationsmeldung zur Aufhebung einer zuk. Zuor… | NB → LF | 1.2 | 2026-08-06 | 60 |
-| 44039 | Kündigung MSB | MSBN → MSBA | 1.2 | 2026-08-06 | 76 |
-| 44040 | Bestätigung Kündigung MSB | MSBA → MSBN | 1.2 | 2026-08-06 | 87 |
-| 44041 | Ablehnung Kündigung MSB | MSBA → MSBN | 1.2 | 2026-08-06 | 66 |
-| 44042 | Anmeldung MSB | MSB → NB | 1.2 | 2026-08-06 | 100 |
-| 44043 | Bestätigung Anmeldung MSB | NB → MSB | 1.2 | 2026-08-06 | 294 |
-| 44044 | Ablehnung Anmeldung MSB | NB → MSB | 1.2 | 2026-08-06 | 54 |
-| 44051 | Ende MSB | MSB → NB | 1.2 | 2026-08-06 | 57 |
-| 44052 | Bestätigung Ende MSB | NB → MSB | 1.2 | 2026-08-06 | 65 |
-| 44053 | Ablehnung Ende MSB | NB → MSB | 1.2 | 2026-08-06 | 57 |
-| 44060 | Antwort auf die Geschäftsdatenanfrage | NB → MSB (Strom bzw. Gas) | 1.2 | 2026-08-06 | 251 |
-| 44096 | Deklarationsliste | NB → MGV | 1.2 | 2026-08-06 | 63 |
-| 44097 | Deklarationsliste | MGV → BKV | 1.2 | 2026-08-06 | 69 |
-| 44101 | Stammdaten zur Messlokation | NB → MSB | 1.2 | 2026-08-06 | 66 |
-| 44102 | Aktualisierte Stammdaten zur Messlokation | NB → MSB | 1.2 | 2026-08-06 | 64 |
-| 44103 | Stammdaten zur Marktlokation | NB → LF | 1.2 | 2026-08-06 | 121 |
-| 44104 | Aktualisierte Stammdaten zur Marktlokation | NB → LF | 1.2 | 2026-08-06 | 119 |
-| 44105 | Ablehnung auf Stammdaten zur Marktlokation | LF → NB | 1.2 | 2026-08-06 | 59 |
-| 44109 | Nicht bila.rel. Änderung vom LF | LF → NB [Berechtigter] | 1.2 | 2026-08-06 | 86 |
-| 44111 |  | NB [Berechtigter] → LF | 1.2 | 2026-08-06 | 52 |
-| 44112 | Nicht bila.rel. Änderung vom NB | NB → LF | 1.2 | 2026-08-06 | 208 |
-| 44113 | Nicht bila.rel. Änderung vom NB | NB → MSB | 1.2 | 2026-08-06 | 121 |
-| 44115 | Antwort auf Änderung vom NB | LF → NB, MSB → NB | 1.2 | 2026-08-06 | 53 |
-| 44116 | Änderung vom MSB mit Abhängig keiten | MSB → NB [Verteiler] | 1.2 | 2026-08-06 | 204 |
-| 44117 | Änderung vom MSB mit Abhängig keiten | NB [Verteiler] → LF | 1.2 | 2026-08-06 | 188 |
-| 44119 | Antwort auf Änderung vom MSB | NB [Verteiler] → MSB, LF → NB [Verteiler] | 1.2 | 2026-08-06 | 53 |
-| 44120 | Bila.rel. Änderung vom LF | LF → NB | 1.2 | 2026-08-06 | 59 |
-| 44121 | Antwort auf Änderung vom LF | NB → LF | 1.2 | 2026-08-06 | 52 |
-| 44123 | Bila.rel. Änderung vom NB mit Abhängigkeiten | NB → LF | 1.2 | 2026-08-06 | 95 |
-| 44124 | Antwort auf Änderung vom NB | LF → NB | 1.2 | 2026-08-06 | 52 |
-| 44137 | Nicht bila.rel. Anfrage an LF | NB [Berechtigt] → LF | 1.2 | 2026-08-06 | 86 |
-| 44138 | Antwort auf Anfrage | LF → NB [Berechtigt] | 1.2 | 2026-08-06 | 94 |
-| 44139 | Nicht bila.rel. Anfrage an NB | LF → NB | 1.2 | 2026-08-06 | 211 |
-| 44140 | Nicht bila.rel. Anfrage an NB | MSB → NB | 1.2 | 2026-08-06 | 120 |
-| 44142 | Antwort auf Anfrage | NB → LF, NB → MSB | 1.2 | 2026-08-06 | 229 |
-| 44143 | Anfrage an MSB mit Abhängigkeiten | LF → NB [Verteiler] | 1.2 | 2026-08-06 | 188 |
-| 44145 | Antwort auf Anfrage | NB [Verteiler] → LF | 1.2 | 2026-08-06 | 196 |
-| 44146 | Ablehnung der Anfrage | NB [Verteiler] → LF | 1.2 | 2026-08-06 | 52 |
-| 44147 | Anfrage an MSB mit Abhängigkeiten | NB [Verteiler] → MSB | 1.2 | 2026-08-06 | 188 |
-| 44148 | Anfrage an MSB mit Abhängigkeiten | NB [Berechtigt] → MSB | 1.2 | 2026-08-06 | 204 |
-| 44149 | Antwort auf Anfrage | MSB → NB [Verteiler], MSB → NB [Berechtig… | 1.2 | 2026-08-06 | 212 |
-| 44150 | Bila.rel. Anfrage an LF | NB → LF | 1.2 | 2026-08-06 | 59 |
-| 44151 | Antwort auf Anfrage | LF → NB | 1.2 | 2026-08-06 | 67 |
-| 44152 | Ablehnung der Anfrage | LF → NB | 1.2 | 2026-08-06 | 52 |
-| 44156 | Bila.rel. Anfrage an NB mit Abhängigkeiten | LF → NB | 1.2 | 2026-08-06 | 95 |
-| 44157 | Antwort auf Anfrage | NB → LF | 1.2 | 2026-08-06 | 103 |
-| 44159 | Änderung vom MSB ohne Abhängigkeiten | MSB → NB [Verteiler] | 1.2 | 2026-08-06 | 89 |
-| 44160 | Änderung vom MSB ohne Abhängigkeiten | NB [Verteiler] → LF [Berechtigt] | 1.2 | 2026-08-06 | 65 |
-| 44161 | Antwort auf Änderung | NB [Verteiler] → MSB, LF [Berechtigt] → N… | 1.2 | 2026-08-06 | 53 |
-| 44162 | Anfrage an MSB ohne Abhängigkeiten | LF [Berechtigt] → NB [Verteiler] | 1.2 | 2026-08-06 | 65 |
-| 44163 | Antwort auf Anfrage | NB [Verteiler] → LF [Berechtigt] | 1.2 | 2026-08-06 | 73 |
-| 44164 | Ablehnung Anfrage | NB [Verteiler] → LF [Berechtigt] | 1.2 | 2026-08-06 | 52 |
-| 44165 | Nicht bila.rel. Anfrage an MSB ohne Abhängigkeiten | NB [Verteiler] → MSB | 1.2 | 2026-08-06 | 65 |
-| 44166 | Nicht bila.rel. Anfrage an MSB ohne Abhängigkeiten | NB [Berechtigt] → MSB | 1.2 | 2026-08-06 | 89 |
-| 44167 | Antwort auf Anfrage | MSB → NB | 1.2 | 2026-08-06 | 97 |
-| 44168 | Verpflichtungsanfrage / Aufforderung | NB → gMSB | 1.2 | 2026-08-06 | 307 |
-| 44169 | Bestätigung Verpflichtungsanfrage | gMSB → NB | 1.2 | 2026-08-06 | 298 |
-| 44170 | Ablehnung Verpflichtungsanfrage | gMSB → NB | 1.2 | 2026-08-06 | 54 |
-| 44175 | Änderung der Marktlokationsstruktur | NB → LF | 1.2 | 2026-08-06 | 52 |
-| 44176 | Antwort auf Änderung der Marktlokationsstruktur | LF → NB | 1.2 | 2026-08-06 | 60 |
-| 44180 | Anfrage der Marktlokationsstruktur | LF → NB | 1.2 | 2026-08-06 | 52 |
-| 44181 | Antwort auf Anfrage der Marktlokationsstruktur | NB → LF | 1.2 | 2026-08-06 | 60 |
-| 44182 | Ablehnung der Anfrage der Marktlokationsstruktur | NB → LF | 1.2 | 2026-08-06 | 52 |
-| 44183 | Ende MSB von NB | NB → MSB | 1.2 | 2026-08-06 | 48 |
-| 55001 | Anmeldung verb. MaLo | LF → NB | 2.2 | 2026-06-29 | 142 |
-| 55002 | Bestätigung Anmeldung verb. MaLo | NB → LF | 2.2 | 2026-06-29 | 154 |
-| 55003 | Ablehnung Anmeldung verb. MaLo | NB → LF | 2.2 | 2026-06-29 | 80 |
-| 55004 | Abmeldung | LF → NB | 2.2 | 2026-06-29 | 72 |
-| 55005 | Bestätigung Abmeldung | NB → LF | 2.2 | 2026-06-29 | 64 |
-| 55006 | Ablehnung Abmeldung | NB → LF | 2.2 | 2026-06-29 | 59 |
-| 55007 | Abmeldung / Beendigung der Zuordnung | NB → LF | 2.2 | 2026-06-29 | 71 |
-| 55008 | Bestätigung Abmeldung | LF → NB | 2.2 | 2026-06-29 | 58 |
-| 55009 | Ablehnung Abmeldung | LF → NB | 2.2 | 2026-06-29 | 53 |
-| 55010 | Anfrage zur Beendigung der Zuordnung | NB → LF | 2.2 | 2026-06-29 | 77 |
-| 55011 | Bestätigung Beendigung der Zuordnung | LF → NB | 2.2 | 2026-06-29 | 53 |
-| 55012 | Ablehnung Beendigung der Zuordnung | LF → NB | 2.2 | 2026-06-29 | 49 |
-| 55013 | Anmeldung / Zuordnung EOG | NB → LF | 2.2 | 2026-06-29 | 267 |
-| 55014 | Bestätigung EOG Anmeldung | LF → NB | 2.2 | 2026-06-29 | 155 |
-| 55015 | Ablehnung EOG Anmeldung | LF → NB | 2.2 | 2026-06-29 | 63 |
-| 55016 | Kündigung | LFN → LFA | 2.2 | 2026-06-29 | 62 |
-| 55017 | Bestätigung Kündigung | LFA → LFN | 2.2 | 2026-06-29 | 67 |
-| 55018 | Ablehnung Kündigung | LFA → LFN | 2.2 | 2026-06-29 | 69 |
-| 55022 | Anfrage nach Stornierung | MSCONS-Nachrichten können von verschieden… | 2.2 | 2026-06-29 | 49 |
-| 55023 | Bestätigung Anfrage Stornierung | zurück → den Absender | 2.2 | 2026-06-29 | 50 |
-| 55024 | Ablehnung Anfrage Stornierung | zurück → den Absender | 2.2 | 2026-06-29 | 53 |
-| 55035 | Antwort auf GDA verb. MaLo | NB → LF | 2.2 | 2026-06-29 | 500 |
-| 55036 | Existierende Zuordnung | NB → LF | 2.2 | 2026-06-29 | 58 |
-| 55037 | Beendigung der Zuordnung | NB → LF | 2.2 | 2026-06-29 | 56 |
-| 55038 | Aufhebung einer zuk. Zuordnung | NB → LF | 2.2 | 2026-06-29 | 63 |
-| 55039 | Kündigung MSB | MSBN → MSBA | 2.2 | 2026-06-29 | 80 |
-| 55040 | Bestätigung Kündigung MSB | MSBA → MSBN | 2.2 | 2026-06-29 | 93 |
-| 55041 | Ablehnung Kündigung MSB | MSBA → MSBN | 2.2 | 2026-06-29 | 66 |
-| 55042 | Anmeldung MSB | MSB → NB | 2.2 | 2026-06-29 | 112 |
-| 55043 | Bestätigung Anmeldung MSB | NB → MSB | 2.2 | 2026-06-29 | 828 |
-| 55044 | Ablehnung Anmeldung MSB | NB → MSB | 2.2 | 2026-06-29 | 55 |
-| 55051 | Ende MSB | MSB → NB | 2.2 | 2026-06-29 | 57 |
-| 55052 | Bestätigung Ende MSB | NB → MSB | 2.2 | 2026-06-29 | 87 |
-| 55053 | Ablehnung Ende MSB | NB → MSB | 2.2 | 2026-06-29 | 57 |
-| 55060 | Antwort auf GDA | NB → MSB | 2.2 | 2026-06-29 | 624 |
-| 55062 | Aktivierung von ZP | NB → BIKO, NB → LF, NB → NB, NB → ÜNB, ÜN… | 2.2 | 2026-06-29 | 114 |
-| 55063 | Deaktivierung von ZP | NB → BIKO, NB → LF, NB → NB, NB → ÜNB, ÜN… | 2.2 | 2026-06-29 | 45 |
-| 55064 | Antwort | BIKO → NB, BIKO → ÜNB, NB → NB | 2.2 | 2026-06-29 | 68 |
-| 55065 | Lieferantenclearingliste | NB → LF, ÜNB → LF | 2.2 | 2026-06-29 | 181 |
-| 55066 | Korrekturliste zur Lieferantenclearingliste | LF → NB, LF → ÜNB | 2.2 | 2026-06-29 | 199 |
-| 55067 | Bilanzkreiszuordnungsliste | NB → BKV, ÜNB → BKV | 2.2 | 2026-06-29 | 100 |
-| 55069 | Clearingliste DZR | BIKO → NB, BIKO → ÜNB | 2.2 | 2026-06-29 | 105 |
-| 55070 | Clearingliste BAS | BIKO → BKV | 2.2 | 2026-06-29 | 157 |
-| 55071 | Aktivierung der Zuordnungsermächtigung | BKV → NB | 2.2 | 2026-06-29 | 64 |
-| 55072 | Deaktivierung der Zuordnungsermächtigung | BKV → NB | 2.2 | 2026-06-29 | 64 |
-| 55073 | Übermittlung der Profildefinitionen | NB → LF, NB → MSB | 2.2 | 2026-06-29 | 201 |
-| 55074 | Stammdaten auf eine ORDERS | NB → UBA | 2.2 | 2026-06-29 | 259 |
-| 55075 | Stammdaten aufgrund einer Änderung | NB → UBA | 2.2 | 2026-06-29 | 269 |
-| 55076 | Antwort auf Stammdatenänderung | UBA → NB | 2.2 | 2026-06-29 | 277 |
-| 55077 | Anmeldung erz. MaLo | LF → NB | 2.2 | 2026-06-29 | 100 |
-| 55078 | Bestätigung Anmeldung erz. MaLo | NB → LF | 2.2 | 2026-06-29 | 161 |
-| 55080 | Ablehnung Anmeldung erz. MaLo | NB → LF | 2.2 | 2026-06-29 | 86 |
-| 55095 | Antwort auf GDA erz. MaLo | NB → LF | 2.2 | 2026-06-29 | 462 |
-| 55109 | Änderung Daten der MaLo | LF → NB | 2.2 | 2026-06-29 | 125 |
-| 55110 | Änderung Daten der MaLo | LF → MSB | 2.2 | 2026-06-29 | 87 |
-| 55126 | Abr.-Daten BK-Abr. verb. Malo | NB → LF, NBA → NBN | 2.2 | 2026-06-29 | 145 |
-| 55136 | Rückmeldung/Anfrage Daten der MaLo | MSB → LF | 2.2 | 2026-06-29 | 100 |
-| 55137 | Rückmeldung/Anfrage Daten der MaLo | NB → LF | 2.2 | 2026-06-29 | 141 |
-| 55156 | Rückmeldung/Anfrage Abr.-Daten BK-Abr. verb. MaLo | LF → NB | 2.2 | 2026-06-29 | 160 |
-| 55168 | Verpflichtungsanfrage / Aufforderung | NB → gMSB | 2.2 | 2026-06-29 | 853 |
-| 55169 | Bestätigung Verpflichtungsanfrage | gMSB → NB | 2.2 | 2026-06-29 | 827 |
-| 55170 | Ablehnung Verpflichtungsanfrage | gMSB → NB | 2.2 | 2026-06-29 | 54 |
-| 55173 | Änderung der Lokationsbündelstruktur | NB → MSB | 2.2 | 2026-06-29 | 113 |
-| 55175 | Änderung der Lokationsbündelstruktur | NB → LF | 2.2 | 2026-06-29 | 113 |
-| 55177 | Rückmeldung/Anfrage Lokationsbündelstruktur | MSB → NB | 2.2 | 2026-06-29 | 127 |
-| 55180 | Rückmeldung/Anfrage Lokationsbündelstruktur | LF → NB | 2.2 | 2026-06-29 | 127 |
-| 55194 | Antwort auf GDA (Strom an Gas) | NB → MSB | 2.2 | 2026-06-29 | 84 |
-| 55195 | Bilanzierungsgebietsclearingliste | ÜNB → NB | 2.2 | 2026-06-29 | 188 |
-| 55196 | Antwort auf Bilanzierungsgebietsclearingliste | NB → ÜNB | 2.2 | 2026-06-29 | 288 |
-| 55197 | Aktivierung ZP tägliche AAÜZ | NB (ANB) → ÜNB | 2.2 | 2026-06-29 | 73 |
-| 55198 | Deaktivierung tägliche AAÜZ | NB (ANB) → ÜNB | 2.2 | 2026-06-29 | 45 |
-| 55199 | Aktivierung ZP LF-AASZR | NB (ANB) → LF | 2.2 | 2026-06-29 | 73 |
-| 55200 | Deaktivierung ZP LF-AASZR | NB (ANB) → LF | 2.2 | 2026-06-29 | 45 |
-| 55201 | LF-AACL | NB (ANB) → LF | 2.2 | 2026-06-29 | 103 |
-| 55202 | Korrekturliste LF-AACL | LF → NB (ANB) | 2.2 | 2026-06-29 | 117 |
-| 55203 | Aktivierung ZP monatliche AAÜZ | NB (ANB) → BIKO | 2.2 | 2026-06-29 | 77 |
-| 55204 | Antwort auf Aktivierung ZP | BIKO → NB (ANB) | 2.2 | 2026-06-29 | 53 |
-| 55205 | Weiterleitung Aktivierung ZP | BIKO → BKV (des LF) | 2.2 | 2026-06-29 | 77 |
-| 55206 | Deaktivierung ZP monatliche AAÜZ | NB (ANB) → BIKO | 2.2 | 2026-06-29 | 45 |
-| 55207 | Antwort auf Deaktivierung ZP | BIKO → NB (ANB) | 2.2 | 2026-06-29 | 53 |
-| 55208 | Weiterleitung Deaktivierung ZP | BIKO → BKV (des LF) | 2.2 | 2026-06-29 | 45 |
-| 55209 | Aktivierung ZP monatliche AAÜZ | NB (ANB) → BIKO | 2.2 | 2026-06-29 | 77 |
-| 55210 | Antwort auf Aktivierung ZP | BIKO → NB (ANB) | 2.2 | 2026-06-29 | 53 |
-| 55211 | Weiterleitung Aktivierung ZP | BIKO → BKV (des anfNB) | 2.2 | 2026-06-29 | 77 |
-| 55212 | Deaktivierung ZP monatliche AAÜZ | NB (ANB) → BIKO | 2.2 | 2026-06-29 | 45 |
-| 55213 | Antwort auf Deaktivierung ZP | BIKO → NB (ANB) | 2.2 | 2026-06-29 | 53 |
-| 55214 | Weiterleitung Deaktivierung ZP | BIKO → BKV (des anfNB) | 2.2 | 2026-06-29 | 45 |
-| 55218 | Abr.-Daten NNA | NB → LF, NBA → NBN | 2.2 | 2026-06-29 | 149 |
-| 55220 | Rückmeldung/Anfrage Abr.-Daten NNA | LF → NB | 2.2 | 2026-06-29 | 165 |
-| 55223 | DZÜ Liste | ÜNB → NB | 2.2 | 2026-06-29 | 223 |
-| 55224 | Antwort auf DZÜ Liste | NB → ÜNB | 2.2 | 2026-06-29 | 132 |
-| 55225 | Änderung Blindabr.-Daten der NeLo | NB → LF, NBA → NBN | 2.2 | 2026-06-29 | 76 |
-| 55227 | Rückmeldung/Anfrage Blindabr.-Daten der NeLo | LF → NB | 2.2 | 2026-06-29 | 89 |
-| 55230 | Änderung Blindabr.-Daten der NeLo | LF → NB | 2.2 | 2026-06-29 | 66 |
-| 55232 | Rückmeldung/Anfrage Blindabr.-Daten der NeLo | NB → LF | 2.2 | 2026-06-29 | 79 |
-| 55235 | Zuordnung ZP der NGZ zur NZR | NB → NB, NB → ÜNB | 2.2 | 2026-06-29 | 73 |
-| 55236 | Beendigung Zuordnung ZP der NGZ zur NZR | NB → NB, NB → ÜNB | 2.2 | 2026-06-29 | 45 |
-| 55237 | Antwort | NB → NB | 2.2 | 2026-06-29 | 61 |
-| 55238 | Anmeldung in Modell 2 | NB (LPB) → NB (VNB) | 2.2 | 2026-06-29 | 65 |
-| 55239 | Antwort auf Anmeldung | NB (VNB) → NB (LPB) | 2.2 | 2026-06-29 | 99 |
-| 55240 | Beendigung der Zuordnung zur MaLo | NB (VNB) → LF | 2.2 | 2026-06-29 | 56 |
-| 55241 | Antwort auf Beendigung | LF → NB (VNB) | 2.2 | 2026-06-29 | 64 |
-| 55242 | Abmeldung aus dem Modell 2 | NB (LPB) → NB (VNB) | 2.2 | 2026-06-29 | 59 |
-| 55243 | Antwort auf Abmeldung | NB (VNB) → NB (LPB) | 2.2 | 2026-06-29 | 67 |
-| 55553 | Daten auf individuelle Bestellung | MSB → NB, MSB → LF, MSB → MSB | 2.2 | 2026-06-29 | 160 |
-| 55555 | Rückmeldung/Anfrage Daten der individuellen Beste… | NB → MSB, LF → MSB, MSB → MSB | 2.2 | 2026-06-29 | 175 |
-| 55557 | Änderung MSB-Abr.-Daten der MaLo | MSB → NB | 2.2 | 2026-06-29 | 77 |
-| 55559 | Rückmeldung/Anfrage MSB-Abr.-Daten der MaLo | NB → MSB | 2.2 | 2026-06-29 | 90 |
-| 55600 | Anmeldung neue verb. MaLo | LF → NB | 2.2 | 2026-06-29 | 149 |
-| 55601 | Anmeldung neue erz. MaLo | LF → NB | 2.2 | 2026-06-29 | 150 |
-| 55602 | Bestätigung Anmeldung neue verb. MaLo | NB → LF | 2.2 | 2026-06-29 | 148 |
-| 55603 | Bestätigung Anmeldung neue erz. MaLo | NB → LF | 2.2 | 2026-06-29 | 160 |
-| 55604 | Ablehnung Anmeldung neue verb. MaLo | NB → LF | 2.2 | 2026-06-29 | 70 |
-| 55605 | Ablehnung Anmeldung neue erz. MaLo | NB → LF | 2.2 | 2026-06-29 | 70 |
-| 55607 | (Ankündigung) Zuordnung des LF zur erz. MaLo/ Tra… | NB → LF | 2.2 | 2026-06-29 | 176 |
-| 55608 | Bestätigung Zuordnung des LF zur erz. MaLo/ Tranc… | LF → NB | 2.2 | 2026-06-29 | 100 |
-| 55609 | Ablehnung Zuordnung des LF zur erz. MaLo/ Tranche | LF → NB | 2.2 | 2026-06-29 | 58 |
-| 55611 | Beendigung der Zuordnung | NB → MSB, NB → MSBZ | 2.2 | 2026-06-29 | 57 |
-| 55613 | Abr.-Daten BK-Abr. verb. MaLo | NB → ÜNB | 2.2 | 2026-06-29 | 120 |
-| 55614 | Rückmeldung/Anfrage Abr.-Daten BK-Abr. verb. MaLo | ÜNB → NB | 2.2 | 2026-06-29 | 132 |
-| 55615 | Änderung Daten der NeLo | NB → LF, NBA → NBN | 2.2 | 2026-06-29 | 70 |
-| 55616 | Änderung Daten der MaLo | NB → LF, NBA → NBN | 2.2 | 2026-06-29 | 210 |
-| 55617 | Änderung Daten der TR | NB → LF, NBA → NBN | 2.2 | 2026-06-29 | 132 |
-| 55618 | Änderung Daten der SR | NB → LF, NBA → NBN | 2.2 | 2026-06-29 | 70 |
-| 55619 | Änderung Daten der Tranche | NB → LF, NBA → NBN | 2.2 | 2026-06-29 | 67 |
-| 55620 | Änderung Daten der MeLo | NB → LF, NBA → NBN | 2.2 | 2026-06-29 | 78 |
-| 55621 | Rückmeldung/Anfrage Daten zur NeLo | LF → NB | 2.2 | 2026-06-29 | 83 |
-| 55622 | Rückmeldung/Anfrage Daten der MaLo | LF → NB | 2.2 | 2026-06-29 | 230 |
-| 55623 | Rückmeldung/Anfrage Daten der TR | LF → NB | 2.2 | 2026-06-29 | 145 |
-| 55624 | Rückmeldung/Anfrage Daten der SR | LF → NB | 2.2 | 2026-06-29 | 83 |
-| 55625 | Rückmeldung/Anfrage Daten der Tranche | LF → NB | 2.2 | 2026-06-29 | 80 |
-| 55626 | Rückmeldung/Anfrage Daten der MeLo | LF → NB | 2.2 | 2026-06-29 | 91 |
-| 55627 | Änderung Daten der NeLo | NB → MSB | 2.2 | 2026-06-29 | 70 |
-| 55628 | Änderung Daten der MaLo | NB → MSB | 2.2 | 2026-06-29 | 219 |
-| 55629 | Änderung Daten der TR | NB → MSB | 2.2 | 2026-06-29 | 119 |
-| 55630 | Änderung Daten der SR | NB → MSB | 2.2 | 2026-06-29 | 70 |
-| 55632 | Änderung Daten der MeLo | NB → MSB | 2.2 | 2026-06-29 | 81 |
-| 55633 | Rückmeldung/Anfrage Daten zur NeLo | MSB → NB | 2.2 | 2026-06-29 | 83 |
-| 55634 | Rückmeldung/Anfrage Daten der MaLo | MSB → NB | 2.2 | 2026-06-29 | 239 |
-| 55635 | Rückmeldung/Anfrage Daten der TR | MSB → NB | 2.2 | 2026-06-29 | 132 |
-| 55636 | Rückmeldung/Anfrage Daten der SR | MSB → NB | 2.2 | 2026-06-29 | 83 |
-| 55638 | Rückmeldung/Anfrage Daten der MeLo | MSB → NB | 2.2 | 2026-06-29 | 94 |
-| 55639 | Änderung Daten der NeLo | MSB → NB | 2.2 | 2026-06-29 | 108 |
-| 55640 | Änderung Daten der MaLo | MSB → NB | 2.2 | 2026-06-29 | 98 |
-| 55641 | Änderung Daten der SR | MSB → NB | 2.2 | 2026-06-29 | 95 |
-| 55642 | Änderung Daten der Tranche | MSB → NB | 2.2 | 2026-06-29 | 71 |
-| 55643 | Änderung Daten der MeLo | MSB → NB | 2.2 | 2026-06-29 | 292 |
-| 55644 | Rückmeldung/Anfrage Daten der NeLo | NB → MSB | 2.2 | 2026-06-29 | 123 |
-| 55645 | Rückmeldung/Anfrage Daten der MaLo | NB → MSB | 2.2 | 2026-06-29 | 112 |
-| 55646 | Rückmeldung/Anfrage Daten der SR | NB → MSB | 2.2 | 2026-06-29 | 109 |
-| 55647 | Rückmeldung/Anfrage Daten der Tranche | NB → MSB | 2.2 | 2026-06-29 | 84 |
-| 55648 | Rückmeldung/Anfrage Daten der MeLo | NB → MSB | 2.2 | 2026-06-29 | 316 |
-| 55649 | Änderung Daten der NeLo | MSB → LF | 2.2 | 2026-06-29 | 108 |
-| 55650 | Änderung Daten der MaLo | MSB → LF | 2.2 | 2026-06-29 | 98 |
-| 55651 | Änderung Daten der SR | MSB → LF | 2.2 | 2026-06-29 | 95 |
-| 55652 | Änderung Daten der Tranche | MSB → LF | 2.2 | 2026-06-29 | 71 |
-| 55653 | Änderung Daten der MeLo | MSB → LF | 2.2 | 2026-06-29 | 186 |
-| 55654 | Rückmeldung/Anfrage Daten der NeLo | LF → MSB | 2.2 | 2026-06-29 | 123 |
-| 55655 | Rückmeldung/Anfrage Daten der MaLo | LF → MSB | 2.2 | 2026-06-29 | 112 |
-| 55656 | Rückmeldung/Anfrage Daten der SR | LF → MSB | 2.2 | 2026-06-29 | 109 |
-| 55657 | Rückmeldung/Anfrage Daten der Tranche | LF → MSB | 2.2 | 2026-06-29 | 84 |
-| 55658 | Rückmeldung/Anfrage Daten der MeLo | LF → MSB | 2.2 | 2026-06-29 | 204 |
-| 55659 | Änderung Daten der NeLo | MSB → weiteren MSB | 2.2 | 2026-06-29 | 109 |
-| 55660 | Änderung Daten der MaLo | MSB → weiteren MSB | 2.2 | 2026-06-29 | 98 |
-| 55661 | Änderung Daten der SR | MSB → weiteren MSB | 2.2 | 2026-06-29 | 96 |
-| 55662 | Änderung Daten der Tranche | MSB → weiteren MSB | 2.2 | 2026-06-29 | 71 |
-| 55663 | Änderung Daten der MeLo | MSB → weiteren MSB | 2.2 | 2026-06-29 | 292 |
-| 55664 | Rückmeldung/Anfrage Daten der NeLo | weiterer MSB → MSB | 2.2 | 2026-06-29 | 124 |
-| 55665 | Rückmeldung/Anfrage Daten der MaLo | weiteren MSB → MSB | 2.2 | 2026-06-29 | 112 |
-| 55666 | Rückmeldung/Anfrage Daten der SR | weiterer MSB → MSB | 2.2 | 2026-06-29 | 110 |
-| 55667 | Rückmeldung/Anfrage Daten der Tranche | weiteren MSB → MSB | 2.2 | 2026-06-29 | 84 |
-| 55669 | Rückmeldung/Anfrage Daten der MeLo | weiterer MSB → MSB | 2.2 | 2026-06-29 | 320 |
-| 55670 | Stammdaten BK-Treue | NB → ÜNB | 2.2 | 2026-06-29 | 110 |
-| 55671 | Rückmeldung auf Stammdaten BK-Treue | ÜNB → NB | 2.2 | 2026-06-29 | 117 |
-| 55672 | Abr.-Daten BK-Abr. erz. Malo | NB → LF, NBA → NBN | 2.2 | 2026-06-29 | 167 |
-| 55673 | Rückmeldung/Anfrage Abr.-Daten BK-Abr. erz. Malo | LF → NB | 2.2 | 2026-06-29 | 184 |
-| 55674 | Abr.-Daten BK-Abr. erz. Malo | NB → ÜNB | 2.2 | 2026-06-29 | 122 |
-| 55675 | Rückmeldung/Anfrage Abr.-Daten BK-Abr. erz. Malo | ÜNB → NB | 2.2 | 2026-06-29 | 134 |
-| 55684 | Änderung Daten der MaLo | MSB → ÜNB | 2.2 | 2026-06-29 | 71 |
-| 55685 | Rückmeldung/Anfrage Daten der MaLo | ÜNB → MSB | 2.2 | 2026-06-29 | 84 |
-| 55686 | Änderung Daten der Tranche | MSB → ÜNB | 2.2 | 2026-06-29 | 71 |
-| 55687 | Rückmeldung/Anfrage Daten der Tranche | ÜNB → MSB | 2.2 | 2026-06-29 | 84 |
-| 55688 | Änderung Daten der MaLo | NB → ÜNB | 2.2 | 2026-06-29 | 67 |
-| 55689 | Rückmeldung/Anfrage Daten der MaLo | ÜNB → NB | 2.2 | 2026-06-29 | 80 |
-| 55690 | Lokationsbündelstruktur und DB | NBA → NBN | 2.2 | 2026-06-29 | 212 |
-| 55691 | Änderung Paket-ID der Malo | NBA → LF, NBA → MSB, NBA → NBN, NBA → ÜNB | 2.2 | 2026-06-29 | 65 |
-| 55692 | Rückmeldung/Anfrage Paket-ID der Malo | LF → NBA, MSB → NBA, ÜNB → NBA | 2.2 | 2026-06-29 | 79 |
-| 55693 | Änderung Daten der TR | LF → NB | 2.2 | 2026-06-29 | 68 |
-| 55694 | Rückmeldung/Anfrage Daten der TR | NB → LF | 2.2 | 2026-06-29 | 81 |
+| 44001 | Anmeldung NN | LF → NB | 1.2 | 2026-11-19 | 207 |
+| 44002 | Bestätigung Anmeldung | NB → LF | 1.2 | 2026-11-19 | 420 |
+| 44003 | Ablehnung Anmeldung | NB → LF | 1.2 | 2026-11-19 | 80 |
+| 44004 | Abmeldung NN | LF → NB | 1.2 | 2026-11-19 | 66 |
+| 44005 | Bestätigung Abmeldung | NB → LF | 1.2 | 2026-11-19 | 72 |
+| 44006 | Ablehnung Abmeldung | NB → LF | 1.2 | 2026-11-19 | 63 |
+| 44007 | Abmeldung NN vom NB | NB → LF | 1.2 | 2026-11-19 | 55 |
+| 44008 | Bestätigung Abmeldung vom NB | LF → NB | 1.2 | 2026-11-19 | 60 |
+| 44009 | Ablehnung Abmeldung vom NB | LF → NB | 1.2 | 2026-11-19 | 55 |
+| 44010 | Abmeldeanfrage des NB | NB → LF | 1.2 | 2026-11-19 | 62 |
+| 44011 | Bestätigung Abmeldeanfrage | LF → NB | 1.2 | 2026-11-19 | 58 |
+| 44012 | Ablehnung Abmeldeanfrage | LF → NB | 1.2 | 2026-11-19 | 54 |
+| 44013 | Anmeldung EOG | NB → LF | 1.2 | 2026-11-19 | 452 |
+| 44014 | Bestätigung EOG Anmeldung | LF → NB | 1.2 | 2026-11-19 | 423 |
+| 44015 | Ablehnung EOG Anmeldung | LF → NB | 1.2 | 2026-11-19 | 68 |
+| 44016 | Kündigung beim alten Lieferanten | LFN → LFA | 1.2 | 2026-11-19 | 85 |
+| 44017 | Bestätigung Kündigung | LFA → LFN | 1.2 | 2026-11-19 | 85 |
+| 44018 | Ablehnung Kündigung | LFA → LFN | 1.2 | 2026-11-19 | 73 |
+| 44019 | Bestandsliste zugeordnete Marktlokationenen | NB → LF | 1.2 | 2026-11-19 | 141 |
+| 44020 | Änderungsmeldung zur Bestandsliste | LF → NB | 1.2 | 2026-11-19 | 149 |
+| 44021 | Antwort auf Änderungsmeldung zur Bestandsliste | NB → LF | 1.2 | 2026-11-19 | 144 |
+| 44022 | Anfrage nach Stornierung | MSCONS-Nachrichten können von verschieden… | 1.2 | 2026-11-19 | 49 |
+| 44023 | Bestätigung Anfrage Stornierung | zurück → den Absender | 1.2 | 2026-11-19 | 50 |
+| 44024 | Ablehnung Anfrage Stornierung | zurück → den Absender | 1.2 | 2026-11-19 | 53 |
+| 44035 | Antwort auf die Geschäftsdatenanfrage | NB → LF | 1.2 | 2026-11-19 | 358 |
+| 44036 | Informationsmeldung über existierende Zuordnung | NB → LF | 1.2 | 2026-11-19 | 54 |
+| 44037 | Informationsmeldung zur Beendigung der Zuordnung | NB → LF | 1.2 | 2026-11-19 | 52 |
+| 44038 | Informationsmeldung zur Aufhebung einer zuk. Zuor… | NB → LF | 1.2 | 2026-11-19 | 60 |
+| 44039 | Kündigung MSB | MSBN → MSBA | 1.2 | 2026-11-19 | 76 |
+| 44040 | Bestätigung Kündigung MSB | MSBA → MSBN | 1.2 | 2026-11-19 | 87 |
+| 44041 | Ablehnung Kündigung MSB | MSBA → MSBN | 1.2 | 2026-11-19 | 66 |
+| 44042 | Anmeldung MSB | MSB → NB | 1.2 | 2026-11-19 | 100 |
+| 44043 | Bestätigung Anmeldung MSB | NB → MSB | 1.2 | 2026-11-19 | 294 |
+| 44044 | Ablehnung Anmeldung MSB | NB → MSB | 1.2 | 2026-11-19 | 54 |
+| 44051 | Ende MSB | MSB → NB | 1.2 | 2026-11-19 | 57 |
+| 44052 | Bestätigung Ende MSB | NB → MSB | 1.2 | 2026-11-19 | 65 |
+| 44053 | Ablehnung Ende MSB | NB → MSB | 1.2 | 2026-11-19 | 57 |
+| 44060 | Antwort auf die Geschäftsdatenanfrage | NB → MSB (Strom bzw. Gas) | 1.2 | 2026-11-19 | 251 |
+| 44096 | Deklarationsliste | NB → MGV | 1.2 | 2026-11-19 | 63 |
+| 44097 | Deklarationsliste | MGV → BKV | 1.2 | 2026-11-19 | 69 |
+| 44101 | Stammdaten zur Messlokation | NB → MSB | 1.2 | 2026-11-19 | 66 |
+| 44102 | Aktualisierte Stammdaten zur Messlokation | NB → MSB | 1.2 | 2026-11-19 | 64 |
+| 44103 | Stammdaten zur Marktlokation | NB → LF | 1.2 | 2026-11-19 | 121 |
+| 44104 | Aktualisierte Stammdaten zur Marktlokation | NB → LF | 1.2 | 2026-11-19 | 119 |
+| 44105 | Ablehnung auf Stammdaten zur Marktlokation | LF → NB | 1.2 | 2026-11-19 | 59 |
+| 44109 | Nicht bila.rel. Änderung vom LF | LF → NB [Berechtigter] | 1.2 | 2026-11-19 | 86 |
+| 44111 |  | NB [Berechtigter] → LF | 1.2 | 2026-11-19 | 52 |
+| 44112 | Nicht bila.rel. Änderung vom NB | NB → LF | 1.2 | 2026-11-19 | 208 |
+| 44113 | Nicht bila.rel. Änderung vom NB | NB → MSB | 1.2 | 2026-11-19 | 112 |
+| 44115 | Antwort auf Änderung vom NB | LF → NB, MSB → NB | 1.2 | 2026-11-19 | 53 |
+| 44116 | Änderung vom MSB mit Abhängig keiten | MSB → NB [Verteiler] | 1.2 | 2026-11-19 | 204 |
+| 44117 | Änderung vom MSB mit Abhängig keiten | NB [Verteiler] → LF | 1.2 | 2026-11-19 | 188 |
+| 44119 | Antwort auf Änderung vom MSB | NB [Verteiler] → MSB, LF → NB [Verteiler] | 1.2 | 2026-11-19 | 53 |
+| 44120 | Bila.rel. Änderung vom LF | LF → NB | 1.2 | 2026-11-19 | 59 |
+| 44121 | Antwort auf Änderung vom LF | NB → LF | 1.2 | 2026-11-19 | 52 |
+| 44123 | Bila.rel. Änderung vom NB mit Abhängigkeiten | NB → LF | 1.2 | 2026-11-19 | 95 |
+| 44124 | Antwort auf Änderung vom NB | LF → NB | 1.2 | 2026-11-19 | 52 |
+| 44137 | Nicht bila.rel. Anfrage an LF | NB [Berechtigt] → LF | 1.2 | 2026-11-19 | 86 |
+| 44138 | Antwort auf Anfrage | LF → NB [Berechtigt] | 1.2 | 2026-11-19 | 94 |
+| 44139 | Nicht bila.rel. Anfrage an NB | LF → NB | 1.2 | 2026-11-19 | 211 |
+| 44140 | Nicht bila.rel. Anfrage an NB | MSB → NB | 1.2 | 2026-11-19 | 111 |
+| 44142 | Antwort auf Anfrage | NB → LF, NB → MSB | 1.2 | 2026-11-19 | 220 |
+| 44143 | Anfrage an MSB mit Abhängigkeiten | LF → NB [Verteiler] | 1.2 | 2026-11-19 | 188 |
+| 44145 | Antwort auf Anfrage | NB [Verteiler] → LF | 1.2 | 2026-11-19 | 196 |
+| 44146 | Ablehnung der Anfrage | NB [Verteiler] → LF | 1.2 | 2026-11-19 | 52 |
+| 44147 | Anfrage an MSB mit Abhängigkeiten | NB [Verteiler] → MSB | 1.2 | 2026-11-19 | 188 |
+| 44148 | Anfrage an MSB mit Abhängigkeiten | NB [Berechtigt] → MSB | 1.2 | 2026-11-19 | 204 |
+| 44149 | Antwort auf Anfrage | MSB → NB [Verteiler], MSB → NB [Berechtig… | 1.2 | 2026-11-19 | 212 |
+| 44150 | Bila.rel. Anfrage an LF | NB → LF | 1.2 | 2026-11-19 | 59 |
+| 44151 | Antwort auf Anfrage | LF → NB | 1.2 | 2026-11-19 | 67 |
+| 44152 | Ablehnung der Anfrage | LF → NB | 1.2 | 2026-11-19 | 52 |
+| 44156 | Bila.rel. Anfrage an NB mit Abhängigkeiten | LF → NB | 1.2 | 2026-11-19 | 95 |
+| 44157 | Antwort auf Anfrage | NB → LF | 1.2 | 2026-11-19 | 103 |
+| 44159 | Änderung vom MSB ohne Abhängigkeiten | MSB → NB [Verteiler] | 1.2 | 2026-11-19 | 98 |
+| 44160 | Änderung vom MSB ohne Abhängigkeiten | NB [Verteiler] → LF [Berechtigt] | 1.2 | 2026-11-19 | 65 |
+| 44161 | Antwort auf Änderung | NB [Verteiler] → MSB, LF [Berechtigt] → N… | 1.2 | 2026-11-19 | 53 |
+| 44162 | Anfrage an MSB ohne Abhängigkeiten | LF [Berechtigt] → NB [Verteiler] | 1.2 | 2026-11-19 | 65 |
+| 44163 | Antwort auf Anfrage | NB [Verteiler] → LF [Berechtigt] | 1.2 | 2026-11-19 | 73 |
+| 44164 | Ablehnung Anfrage | NB [Verteiler] → LF [Berechtigt] | 1.2 | 2026-11-19 | 52 |
+| 44165 | Nicht bila.rel. Anfrage an MSB ohne Abhängigkeiten | NB [Verteiler] → MSB | 1.2 | 2026-11-19 | 65 |
+| 44166 | Nicht bila.rel. Anfrage an MSB ohne Abhängigkeiten | NB [Berechtigt] → MSB | 1.2 | 2026-11-19 | 98 |
+| 44167 | Antwort auf Anfrage | MSB → NB | 1.2 | 2026-11-19 | 106 |
+| 44168 | Verpflichtungsanfrage / Aufforderung | NB → gMSB | 1.2 | 2026-11-19 | 307 |
+| 44169 | Bestätigung Verpflichtungsanfrage | gMSB → NB | 1.2 | 2026-11-19 | 298 |
+| 44170 | Ablehnung Verpflichtungsanfrage | gMSB → NB | 1.2 | 2026-11-19 | 54 |
+| 44175 | Änderung der Marktlokationsstruktur | NB → LF | 1.2 | 2026-11-19 | 52 |
+| 44176 | Antwort auf Änderung der Marktlokationsstruktur | LF → NB | 1.2 | 2026-11-19 | 60 |
+| 44180 | Anfrage der Marktlokationsstruktur | LF → NB | 1.2 | 2026-11-19 | 52 |
+| 44181 | Antwort auf Anfrage der Marktlokationsstruktur | NB → LF | 1.2 | 2026-11-19 | 60 |
+| 44182 | Ablehnung der Anfrage der Marktlokationsstruktur | NB → LF | 1.2 | 2026-11-19 | 52 |
+| 44183 | Ende MSB von NB | NB → MSB | 1.2 | 2026-11-19 | 48 |
+| 55001 | Anmeldung verb. MaLo | LF → NB | 2.2 | 2026-11-19 | 142 |
+| 55002 | Bestätigung Anmeldung verb. MaLo | NB → LF | 2.2 | 2026-11-19 | 154 |
+| 55003 | Ablehnung Anmeldung verb. MaLo | NB → LF | 2.2 | 2026-11-19 | 80 |
+| 55004 | Abmeldung | LF → NB | 2.2 | 2026-11-19 | 72 |
+| 55005 | Bestätigung Abmeldung | NB → LF | 2.2 | 2026-11-19 | 64 |
+| 55006 | Ablehnung Abmeldung | NB → LF | 2.2 | 2026-11-19 | 59 |
+| 55007 | Abmeldung / Beendigung der Zuordnung | NB → LF | 2.2 | 2026-11-19 | 71 |
+| 55008 | Bestätigung Abmeldung | LF → NB | 2.2 | 2026-11-19 | 58 |
+| 55009 | Ablehnung Abmeldung | LF → NB | 2.2 | 2026-11-19 | 53 |
+| 55010 | Anfrage zur Beendigung der Zuordnung | NB → LF | 2.2 | 2026-11-19 | 77 |
+| 55011 | Bestätigung Beendigung der Zuordnung | LF → NB | 2.2 | 2026-11-19 | 53 |
+| 55012 | Ablehnung Beendigung der Zuordnung | LF → NB | 2.2 | 2026-11-19 | 49 |
+| 55013 | Anmeldung / Zuordnung EOG | NB → LF | 2.2 | 2026-11-19 | 267 |
+| 55014 | Bestätigung EOG Anmeldung | LF → NB | 2.2 | 2026-11-19 | 155 |
+| 55015 | Ablehnung EOG Anmeldung | LF → NB | 2.2 | 2026-11-19 | 63 |
+| 55016 | Kündigung | LFN → LFA | 2.2 | 2026-11-19 | 62 |
+| 55017 | Bestätigung Kündigung | LFA → LFN | 2.2 | 2026-11-19 | 67 |
+| 55018 | Ablehnung Kündigung | LFA → LFN | 2.2 | 2026-11-19 | 69 |
+| 55022 | Anfrage nach Stornierung | MSCONS-Nachrichten können von verschieden… | 2.2 | 2026-11-19 | 49 |
+| 55023 | Bestätigung Anfrage Stornierung | zurück → den Absender | 2.2 | 2026-11-19 | 50 |
+| 55024 | Ablehnung Anfrage Stornierung | zurück → den Absender | 2.2 | 2026-11-19 | 53 |
+| 55035 | Antwort auf GDA verb. MaLo | NB → LF | 2.2 | 2026-11-19 | 503 |
+| 55036 | Existierende Zuordnung | NB → LF | 2.2 | 2026-11-19 | 58 |
+| 55037 | Beendigung der Zuordnung | NB → LF | 2.2 | 2026-11-19 | 56 |
+| 55038 | Aufhebung einer zuk. Zuordnung | NB → LF | 2.2 | 2026-11-19 | 63 |
+| 55039 | Kündigung MSB | MSBN → MSBA | 2.2 | 2026-11-19 | 80 |
+| 55040 | Bestätigung Kündigung MSB | MSBA → MSBN | 2.2 | 2026-11-19 | 93 |
+| 55041 | Ablehnung Kündigung MSB | MSBA → MSBN | 2.2 | 2026-11-19 | 66 |
+| 55042 | Anmeldung MSB | MSB → NB | 2.2 | 2026-11-19 | 112 |
+| 55043 | Bestätigung Anmeldung MSB | NB → MSB | 2.2 | 2026-11-19 | 831 |
+| 55044 | Ablehnung Anmeldung MSB | NB → MSB | 2.2 | 2026-11-19 | 55 |
+| 55051 | Ende MSB | MSB → NB | 2.2 | 2026-11-19 | 57 |
+| 55052 | Bestätigung Ende MSB | NB → MSB | 2.2 | 2026-11-19 | 87 |
+| 55053 | Ablehnung Ende MSB | NB → MSB | 2.2 | 2026-11-19 | 57 |
+| 55060 | Antwort auf GDA | NB → MSB | 2.2 | 2026-11-19 | 627 |
+| 55062 | Aktivierung von ZP | NB → BIKO, NB → LF, NB → NB, NB → ÜNB, ÜN… | 2.2 | 2026-11-19 | 114 |
+| 55063 | Deaktivierung von ZP | NB → BIKO, NB → LF, NB → NB, NB → ÜNB, ÜN… | 2.2 | 2026-11-19 | 45 |
+| 55064 | Antwort | BIKO → NB, BIKO → ÜNB, NB → NB | 2.2 | 2026-11-19 | 68 |
+| 55065 | Lieferantenclearingliste | NB → LF, ÜNB → LF | 2.2 | 2026-11-19 | 181 |
+| 55066 | Korrekturliste zur Lieferantenclearingliste | LF → NB, LF → ÜNB | 2.2 | 2026-11-19 | 199 |
+| 55067 | Bilanzkreiszuordnungsliste | NB → BKV, ÜNB → BKV | 2.2 | 2026-11-19 | 100 |
+| 55069 | Clearingliste DZR | BIKO → NB, BIKO → ÜNB | 2.2 | 2026-11-19 | 105 |
+| 55070 | Clearingliste BAS | BIKO → BKV | 2.2 | 2026-11-19 | 157 |
+| 55071 | Aktivierung der Zuordnungsermächtigung | BKV → NB | 2.2 | 2026-11-19 | 64 |
+| 55072 | Deaktivierung der Zuordnungsermächtigung | BKV → NB | 2.2 | 2026-11-19 | 64 |
+| 55073 | Übermittlung der Profildefinitionen | NB → LF, NB → MSB | 2.2 | 2026-11-19 | 201 |
+| 55074 | Stammdaten auf eine ORDERS | NB → UBA | 2.2 | 2026-11-19 | 260 |
+| 55075 | Stammdaten aufgrund einer Änderung | NB → UBA | 2.2 | 2026-11-19 | 270 |
+| 55076 | Antwort auf Stammdatenänderung | UBA → NB | 2.2 | 2026-11-19 | 278 |
+| 55077 | Anmeldung erz. MaLo | LF → NB | 2.2 | 2026-11-19 | 100 |
+| 55078 | Bestätigung Anmeldung erz. MaLo | NB → LF | 2.2 | 2026-11-19 | 161 |
+| 55080 | Ablehnung Anmeldung erz. MaLo | NB → LF | 2.2 | 2026-11-19 | 86 |
+| 55095 | Antwort auf GDA erz. MaLo | NB → LF | 2.2 | 2026-11-19 | 465 |
+| 55109 | Änderung Daten der MaLo | LF → NB | 2.2 | 2026-11-19 | 125 |
+| 55110 | Änderung Daten der MaLo | LF → MSB | 2.2 | 2026-11-19 | 87 |
+| 55126 | Abr.-Daten BK-Abr. verb. Malo | NB → LF, NBA → NBN | 2.2 | 2026-11-19 | 145 |
+| 55136 | Rückmeldung/Anfrage Daten der MaLo | MSB → LF | 2.2 | 2026-11-19 | 100 |
+| 55137 | Rückmeldung/Anfrage Daten der MaLo | NB → LF | 2.2 | 2026-11-19 | 141 |
+| 55156 | Rückmeldung/Anfrage Abr.-Daten BK-Abr. verb. MaLo | LF → NB | 2.2 | 2026-11-19 | 160 |
+| 55168 | Verpflichtungsanfrage / Aufforderung | NB → gMSB | 2.2 | 2026-11-19 | 856 |
+| 55169 | Bestätigung Verpflichtungsanfrage | gMSB → NB | 2.2 | 2026-11-19 | 830 |
+| 55170 | Ablehnung Verpflichtungsanfrage | gMSB → NB | 2.2 | 2026-11-19 | 54 |
+| 55173 | Änderung der Lokationsbündelstruktur | NB → MSB | 2.2 | 2026-11-19 | 113 |
+| 55175 | Änderung der Lokationsbündelstruktur | NB → LF | 2.2 | 2026-11-19 | 113 |
+| 55177 | Rückmeldung/Anfrage Lokationsbündelstruktur | MSB → NB | 2.2 | 2026-11-19 | 127 |
+| 55180 | Rückmeldung/Anfrage Lokationsbündelstruktur | LF → NB | 2.2 | 2026-11-19 | 127 |
+| 55194 | Antwort auf GDA (Strom an Gas) | NB → MSB | 2.2 | 2026-11-19 | 84 |
+| 55195 | Bilanzierungsgebietsclearingliste | ÜNB → NB | 2.2 | 2026-11-19 | 188 |
+| 55196 | Antwort auf Bilanzierungsgebietsclearingliste | NB → ÜNB | 2.2 | 2026-11-19 | 288 |
+| 55197 | Aktivierung ZP tägliche AAÜZ | NB (ANB) → ÜNB | 2.2 | 2026-11-19 | 73 |
+| 55198 | Deaktivierung tägliche AAÜZ | NB (ANB) → ÜNB | 2.2 | 2026-11-19 | 45 |
+| 55199 | Aktivierung ZP LF-AASZR | NB (ANB) → LF | 2.2 | 2026-11-19 | 73 |
+| 55200 | Deaktivierung ZP LF-AASZR | NB (ANB) → LF | 2.2 | 2026-11-19 | 45 |
+| 55201 | LF-AACL | NB (ANB) → LF | 2.2 | 2026-11-19 | 103 |
+| 55202 | Korrekturliste LF-AACL | LF → NB (ANB) | 2.2 | 2026-11-19 | 117 |
+| 55203 | Aktivierung ZP monatliche AAÜZ | NB (ANB) → BIKO | 2.2 | 2026-11-19 | 77 |
+| 55204 | Antwort auf Aktivierung ZP | BIKO → NB (ANB) | 2.2 | 2026-11-19 | 53 |
+| 55205 | Weiterleitung Aktivierung ZP | BIKO → BKV (des LF) | 2.2 | 2026-11-19 | 77 |
+| 55206 | Deaktivierung ZP monatliche AAÜZ | NB (ANB) → BIKO | 2.2 | 2026-11-19 | 45 |
+| 55207 | Antwort auf Deaktivierung ZP | BIKO → NB (ANB) | 2.2 | 2026-11-19 | 53 |
+| 55208 | Weiterleitung Deaktivierung ZP | BIKO → BKV (des LF) | 2.2 | 2026-11-19 | 45 |
+| 55209 | Aktivierung ZP monatliche AAÜZ | NB (ANB) → BIKO | 2.2 | 2026-11-19 | 77 |
+| 55210 | Antwort auf Aktivierung ZP | BIKO → NB (ANB) | 2.2 | 2026-11-19 | 53 |
+| 55211 | Weiterleitung Aktivierung ZP | BIKO → BKV (des anfNB) | 2.2 | 2026-11-19 | 77 |
+| 55212 | Deaktivierung ZP monatliche AAÜZ | NB (ANB) → BIKO | 2.2 | 2026-11-19 | 45 |
+| 55213 | Antwort auf Deaktivierung ZP | BIKO → NB (ANB) | 2.2 | 2026-11-19 | 53 |
+| 55214 | Weiterleitung Deaktivierung ZP | BIKO → BKV (des anfNB) | 2.2 | 2026-11-19 | 45 |
+| 55218 | Abr.-Daten NNA | NB → LF, NBA → NBN | 2.2 | 2026-11-19 | 149 |
+| 55220 | Rückmeldung/Anfrage Abr.-Daten NNA | LF → NB | 2.2 | 2026-11-19 | 165 |
+| 55223 | DZÜ Liste | ÜNB → NB | 2.2 | 2026-11-19 | 223 |
+| 55224 | Antwort auf DZÜ Liste | NB → ÜNB | 2.2 | 2026-11-19 | 132 |
+| 55225 | Änderung Blindabr.-Daten der NeLo | NB → LF, NBA → NBN | 2.2 | 2026-11-19 | 76 |
+| 55227 | Rückmeldung/Anfrage Blindabr.-Daten der NeLo | LF → NB | 2.2 | 2026-11-19 | 89 |
+| 55230 | Änderung Blindabr.-Daten der NeLo | LF → NB | 2.2 | 2026-11-19 | 66 |
+| 55232 | Rückmeldung/Anfrage Blindabr.-Daten der NeLo | NB → LF | 2.2 | 2026-11-19 | 79 |
+| 55235 | Zuordnung ZP der NGZ zur NZR | NB → NB, NB → ÜNB | 2.2 | 2026-11-19 | 73 |
+| 55236 | Beendigung Zuordnung ZP der NGZ zur NZR | NB → NB, NB → ÜNB | 2.2 | 2026-11-19 | 45 |
+| 55237 | Antwort | NB → NB | 2.2 | 2026-11-19 | 61 |
+| 55238 | Anmeldung in Modell 2 | NB (LPB) → NB (VNB) | 2.2 | 2026-11-19 | 65 |
+| 55239 | Antwort auf Anmeldung | NB (VNB) → NB (LPB) | 2.2 | 2026-11-19 | 99 |
+| 55240 | Beendigung der Zuordnung zur MaLo | NB (VNB) → LF | 2.2 | 2026-11-19 | 56 |
+| 55241 | Antwort auf Beendigung | LF → NB (VNB) | 2.2 | 2026-11-19 | 64 |
+| 55242 | Abmeldung aus dem Modell 2 | NB (LPB) → NB (VNB) | 2.2 | 2026-11-19 | 59 |
+| 55243 | Antwort auf Abmeldung | NB (VNB) → NB (LPB) | 2.2 | 2026-11-19 | 67 |
+| 55553 | Daten auf individuelle Bestellung | MSB → NB, MSB → LF, MSB → MSB | 2.2 | 2026-11-19 | 160 |
+| 55555 | Rückmeldung/Anfrage Daten der individuellen Beste… | NB → MSB, LF → MSB, MSB → MSB | 2.2 | 2026-11-19 | 175 |
+| 55557 | Änderung MSB-Abr.-Daten der MaLo | MSB → NB | 2.2 | 2026-11-19 | 77 |
+| 55559 | Rückmeldung/Anfrage MSB-Abr.-Daten der MaLo | NB → MSB | 2.2 | 2026-11-19 | 90 |
+| 55600 | Anmeldung neue verb. MaLo | LF → NB | 2.2 | 2026-11-19 | 149 |
+| 55601 | Anmeldung neue erz. MaLo | LF → NB | 2.2 | 2026-11-19 | 150 |
+| 55602 | Bestätigung Anmeldung neue verb. MaLo | NB → LF | 2.2 | 2026-11-19 | 148 |
+| 55603 | Bestätigung Anmeldung neue erz. MaLo | NB → LF | 2.2 | 2026-11-19 | 160 |
+| 55604 | Ablehnung Anmeldung neue verb. MaLo | NB → LF | 2.2 | 2026-11-19 | 70 |
+| 55605 | Ablehnung Anmeldung neue erz. MaLo | NB → LF | 2.2 | 2026-11-19 | 70 |
+| 55607 | (Ankündigung) Zuordnung des LF zur erz. MaLo/ Tra… | NB → LF | 2.2 | 2026-11-19 | 176 |
+| 55608 | Bestätigung Zuordnung des LF zur erz. MaLo/ Tranc… | LF → NB | 2.2 | 2026-11-19 | 100 |
+| 55609 | Ablehnung Zuordnung des LF zur erz. MaLo/ Tranche | LF → NB | 2.2 | 2026-11-19 | 58 |
+| 55611 | Beendigung der Zuordnung | NB → MSB, NB → MSBZ | 2.2 | 2026-11-19 | 57 |
+| 55613 | Abr.-Daten BK-Abr. verb. MaLo | NB → ÜNB | 2.2 | 2026-11-19 | 120 |
+| 55614 | Rückmeldung/Anfrage Abr.-Daten BK-Abr. verb. MaLo | ÜNB → NB | 2.2 | 2026-11-19 | 132 |
+| 55615 | Änderung Daten der NeLo | NB → LF, NBA → NBN | 2.2 | 2026-11-19 | 70 |
+| 55616 | Änderung Daten der MaLo | NB → LF, NBA → NBN | 2.2 | 2026-11-19 | 210 |
+| 55617 | Änderung Daten der TR | NB → LF, NBA → NBN | 2.2 | 2026-11-19 | 132 |
+| 55618 | Änderung Daten der SR | NB → LF, NBA → NBN | 2.2 | 2026-11-19 | 70 |
+| 55619 | Änderung Daten der Tranche | NB → LF, NBA → NBN | 2.2 | 2026-11-19 | 67 |
+| 55620 | Änderung Daten der MeLo | NB → LF, NBA → NBN | 2.2 | 2026-11-19 | 78 |
+| 55621 | Rückmeldung/Anfrage Daten zur NeLo | LF → NB | 2.2 | 2026-11-19 | 83 |
+| 55622 | Rückmeldung/Anfrage Daten der MaLo | LF → NB | 2.2 | 2026-11-19 | 230 |
+| 55623 | Rückmeldung/Anfrage Daten der TR | LF → NB | 2.2 | 2026-11-19 | 145 |
+| 55624 | Rückmeldung/Anfrage Daten der SR | LF → NB | 2.2 | 2026-11-19 | 83 |
+| 55625 | Rückmeldung/Anfrage Daten der Tranche | LF → NB | 2.2 | 2026-11-19 | 80 |
+| 55626 | Rückmeldung/Anfrage Daten der MeLo | LF → NB | 2.2 | 2026-11-19 | 91 |
+| 55627 | Änderung Daten der NeLo | NB → MSB | 2.2 | 2026-11-19 | 70 |
+| 55628 | Änderung Daten der MaLo | NB → MSB | 2.2 | 2026-11-19 | 219 |
+| 55629 | Änderung Daten der TR | NB → MSB | 2.2 | 2026-11-19 | 119 |
+| 55630 | Änderung Daten der SR | NB → MSB | 2.2 | 2026-11-19 | 70 |
+| 55632 | Änderung Daten der MeLo | NB → MSB | 2.2 | 2026-11-19 | 81 |
+| 55633 | Rückmeldung/Anfrage Daten zur NeLo | MSB → NB | 2.2 | 2026-11-19 | 83 |
+| 55634 | Rückmeldung/Anfrage Daten der MaLo | MSB → NB | 2.2 | 2026-11-19 | 239 |
+| 55635 | Rückmeldung/Anfrage Daten der TR | MSB → NB | 2.2 | 2026-11-19 | 132 |
+| 55636 | Rückmeldung/Anfrage Daten der SR | MSB → NB | 2.2 | 2026-11-19 | 83 |
+| 55638 | Rückmeldung/Anfrage Daten der MeLo | MSB → NB | 2.2 | 2026-11-19 | 94 |
+| 55639 | Änderung Daten der NeLo | MSB → NB | 2.2 | 2026-11-19 | 108 |
+| 55640 | Änderung Daten der MaLo | MSB → NB | 2.2 | 2026-11-19 | 98 |
+| 55641 | Änderung Daten der SR | MSB → NB | 2.2 | 2026-11-19 | 95 |
+| 55642 | Änderung Daten der Tranche | MSB → NB | 2.2 | 2026-11-19 | 71 |
+| 55643 | Änderung Daten der MeLo | MSB → NB | 2.2 | 2026-11-19 | 295 |
+| 55644 | Rückmeldung/Anfrage Daten der NeLo | NB → MSB | 2.2 | 2026-11-19 | 123 |
+| 55645 | Rückmeldung/Anfrage Daten der MaLo | NB → MSB | 2.2 | 2026-11-19 | 112 |
+| 55646 | Rückmeldung/Anfrage Daten der SR | NB → MSB | 2.2 | 2026-11-19 | 109 |
+| 55647 | Rückmeldung/Anfrage Daten der Tranche | NB → MSB | 2.2 | 2026-11-19 | 84 |
+| 55648 | Rückmeldung/Anfrage Daten der MeLo | NB → MSB | 2.2 | 2026-11-19 | 319 |
+| 55649 | Änderung Daten der NeLo | MSB → LF | 2.2 | 2026-11-19 | 108 |
+| 55650 | Änderung Daten der MaLo | MSB → LF | 2.2 | 2026-11-19 | 98 |
+| 55651 | Änderung Daten der SR | MSB → LF | 2.2 | 2026-11-19 | 95 |
+| 55652 | Änderung Daten der Tranche | MSB → LF | 2.2 | 2026-11-19 | 71 |
+| 55653 | Änderung Daten der MeLo | MSB → LF | 2.2 | 2026-11-19 | 189 |
+| 55654 | Rückmeldung/Anfrage Daten der NeLo | LF → MSB | 2.2 | 2026-11-19 | 123 |
+| 55655 | Rückmeldung/Anfrage Daten der MaLo | LF → MSB | 2.2 | 2026-11-19 | 112 |
+| 55656 | Rückmeldung/Anfrage Daten der SR | LF → MSB | 2.2 | 2026-11-19 | 109 |
+| 55657 | Rückmeldung/Anfrage Daten der Tranche | LF → MSB | 2.2 | 2026-11-19 | 84 |
+| 55658 | Rückmeldung/Anfrage Daten der MeLo | LF → MSB | 2.2 | 2026-11-19 | 207 |
+| 55659 | Änderung Daten der NeLo | MSB → weiteren MSB | 2.2 | 2026-11-19 | 109 |
+| 55660 | Änderung Daten der MaLo | MSB → weiteren MSB | 2.2 | 2026-11-19 | 98 |
+| 55661 | Änderung Daten der SR | MSB → weiteren MSB | 2.2 | 2026-11-19 | 96 |
+| 55662 | Änderung Daten der Tranche | MSB → weiteren MSB | 2.2 | 2026-11-19 | 71 |
+| 55663 | Änderung Daten der MeLo | MSB → weiteren MSB | 2.2 | 2026-11-19 | 295 |
+| 55664 | Rückmeldung/Anfrage Daten der NeLo | weiterer MSB → MSB | 2.2 | 2026-11-19 | 124 |
+| 55665 | Rückmeldung/Anfrage Daten der MaLo | weiteren MSB → MSB | 2.2 | 2026-11-19 | 112 |
+| 55666 | Rückmeldung/Anfrage Daten der SR | weiterer MSB → MSB | 2.2 | 2026-11-19 | 110 |
+| 55667 | Rückmeldung/Anfrage Daten der Tranche | weiteren MSB → MSB | 2.2 | 2026-11-19 | 84 |
+| 55669 | Rückmeldung/Anfrage Daten der MeLo | weiterer MSB → MSB | 2.2 | 2026-11-19 | 323 |
+| 55670 | Stammdaten BK-Treue | NB → ÜNB | 2.2 | 2026-11-19 | 110 |
+| 55671 | Rückmeldung auf Stammdaten BK-Treue | ÜNB → NB | 2.2 | 2026-11-19 | 117 |
+| 55672 | Abr.-Daten BK-Abr. erz. Malo | NB → LF, NBA → NBN | 2.2 | 2026-11-19 | 167 |
+| 55673 | Rückmeldung/Anfrage Abr.-Daten BK-Abr. erz. Malo | LF → NB | 2.2 | 2026-11-19 | 184 |
+| 55674 | Abr.-Daten BK-Abr. erz. Malo | NB → ÜNB | 2.2 | 2026-11-19 | 122 |
+| 55675 | Rückmeldung/Anfrage Abr.-Daten BK-Abr. erz. Malo | ÜNB → NB | 2.2 | 2026-11-19 | 134 |
+| 55684 | Änderung Daten der MaLo | MSB → ÜNB | 2.2 | 2026-11-19 | 71 |
+| 55685 | Rückmeldung/Anfrage Daten der MaLo | ÜNB → MSB | 2.2 | 2026-11-19 | 84 |
+| 55686 | Änderung Daten der Tranche | MSB → ÜNB | 2.2 | 2026-11-19 | 71 |
+| 55687 | Rückmeldung/Anfrage Daten der Tranche | ÜNB → MSB | 2.2 | 2026-11-19 | 84 |
+| 55688 | Änderung Daten der MaLo | NB → ÜNB | 2.2 | 2026-11-19 | 67 |
+| 55689 | Rückmeldung/Anfrage Daten der MaLo | ÜNB → NB | 2.2 | 2026-11-19 | 80 |
+| 55690 | Lokationsbündelstruktur und DB | NBA → NBN | 2.2 | 2026-11-19 | 212 |
+| 55691 | Änderung Paket-ID der Malo | NBA → LF, NBA → MSB, NBA → NBN, NBA → ÜNB | 2.2 | 2026-11-19 | 65 |
+| 55692 | Rückmeldung/Anfrage Paket-ID der Malo | LF → NBA, MSB → NBA, ÜNB → NBA | 2.2 | 2026-11-19 | 79 |
+| 55693 | Änderung Daten der TR | LF → NB | 2.2 | 2026-11-19 | 67 |
+| 55694 | Rückmeldung/Anfrage Daten der TR | NB → LF | 2.2 | 2026-11-19 | 80 |

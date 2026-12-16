@@ -8081,15 +8081,15 @@
         "description": "Angebot Geräteübernahme",
         "direction": "MSBA → MSBN",
         "versionsnummer": "1.1a",
-        "veroeffentlichungsdatum": "2026-04-01",
-        "lines_count": 239
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 242
       },
       {
         "pruefidentifikator": "15002",
         "description": "Angebot Abrechnung Messstellenbetrieb MSB",
         "direction": "MSB → LF",
         "versionsnummer": "1.1a",
-        "veroeffentlichungsdatum": "2026-04-01",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 93
       },
       {
@@ -8097,7 +8097,7 @@
         "description": "Angebot zur Anfrage von Werten",
         "direction": "MSB → ESA",
         "versionsnummer": "1.1a",
-        "veroeffentlichungsdatum": "2026-04-01",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 128
       },
       {
@@ -8105,7 +8105,7 @@
         "description": "Angebot einer Konfiguration",
         "direction": "MSB → NB, MSB → LF",
         "versionsnummer": "1.1a",
-        "veroeffentlichungsdatum": "2026-04-01",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 138
       },
       {
@@ -8113,7 +8113,7 @@
         "description": "Angebot Änderung Technik",
         "direction": "MSB → NB, MSB → LF",
         "versionsnummer": "1.1a",
-        "veroeffentlichungsdatum": "2026-04-01",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 129
       },
       {
@@ -8121,7 +8121,7 @@
         "description": "Bestellung Geräteübernahmeangebot",
         "direction": "MSBN → MSBA",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 79
       },
       {
@@ -8129,7 +8129,7 @@
         "description": "Weiterverpflichtung",
         "direction": "NB → MSBA",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 51
       },
       {
@@ -8137,7 +8137,7 @@
         "description": "Anforderung von Werten",
         "direction": "LF → MSB (Strom), LF → , NB → MSB (Strom), NB → , MSB → MSB (Strom), MSB → , NB → MSB (Gas)",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 57
       },
       {
@@ -8145,7 +8145,7 @@
         "description": "Bestellung Rechnungsabwicklung MSB über LF",
         "direction": "LF → MSB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 51
       },
       {
@@ -8153,7 +8153,7 @@
         "description": "Beendigung Rechnungsabwicklung MSB über LF",
         "direction": "LF → MSB, LF → , MSB → LF",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 54
       },
       {
@@ -8161,7 +8161,7 @@
         "description": "Bestellung von Werten",
         "direction": "ESA → MSB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 46
       },
       {
@@ -8169,7 +8169,7 @@
         "description": "Abbestellung von Werten",
         "direction": "ESA → MSB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 45
       },
       {
@@ -8177,7 +8177,7 @@
         "description": "Anzeige Gerätewechselabsicht",
         "direction": "MSBN → MSBA",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 66
       },
       {
@@ -8185,15 +8185,15 @@
         "description": "Bestellung Angebot Änderung Technik",
         "direction": "NB → MSB, LF → MSB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 110
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 114
       },
       {
         "pruefidentifikator": "17101",
         "description": "Anfrage Stammdaten Marktlokation (Gas)",
         "direction": "LF → NB (Gas)",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 69
       },
       {
@@ -8201,7 +8201,7 @@
         "description": "Anfrage von Werten",
         "direction": "LF → MSB (Strom), LF → , LF → NB (Gas)",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 60
       },
       {
@@ -8209,7 +8209,7 @@
         "description": "Anforderung Brennwert / Zustandszahl",
         "direction": "LF → NB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 54
       },
       {
@@ -8217,7 +8217,7 @@
         "description": "Anfrage vom MSB Gas",
         "direction": "MSB (Gas) → NB (Strom)",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 60
       },
       {
@@ -8225,7 +8225,7 @@
         "description": "Anforderung Allokationsliste",
         "direction": "LF → NB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 42
       },
       {
@@ -8233,7 +8233,7 @@
         "description": "Reklamation von Werten",
         "direction": "LF → MSB (Strom), NB → MSB (Strom), ÜNB → MSB (Strom), MSB → MSB (Strom)",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 88
       },
       {
@@ -8241,7 +8241,7 @@
         "description": "Sperrauftrag",
         "direction": "LF → NB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 76
       },
       {
@@ -8249,7 +8249,7 @@
         "description": "Anfrage Sperrung",
         "direction": "NB → MSB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 72
       },
       {
@@ -8257,7 +8257,7 @@
         "description": "Entsperrauftrag",
         "direction": "LF → NB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 71
       },
       {
@@ -8265,7 +8265,7 @@
         "description": "Bestellung einer Konfigurationsänderung",
         "direction": "MSB → MSB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 77
       },
       {
@@ -8273,7 +8273,7 @@
         "description": "Bestellung Änderung Prognosegrundlage",
         "direction": "LF → NB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 54
       },
       {
@@ -8281,7 +8281,7 @@
         "description": "Bestellung Änderung",
         "direction": "NB → MSB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 126
       },
       {
@@ -8289,7 +8289,7 @@
         "description": "Reklamation einer Definition",
         "direction": "LF → NB, MSB → NB, MSB → LF, NB → LF",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 67
       },
       {
@@ -8297,7 +8297,7 @@
         "description": "Bestellung Änderung Zählzeitdefinition",
         "direction": "LF → NB, LF → MSB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 62
       },
       {
@@ -8305,7 +8305,7 @@
         "description": "Anfrage Stammdaten Messlokation (Gas)",
         "direction": "MSB → NB (Gas)",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 66
       },
       {
@@ -8313,7 +8313,7 @@
         "description": "Reklamation einer Konfiguration",
         "direction": "NB → MSB, LF → MSB, MSB → MSB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 137
       },
       {
@@ -8321,7 +8321,7 @@
         "description": "Bestellung Beendigung einer Konfiguration",
         "direction": "NB → MSB, LF → MSB, MSB → MSB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 47
       },
       {
@@ -8329,7 +8329,7 @@
         "description": "Bestellung einer Konfiguration",
         "direction": "NB → MSB, LF → MSB, MSB → MSB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 124
       },
       {
@@ -8337,7 +8337,7 @@
         "description": "Bestellung Angebot einer Konfiguration",
         "direction": "NB → MSB, LF → MSB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 39
       },
       {
@@ -8345,7 +8345,7 @@
         "description": "Anfrage Stammdaten (Strom)",
         "direction": "LF → NB, MSB → NB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 41
       },
       {
@@ -8353,7 +8353,7 @@
         "description": "Bestellung Änderung Abrechnungsdaten",
         "direction": "LF → NB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 70
       },
       {
@@ -8361,7 +8361,7 @@
         "description": "Einrichtung Konfiguration Zuordnung LF von NB",
         "direction": "NB → MSB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 158
       },
       {
@@ -8369,7 +8369,7 @@
         "description": "Einrichtung Konfiguration Zuordnung LF von MSB",
         "direction": "MSB → MSB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 101
       },
       {
@@ -8377,7 +8377,7 @@
         "description": "Anforder. normierter Profile und Profilscharen",
         "direction": "LF → NB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 47
       },
       {
@@ -8385,7 +8385,7 @@
         "description": "Anforder. Lieferantenclearingliste",
         "direction": "LF → NB, LF → ÜNB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 58
       },
       {
@@ -8393,7 +8393,7 @@
         "description": "Anforder. Bilanzkreiszuordnungsliste",
         "direction": "BKV → NB, BKV → ÜNB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 58
       },
       {
@@ -8401,7 +8401,7 @@
         "description": "Anforder. Clearingliste BAS",
         "direction": "BKV → BIKO",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 52
       },
       {
@@ -8409,7 +8409,7 @@
         "description": "Anforder. Clearingliste DZR",
         "direction": "NB → BIKO",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 52
       },
       {
@@ -8417,7 +8417,7 @@
         "description": "Anforderung Bilanzierungsgebiets clearingliste",
         "direction": "NB → ÜNB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 58
       },
       {
@@ -8425,7 +8425,7 @@
         "description": "Ab-/Bestellung BK-SZR auf Aggregationsebene RZ",
         "direction": "BKV → ÜNB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 49
       },
       {
@@ -8433,7 +8433,7 @@
         "description": "Anforderung Clearingliste ÜNB-DZR",
         "direction": "ÜNB → BIKO",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 52
       },
       {
@@ -8441,7 +8441,7 @@
         "description": "Anforderung Ausfallarbeit",
         "direction": "anfNB → ANB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 56
       },
       {
@@ -8449,7 +8449,7 @@
         "description": "Anforderung Lieferantenausfallarbeitsclearingliste",
         "direction": "LF → NB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 58
       },
       {
@@ -8457,7 +8457,7 @@
         "description": "Reklamation Profile bzw. Profilscharen",
         "direction": "LF → NB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 43
       },
       {
@@ -8465,7 +8465,7 @@
         "description": "Anforderung von Stammdaten bzw. Messwerten",
         "direction": "UBA → NB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 51
       },
       {
@@ -9505,7 +9505,7 @@
         "description": "Anmeldung NN",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 207
       },
       {
@@ -9513,7 +9513,7 @@
         "description": "Bestätigung Anmeldung",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 420
       },
       {
@@ -9521,7 +9521,7 @@
         "description": "Ablehnung Anmeldung",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 80
       },
       {
@@ -9529,7 +9529,7 @@
         "description": "Abmeldung NN",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 66
       },
       {
@@ -9537,7 +9537,7 @@
         "description": "Bestätigung Abmeldung",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 72
       },
       {
@@ -9545,7 +9545,7 @@
         "description": "Ablehnung Abmeldung",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 63
       },
       {
@@ -9553,7 +9553,7 @@
         "description": "Abmeldung NN vom NB",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 55
       },
       {
@@ -9561,7 +9561,7 @@
         "description": "Bestätigung Abmeldung vom NB",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 60
       },
       {
@@ -9569,7 +9569,7 @@
         "description": "Ablehnung Abmeldung vom NB",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 55
       },
       {
@@ -9577,7 +9577,7 @@
         "description": "Abmeldeanfrage des NB",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 62
       },
       {
@@ -9585,7 +9585,7 @@
         "description": "Bestätigung Abmeldeanfrage",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 58
       },
       {
@@ -9593,7 +9593,7 @@
         "description": "Ablehnung Abmeldeanfrage",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 54
       },
       {
@@ -9601,7 +9601,7 @@
         "description": "Anmeldung EOG",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 452
       },
       {
@@ -9609,7 +9609,7 @@
         "description": "Bestätigung EOG Anmeldung",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 423
       },
       {
@@ -9617,7 +9617,7 @@
         "description": "Ablehnung EOG Anmeldung",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 68
       },
       {
@@ -9625,7 +9625,7 @@
         "description": "Kündigung beim alten Lieferanten",
         "direction": "LFN → LFA",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 85
       },
       {
@@ -9633,7 +9633,7 @@
         "description": "Bestätigung Kündigung",
         "direction": "LFA → LFN",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 85
       },
       {
@@ -9641,7 +9641,7 @@
         "description": "Ablehnung Kündigung",
         "direction": "LFA → LFN",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 73
       },
       {
@@ -9649,7 +9649,7 @@
         "description": "Bestandsliste zugeordnete Marktlokationenen",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 141
       },
       {
@@ -9657,7 +9657,7 @@
         "description": "Änderungsmeldung zur Bestandsliste",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 149
       },
       {
@@ -9665,7 +9665,7 @@
         "description": "Antwort auf Änderungsmeldung zur Bestandsliste",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 144
       },
       {
@@ -9673,7 +9673,7 @@
         "description": "Anfrage nach Stornierung",
         "direction": "MSCONS-Nachrichten können von verschiedenen Marktrollen gesendet und empfangen werden.",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 49
       },
       {
@@ -9681,7 +9681,7 @@
         "description": "Bestätigung Anfrage Stornierung",
         "direction": "zurück → den Absender",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 50
       },
       {
@@ -9689,7 +9689,7 @@
         "description": "Ablehnung Anfrage Stornierung",
         "direction": "zurück → den Absender",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 53
       },
       {
@@ -9697,7 +9697,7 @@
         "description": "Antwort auf die Geschäftsdatenanfrage",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 358
       },
       {
@@ -9705,7 +9705,7 @@
         "description": "Informationsmeldung über existierende Zuordnung",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 54
       },
       {
@@ -9713,7 +9713,7 @@
         "description": "Informationsmeldung zur Beendigung der Zuordnung",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 52
       },
       {
@@ -9721,7 +9721,7 @@
         "description": "Informationsmeldung zur Aufhebung einer zuk. Zuordnung",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 60
       },
       {
@@ -9729,7 +9729,7 @@
         "description": "Kündigung MSB",
         "direction": "MSBN → MSBA",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 76
       },
       {
@@ -9737,7 +9737,7 @@
         "description": "Bestätigung Kündigung MSB",
         "direction": "MSBA → MSBN",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 87
       },
       {
@@ -9745,7 +9745,7 @@
         "description": "Ablehnung Kündigung MSB",
         "direction": "MSBA → MSBN",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 66
       },
       {
@@ -9753,7 +9753,7 @@
         "description": "Anmeldung MSB",
         "direction": "MSB → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 100
       },
       {
@@ -9761,7 +9761,7 @@
         "description": "Bestätigung Anmeldung MSB",
         "direction": "NB → MSB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 294
       },
       {
@@ -9769,7 +9769,7 @@
         "description": "Ablehnung Anmeldung MSB",
         "direction": "NB → MSB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 54
       },
       {
@@ -9777,7 +9777,7 @@
         "description": "Ende MSB",
         "direction": "MSB → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 57
       },
       {
@@ -9785,7 +9785,7 @@
         "description": "Bestätigung Ende MSB",
         "direction": "NB → MSB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 65
       },
       {
@@ -9793,7 +9793,7 @@
         "description": "Ablehnung Ende MSB",
         "direction": "NB → MSB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 57
       },
       {
@@ -9801,7 +9801,7 @@
         "description": "Antwort auf die Geschäftsdatenanfrage",
         "direction": "NB → MSB (Strom bzw. Gas)",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 251
       },
       {
@@ -9809,7 +9809,7 @@
         "description": "Deklarationsliste",
         "direction": "NB → MGV",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 63
       },
       {
@@ -9817,7 +9817,7 @@
         "description": "Deklarationsliste",
         "direction": "MGV → BKV",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 69
       },
       {
@@ -9825,7 +9825,7 @@
         "description": "Stammdaten zur Messlokation",
         "direction": "NB → MSB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 66
       },
       {
@@ -9833,7 +9833,7 @@
         "description": "Aktualisierte Stammdaten zur Messlokation",
         "direction": "NB → MSB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 64
       },
       {
@@ -9841,7 +9841,7 @@
         "description": "Stammdaten zur Marktlokation",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 121
       },
       {
@@ -9849,7 +9849,7 @@
         "description": "Aktualisierte Stammdaten zur Marktlokation",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 119
       },
       {
@@ -9857,7 +9857,7 @@
         "description": "Ablehnung auf Stammdaten zur Marktlokation",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 59
       },
       {
@@ -9865,7 +9865,7 @@
         "description": "Nicht bila.rel. Änderung vom LF",
         "direction": "LF → NB [Berechtigter]",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 86
       },
       {
@@ -9873,7 +9873,7 @@
         "description": "",
         "direction": "NB [Berechtigter] → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 52
       },
       {
@@ -9881,7 +9881,7 @@
         "description": "Nicht bila.rel. Änderung vom NB",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 208
       },
       {
@@ -9889,15 +9889,15 @@
         "description": "Nicht bila.rel. Änderung vom NB",
         "direction": "NB → MSB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
-        "lines_count": 121
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 112
       },
       {
         "pruefidentifikator": "44115",
         "description": "Antwort auf Änderung vom NB",
         "direction": "LF → NB, MSB → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 53
       },
       {
@@ -9905,7 +9905,7 @@
         "description": "Änderung vom MSB mit Abhängig keiten",
         "direction": "MSB → NB [Verteiler]",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 204
       },
       {
@@ -9913,7 +9913,7 @@
         "description": "Änderung vom MSB mit Abhängig keiten",
         "direction": "NB [Verteiler] → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 188
       },
       {
@@ -9921,7 +9921,7 @@
         "description": "Antwort auf Änderung vom MSB",
         "direction": "NB [Verteiler] → MSB, LF → NB [Verteiler]",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 53
       },
       {
@@ -9929,7 +9929,7 @@
         "description": "Bila.rel. Änderung vom LF",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 59
       },
       {
@@ -9937,7 +9937,7 @@
         "description": "Antwort auf Änderung vom LF",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 52
       },
       {
@@ -9945,7 +9945,7 @@
         "description": "Bila.rel. Änderung vom NB mit Abhängigkeiten",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 95
       },
       {
@@ -9953,7 +9953,7 @@
         "description": "Antwort auf Änderung vom NB",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 52
       },
       {
@@ -9961,7 +9961,7 @@
         "description": "Nicht bila.rel. Anfrage an LF",
         "direction": "NB [Berechtigt] → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 86
       },
       {
@@ -9969,7 +9969,7 @@
         "description": "Antwort auf Anfrage",
         "direction": "LF → NB [Berechtigt]",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 94
       },
       {
@@ -9977,7 +9977,7 @@
         "description": "Nicht bila.rel. Anfrage an NB",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 211
       },
       {
@@ -9985,23 +9985,23 @@
         "description": "Nicht bila.rel. Anfrage an NB",
         "direction": "MSB → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
-        "lines_count": 120
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 111
       },
       {
         "pruefidentifikator": "44142",
         "description": "Antwort auf Anfrage",
         "direction": "NB → LF, NB → MSB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
-        "lines_count": 229
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 220
       },
       {
         "pruefidentifikator": "44143",
         "description": "Anfrage an MSB mit Abhängigkeiten",
         "direction": "LF → NB [Verteiler]",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 188
       },
       {
@@ -10009,7 +10009,7 @@
         "description": "Antwort auf Anfrage",
         "direction": "NB [Verteiler] → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 196
       },
       {
@@ -10017,7 +10017,7 @@
         "description": "Ablehnung der Anfrage",
         "direction": "NB [Verteiler] → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 52
       },
       {
@@ -10025,7 +10025,7 @@
         "description": "Anfrage an MSB mit Abhängigkeiten",
         "direction": "NB [Verteiler] → MSB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 188
       },
       {
@@ -10033,7 +10033,7 @@
         "description": "Anfrage an MSB mit Abhängigkeiten",
         "direction": "NB [Berechtigt] → MSB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 204
       },
       {
@@ -10041,7 +10041,7 @@
         "description": "Antwort auf Anfrage",
         "direction": "MSB → NB [Verteiler], MSB → NB [Berechtigt]",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 212
       },
       {
@@ -10049,7 +10049,7 @@
         "description": "Bila.rel. Anfrage an LF",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 59
       },
       {
@@ -10057,7 +10057,7 @@
         "description": "Antwort auf Anfrage",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 67
       },
       {
@@ -10065,7 +10065,7 @@
         "description": "Ablehnung der Anfrage",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 52
       },
       {
@@ -10073,7 +10073,7 @@
         "description": "Bila.rel. Anfrage an NB mit Abhängigkeiten",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 95
       },
       {
@@ -10081,7 +10081,7 @@
         "description": "Antwort auf Anfrage",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 103
       },
       {
@@ -10089,15 +10089,15 @@
         "description": "Änderung vom MSB ohne Abhängigkeiten",
         "direction": "MSB → NB [Verteiler]",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
-        "lines_count": 89
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 98
       },
       {
         "pruefidentifikator": "44160",
         "description": "Änderung vom MSB ohne Abhängigkeiten",
         "direction": "NB [Verteiler] → LF [Berechtigt]",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 65
       },
       {
@@ -10105,7 +10105,7 @@
         "description": "Antwort auf Änderung",
         "direction": "NB [Verteiler] → MSB, LF [Berechtigt] → NB [Verteiler]",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 53
       },
       {
@@ -10113,7 +10113,7 @@
         "description": "Anfrage an MSB ohne Abhängigkeiten",
         "direction": "LF [Berechtigt] → NB [Verteiler]",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 65
       },
       {
@@ -10121,7 +10121,7 @@
         "description": "Antwort auf Anfrage",
         "direction": "NB [Verteiler] → LF [Berechtigt]",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 73
       },
       {
@@ -10129,7 +10129,7 @@
         "description": "Ablehnung Anfrage",
         "direction": "NB [Verteiler] → LF [Berechtigt]",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 52
       },
       {
@@ -10137,7 +10137,7 @@
         "description": "Nicht bila.rel. Anfrage an MSB ohne Abhängigkeiten",
         "direction": "NB [Verteiler] → MSB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 65
       },
       {
@@ -10145,23 +10145,23 @@
         "description": "Nicht bila.rel. Anfrage an MSB ohne Abhängigkeiten",
         "direction": "NB [Berechtigt] → MSB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
-        "lines_count": 89
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 98
       },
       {
         "pruefidentifikator": "44167",
         "description": "Antwort auf Anfrage",
         "direction": "MSB → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
-        "lines_count": 97
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 106
       },
       {
         "pruefidentifikator": "44168",
         "description": "Verpflichtungsanfrage / Aufforderung",
         "direction": "NB → gMSB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 307
       },
       {
@@ -10169,7 +10169,7 @@
         "description": "Bestätigung Verpflichtungsanfrage",
         "direction": "gMSB → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 298
       },
       {
@@ -10177,7 +10177,7 @@
         "description": "Ablehnung Verpflichtungsanfrage",
         "direction": "gMSB → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 54
       },
       {
@@ -10185,7 +10185,7 @@
         "description": "Änderung der Marktlokationsstruktur",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 52
       },
       {
@@ -10193,7 +10193,7 @@
         "description": "Antwort auf Änderung der Marktlokationsstruktur",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 60
       },
       {
@@ -10201,7 +10201,7 @@
         "description": "Anfrage der Marktlokationsstruktur",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 52
       },
       {
@@ -10209,7 +10209,7 @@
         "description": "Antwort auf Anfrage der Marktlokationsstruktur",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 60
       },
       {
@@ -10217,7 +10217,7 @@
         "description": "Ablehnung der Anfrage der Marktlokationsstruktur",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 52
       },
       {
@@ -10225,7 +10225,7 @@
         "description": "Ende MSB von NB",
         "direction": "NB → MSB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 48
       },
       {
@@ -10233,7 +10233,7 @@
         "description": "Anmeldung verb. MaLo",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 142
       },
       {
@@ -10241,7 +10241,7 @@
         "description": "Bestätigung Anmeldung verb. MaLo",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 154
       },
       {
@@ -10249,7 +10249,7 @@
         "description": "Ablehnung Anmeldung verb. MaLo",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 80
       },
       {
@@ -10257,7 +10257,7 @@
         "description": "Abmeldung",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 72
       },
       {
@@ -10265,7 +10265,7 @@
         "description": "Bestätigung Abmeldung",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 64
       },
       {
@@ -10273,7 +10273,7 @@
         "description": "Ablehnung Abmeldung",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 59
       },
       {
@@ -10281,7 +10281,7 @@
         "description": "Abmeldung / Beendigung der Zuordnung",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 71
       },
       {
@@ -10289,7 +10289,7 @@
         "description": "Bestätigung Abmeldung",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 58
       },
       {
@@ -10297,7 +10297,7 @@
         "description": "Ablehnung Abmeldung",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 53
       },
       {
@@ -10305,7 +10305,7 @@
         "description": "Anfrage zur Beendigung der Zuordnung",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 77
       },
       {
@@ -10313,7 +10313,7 @@
         "description": "Bestätigung Beendigung der Zuordnung",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 53
       },
       {
@@ -10321,7 +10321,7 @@
         "description": "Ablehnung Beendigung der Zuordnung",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 49
       },
       {
@@ -10329,7 +10329,7 @@
         "description": "Anmeldung / Zuordnung EOG",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 267
       },
       {
@@ -10337,7 +10337,7 @@
         "description": "Bestätigung EOG Anmeldung",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 155
       },
       {
@@ -10345,7 +10345,7 @@
         "description": "Ablehnung EOG Anmeldung",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 63
       },
       {
@@ -10353,7 +10353,7 @@
         "description": "Kündigung",
         "direction": "LFN → LFA",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 62
       },
       {
@@ -10361,7 +10361,7 @@
         "description": "Bestätigung Kündigung",
         "direction": "LFA → LFN",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 67
       },
       {
@@ -10369,7 +10369,7 @@
         "description": "Ablehnung Kündigung",
         "direction": "LFA → LFN",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 69
       },
       {
@@ -10377,7 +10377,7 @@
         "description": "Anfrage nach Stornierung",
         "direction": "MSCONS-Nachrichten können von verschiedenen Marktrollen gesendet und empfangen werden.",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 49
       },
       {
@@ -10385,7 +10385,7 @@
         "description": "Bestätigung Anfrage Stornierung",
         "direction": "zurück → den Absender",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 50
       },
       {
@@ -10393,7 +10393,7 @@
         "description": "Ablehnung Anfrage Stornierung",
         "direction": "zurück → den Absender",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 53
       },
       {
@@ -10401,15 +10401,15 @@
         "description": "Antwort auf GDA verb. MaLo",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 500
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 503
       },
       {
         "pruefidentifikator": "55036",
         "description": "Existierende Zuordnung",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 58
       },
       {
@@ -10417,7 +10417,7 @@
         "description": "Beendigung der Zuordnung",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 56
       },
       {
@@ -10425,7 +10425,7 @@
         "description": "Aufhebung einer zuk. Zuordnung",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 63
       },
       {
@@ -10433,7 +10433,7 @@
         "description": "Kündigung MSB",
         "direction": "MSBN → MSBA",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 80
       },
       {
@@ -10441,7 +10441,7 @@
         "description": "Bestätigung Kündigung MSB",
         "direction": "MSBA → MSBN",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 93
       },
       {
@@ -10449,7 +10449,7 @@
         "description": "Ablehnung Kündigung MSB",
         "direction": "MSBA → MSBN",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 66
       },
       {
@@ -10457,7 +10457,7 @@
         "description": "Anmeldung MSB",
         "direction": "MSB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 112
       },
       {
@@ -10465,15 +10465,15 @@
         "description": "Bestätigung Anmeldung MSB",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 828
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 831
       },
       {
         "pruefidentifikator": "55044",
         "description": "Ablehnung Anmeldung MSB",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 55
       },
       {
@@ -10481,7 +10481,7 @@
         "description": "Ende MSB",
         "direction": "MSB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 57
       },
       {
@@ -10489,7 +10489,7 @@
         "description": "Bestätigung Ende MSB",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 87
       },
       {
@@ -10497,7 +10497,7 @@
         "description": "Ablehnung Ende MSB",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 57
       },
       {
@@ -10505,15 +10505,15 @@
         "description": "Antwort auf GDA",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 624
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 627
       },
       {
         "pruefidentifikator": "55062",
         "description": "Aktivierung von ZP",
         "direction": "NB → BIKO, NB → LF, NB → NB, NB → ÜNB, ÜNB → BIKO, ÜNB → LF, ÜNB → NB, ÜNB → BKV, BIKO → BKV, BIKO → NB, BIKO → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 114
       },
       {
@@ -10521,7 +10521,7 @@
         "description": "Deaktivierung von ZP",
         "direction": "NB → BIKO, NB → LF, NB → NB, NB → ÜNB, ÜNB → BIKO, ÜNB → LF, ÜNB → NB, ÜNB → BKV, BIKO → BKV, BIKO → NB, BIKO → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 45
       },
       {
@@ -10529,7 +10529,7 @@
         "description": "Antwort",
         "direction": "BIKO → NB, BIKO → ÜNB, NB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 68
       },
       {
@@ -10537,7 +10537,7 @@
         "description": "Lieferantenclearingliste",
         "direction": "NB → LF, ÜNB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 181
       },
       {
@@ -10545,7 +10545,7 @@
         "description": "Korrekturliste zur Lieferantenclearingliste",
         "direction": "LF → NB, LF → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 199
       },
       {
@@ -10553,7 +10553,7 @@
         "description": "Bilanzkreiszuordnungsliste",
         "direction": "NB → BKV, ÜNB → BKV",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 100
       },
       {
@@ -10561,7 +10561,7 @@
         "description": "Clearingliste DZR",
         "direction": "BIKO → NB, BIKO → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 105
       },
       {
@@ -10569,7 +10569,7 @@
         "description": "Clearingliste BAS",
         "direction": "BIKO → BKV",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 157
       },
       {
@@ -10577,7 +10577,7 @@
         "description": "Aktivierung der Zuordnungsermächtigung",
         "direction": "BKV → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 64
       },
       {
@@ -10585,7 +10585,7 @@
         "description": "Deaktivierung der Zuordnungsermächtigung",
         "direction": "BKV → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 64
       },
       {
@@ -10593,7 +10593,7 @@
         "description": "Übermittlung der Profildefinitionen",
         "direction": "NB → LF, NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 201
       },
       {
@@ -10601,31 +10601,31 @@
         "description": "Stammdaten auf eine ORDERS",
         "direction": "NB → UBA",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 259
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 260
       },
       {
         "pruefidentifikator": "55075",
         "description": "Stammdaten aufgrund einer Änderung",
         "direction": "NB → UBA",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 269
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 270
       },
       {
         "pruefidentifikator": "55076",
         "description": "Antwort auf Stammdatenänderung",
         "direction": "UBA → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 277
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 278
       },
       {
         "pruefidentifikator": "55077",
         "description": "Anmeldung erz. MaLo",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 100
       },
       {
@@ -10633,7 +10633,7 @@
         "description": "Bestätigung Anmeldung erz. MaLo",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 161
       },
       {
@@ -10641,7 +10641,7 @@
         "description": "Ablehnung Anmeldung erz. MaLo",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 86
       },
       {
@@ -10649,15 +10649,15 @@
         "description": "Antwort auf GDA erz. MaLo",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 462
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 465
       },
       {
         "pruefidentifikator": "55109",
         "description": "Änderung Daten der MaLo",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 125
       },
       {
@@ -10665,7 +10665,7 @@
         "description": "Änderung Daten der MaLo",
         "direction": "LF → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 87
       },
       {
@@ -10673,7 +10673,7 @@
         "description": "Abr.-Daten BK-Abr. verb. Malo",
         "direction": "NB → LF, NBA → NBN",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 145
       },
       {
@@ -10681,7 +10681,7 @@
         "description": "Rückmeldung/Anfrage Daten der MaLo",
         "direction": "MSB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 100
       },
       {
@@ -10689,7 +10689,7 @@
         "description": "Rückmeldung/Anfrage Daten der MaLo",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 141
       },
       {
@@ -10697,7 +10697,7 @@
         "description": "Rückmeldung/Anfrage Abr.-Daten BK-Abr. verb. MaLo",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 160
       },
       {
@@ -10705,23 +10705,23 @@
         "description": "Verpflichtungsanfrage / Aufforderung",
         "direction": "NB → gMSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 853
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 856
       },
       {
         "pruefidentifikator": "55169",
         "description": "Bestätigung Verpflichtungsanfrage",
         "direction": "gMSB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 827
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 830
       },
       {
         "pruefidentifikator": "55170",
         "description": "Ablehnung Verpflichtungsanfrage",
         "direction": "gMSB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 54
       },
       {
@@ -10729,7 +10729,7 @@
         "description": "Änderung der Lokationsbündelstruktur",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 113
       },
       {
@@ -10737,7 +10737,7 @@
         "description": "Änderung der Lokationsbündelstruktur",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 113
       },
       {
@@ -10745,7 +10745,7 @@
         "description": "Rückmeldung/Anfrage Lokationsbündelstruktur",
         "direction": "MSB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 127
       },
       {
@@ -10753,7 +10753,7 @@
         "description": "Rückmeldung/Anfrage Lokationsbündelstruktur",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 127
       },
       {
@@ -10761,7 +10761,7 @@
         "description": "Antwort auf GDA (Strom an Gas)",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 84
       },
       {
@@ -10769,7 +10769,7 @@
         "description": "Bilanzierungsgebietsclearingliste",
         "direction": "ÜNB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 188
       },
       {
@@ -10777,7 +10777,7 @@
         "description": "Antwort auf Bilanzierungsgebietsclearingliste",
         "direction": "NB → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 288
       },
       {
@@ -10785,7 +10785,7 @@
         "description": "Aktivierung ZP tägliche AAÜZ",
         "direction": "NB (ANB) → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 73
       },
       {
@@ -10793,7 +10793,7 @@
         "description": "Deaktivierung tägliche AAÜZ",
         "direction": "NB (ANB) → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 45
       },
       {
@@ -10801,7 +10801,7 @@
         "description": "Aktivierung ZP LF-AASZR",
         "direction": "NB (ANB) → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 73
       },
       {
@@ -10809,7 +10809,7 @@
         "description": "Deaktivierung ZP LF-AASZR",
         "direction": "NB (ANB) → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 45
       },
       {
@@ -10817,7 +10817,7 @@
         "description": "LF-AACL",
         "direction": "NB (ANB) → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 103
       },
       {
@@ -10825,7 +10825,7 @@
         "description": "Korrekturliste LF-AACL",
         "direction": "LF → NB (ANB)",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 117
       },
       {
@@ -10833,7 +10833,7 @@
         "description": "Aktivierung ZP monatliche AAÜZ",
         "direction": "NB (ANB) → BIKO",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 77
       },
       {
@@ -10841,7 +10841,7 @@
         "description": "Antwort auf Aktivierung ZP",
         "direction": "BIKO → NB (ANB)",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 53
       },
       {
@@ -10849,7 +10849,7 @@
         "description": "Weiterleitung Aktivierung ZP",
         "direction": "BIKO → BKV (des LF)",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 77
       },
       {
@@ -10857,7 +10857,7 @@
         "description": "Deaktivierung ZP monatliche AAÜZ",
         "direction": "NB (ANB) → BIKO",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 45
       },
       {
@@ -10865,7 +10865,7 @@
         "description": "Antwort auf Deaktivierung ZP",
         "direction": "BIKO → NB (ANB)",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 53
       },
       {
@@ -10873,7 +10873,7 @@
         "description": "Weiterleitung Deaktivierung ZP",
         "direction": "BIKO → BKV (des LF)",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 45
       },
       {
@@ -10881,7 +10881,7 @@
         "description": "Aktivierung ZP monatliche AAÜZ",
         "direction": "NB (ANB) → BIKO",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 77
       },
       {
@@ -10889,7 +10889,7 @@
         "description": "Antwort auf Aktivierung ZP",
         "direction": "BIKO → NB (ANB)",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 53
       },
       {
@@ -10897,7 +10897,7 @@
         "description": "Weiterleitung Aktivierung ZP",
         "direction": "BIKO → BKV (des anfNB)",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 77
       },
       {
@@ -10905,7 +10905,7 @@
         "description": "Deaktivierung ZP monatliche AAÜZ",
         "direction": "NB (ANB) → BIKO",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 45
       },
       {
@@ -10913,7 +10913,7 @@
         "description": "Antwort auf Deaktivierung ZP",
         "direction": "BIKO → NB (ANB)",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 53
       },
       {
@@ -10921,7 +10921,7 @@
         "description": "Weiterleitung Deaktivierung ZP",
         "direction": "BIKO → BKV (des anfNB)",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 45
       },
       {
@@ -10929,7 +10929,7 @@
         "description": "Abr.-Daten NNA",
         "direction": "NB → LF, NBA → NBN",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 149
       },
       {
@@ -10937,7 +10937,7 @@
         "description": "Rückmeldung/Anfrage Abr.-Daten NNA",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 165
       },
       {
@@ -10945,7 +10945,7 @@
         "description": "DZÜ Liste",
         "direction": "ÜNB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 223
       },
       {
@@ -10953,7 +10953,7 @@
         "description": "Antwort auf DZÜ Liste",
         "direction": "NB → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 132
       },
       {
@@ -10961,7 +10961,7 @@
         "description": "Änderung Blindabr.-Daten der NeLo",
         "direction": "NB → LF, NBA → NBN",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 76
       },
       {
@@ -10969,7 +10969,7 @@
         "description": "Rückmeldung/Anfrage Blindabr.-Daten der NeLo",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 89
       },
       {
@@ -10977,7 +10977,7 @@
         "description": "Änderung Blindabr.-Daten der NeLo",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 66
       },
       {
@@ -10985,7 +10985,7 @@
         "description": "Rückmeldung/Anfrage Blindabr.-Daten der NeLo",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 79
       },
       {
@@ -10993,7 +10993,7 @@
         "description": "Zuordnung ZP der NGZ zur NZR",
         "direction": "NB → NB, NB → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 73
       },
       {
@@ -11001,7 +11001,7 @@
         "description": "Beendigung Zuordnung ZP der NGZ zur NZR",
         "direction": "NB → NB, NB → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 45
       },
       {
@@ -11009,7 +11009,7 @@
         "description": "Antwort",
         "direction": "NB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 61
       },
       {
@@ -11017,7 +11017,7 @@
         "description": "Anmeldung in Modell 2",
         "direction": "NB (LPB) → NB (VNB)",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 65
       },
       {
@@ -11025,7 +11025,7 @@
         "description": "Antwort auf Anmeldung",
         "direction": "NB (VNB) → NB (LPB)",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 99
       },
       {
@@ -11033,7 +11033,7 @@
         "description": "Beendigung der Zuordnung zur MaLo",
         "direction": "NB (VNB) → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 56
       },
       {
@@ -11041,7 +11041,7 @@
         "description": "Antwort auf Beendigung",
         "direction": "LF → NB (VNB)",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 64
       },
       {
@@ -11049,7 +11049,7 @@
         "description": "Abmeldung aus dem Modell 2",
         "direction": "NB (LPB) → NB (VNB)",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 59
       },
       {
@@ -11057,7 +11057,7 @@
         "description": "Antwort auf Abmeldung",
         "direction": "NB (VNB) → NB (LPB)",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 67
       },
       {
@@ -11065,7 +11065,7 @@
         "description": "Daten auf individuelle Bestellung",
         "direction": "MSB → NB, MSB → LF, MSB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 160
       },
       {
@@ -11073,7 +11073,7 @@
         "description": "Rückmeldung/Anfrage Daten der individuellen Bestellung",
         "direction": "NB → MSB, LF → MSB, MSB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 175
       },
       {
@@ -11081,7 +11081,7 @@
         "description": "Änderung MSB-Abr.-Daten der MaLo",
         "direction": "MSB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 77
       },
       {
@@ -11089,7 +11089,7 @@
         "description": "Rückmeldung/Anfrage MSB-Abr.-Daten der MaLo",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 90
       },
       {
@@ -11097,7 +11097,7 @@
         "description": "Anmeldung neue verb. MaLo",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 149
       },
       {
@@ -11105,7 +11105,7 @@
         "description": "Anmeldung neue erz. MaLo",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 150
       },
       {
@@ -11113,7 +11113,7 @@
         "description": "Bestätigung Anmeldung neue verb. MaLo",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 148
       },
       {
@@ -11121,7 +11121,7 @@
         "description": "Bestätigung Anmeldung neue erz. MaLo",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 160
       },
       {
@@ -11129,7 +11129,7 @@
         "description": "Ablehnung Anmeldung neue verb. MaLo",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 70
       },
       {
@@ -11137,7 +11137,7 @@
         "description": "Ablehnung Anmeldung neue erz. MaLo",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 70
       },
       {
@@ -11145,7 +11145,7 @@
         "description": "(Ankündigung) Zuordnung des LF zur erz. MaLo/ Tranche",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 176
       },
       {
@@ -11153,7 +11153,7 @@
         "description": "Bestätigung Zuordnung des LF zur erz. MaLo/ Tranche",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 100
       },
       {
@@ -11161,7 +11161,7 @@
         "description": "Ablehnung Zuordnung des LF zur erz. MaLo/ Tranche",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 58
       },
       {
@@ -11169,7 +11169,7 @@
         "description": "Beendigung der Zuordnung",
         "direction": "NB → MSB, NB → MSBZ",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 57
       },
       {
@@ -11177,7 +11177,7 @@
         "description": "Abr.-Daten BK-Abr. verb. MaLo",
         "direction": "NB → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 120
       },
       {
@@ -11185,7 +11185,7 @@
         "description": "Rückmeldung/Anfrage Abr.-Daten BK-Abr. verb. MaLo",
         "direction": "ÜNB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 132
       },
       {
@@ -11193,7 +11193,7 @@
         "description": "Änderung Daten der NeLo",
         "direction": "NB → LF, NBA → NBN",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 70
       },
       {
@@ -11201,7 +11201,7 @@
         "description": "Änderung Daten der MaLo",
         "direction": "NB → LF, NBA → NBN",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 210
       },
       {
@@ -11209,7 +11209,7 @@
         "description": "Änderung Daten der TR",
         "direction": "NB → LF, NBA → NBN",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 132
       },
       {
@@ -11217,7 +11217,7 @@
         "description": "Änderung Daten der SR",
         "direction": "NB → LF, NBA → NBN",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 70
       },
       {
@@ -11225,7 +11225,7 @@
         "description": "Änderung Daten der Tranche",
         "direction": "NB → LF, NBA → NBN",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 67
       },
       {
@@ -11233,7 +11233,7 @@
         "description": "Änderung Daten der MeLo",
         "direction": "NB → LF, NBA → NBN",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 78
       },
       {
@@ -11241,7 +11241,7 @@
         "description": "Rückmeldung/Anfrage Daten zur NeLo",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 83
       },
       {
@@ -11249,7 +11249,7 @@
         "description": "Rückmeldung/Anfrage Daten der MaLo",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 230
       },
       {
@@ -11257,7 +11257,7 @@
         "description": "Rückmeldung/Anfrage Daten der TR",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 145
       },
       {
@@ -11265,7 +11265,7 @@
         "description": "Rückmeldung/Anfrage Daten der SR",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 83
       },
       {
@@ -11273,7 +11273,7 @@
         "description": "Rückmeldung/Anfrage Daten der Tranche",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 80
       },
       {
@@ -11281,7 +11281,7 @@
         "description": "Rückmeldung/Anfrage Daten der MeLo",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 91
       },
       {
@@ -11289,7 +11289,7 @@
         "description": "Änderung Daten der NeLo",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 70
       },
       {
@@ -11297,7 +11297,7 @@
         "description": "Änderung Daten der MaLo",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 219
       },
       {
@@ -11305,7 +11305,7 @@
         "description": "Änderung Daten der TR",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 119
       },
       {
@@ -11313,7 +11313,7 @@
         "description": "Änderung Daten der SR",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 70
       },
       {
@@ -11321,7 +11321,7 @@
         "description": "Änderung Daten der MeLo",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 81
       },
       {
@@ -11329,7 +11329,7 @@
         "description": "Rückmeldung/Anfrage Daten zur NeLo",
         "direction": "MSB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 83
       },
       {
@@ -11337,7 +11337,7 @@
         "description": "Rückmeldung/Anfrage Daten der MaLo",
         "direction": "MSB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 239
       },
       {
@@ -11345,7 +11345,7 @@
         "description": "Rückmeldung/Anfrage Daten der TR",
         "direction": "MSB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 132
       },
       {
@@ -11353,7 +11353,7 @@
         "description": "Rückmeldung/Anfrage Daten der SR",
         "direction": "MSB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 83
       },
       {
@@ -11361,7 +11361,7 @@
         "description": "Rückmeldung/Anfrage Daten der MeLo",
         "direction": "MSB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 94
       },
       {
@@ -11369,7 +11369,7 @@
         "description": "Änderung Daten der NeLo",
         "direction": "MSB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 108
       },
       {
@@ -11377,7 +11377,7 @@
         "description": "Änderung Daten der MaLo",
         "direction": "MSB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 98
       },
       {
@@ -11385,7 +11385,7 @@
         "description": "Änderung Daten der SR",
         "direction": "MSB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 95
       },
       {
@@ -11393,7 +11393,7 @@
         "description": "Änderung Daten der Tranche",
         "direction": "MSB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 71
       },
       {
@@ -11401,15 +11401,15 @@
         "description": "Änderung Daten der MeLo",
         "direction": "MSB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 292
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 295
       },
       {
         "pruefidentifikator": "55644",
         "description": "Rückmeldung/Anfrage Daten der NeLo",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 123
       },
       {
@@ -11417,7 +11417,7 @@
         "description": "Rückmeldung/Anfrage Daten der MaLo",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 112
       },
       {
@@ -11425,7 +11425,7 @@
         "description": "Rückmeldung/Anfrage Daten der SR",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 109
       },
       {
@@ -11433,7 +11433,7 @@
         "description": "Rückmeldung/Anfrage Daten der Tranche",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 84
       },
       {
@@ -11441,15 +11441,15 @@
         "description": "Rückmeldung/Anfrage Daten der MeLo",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 316
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 319
       },
       {
         "pruefidentifikator": "55649",
         "description": "Änderung Daten der NeLo",
         "direction": "MSB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 108
       },
       {
@@ -11457,7 +11457,7 @@
         "description": "Änderung Daten der MaLo",
         "direction": "MSB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 98
       },
       {
@@ -11465,7 +11465,7 @@
         "description": "Änderung Daten der SR",
         "direction": "MSB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 95
       },
       {
@@ -11473,7 +11473,7 @@
         "description": "Änderung Daten der Tranche",
         "direction": "MSB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 71
       },
       {
@@ -11481,15 +11481,15 @@
         "description": "Änderung Daten der MeLo",
         "direction": "MSB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 186
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 189
       },
       {
         "pruefidentifikator": "55654",
         "description": "Rückmeldung/Anfrage Daten der NeLo",
         "direction": "LF → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 123
       },
       {
@@ -11497,7 +11497,7 @@
         "description": "Rückmeldung/Anfrage Daten der MaLo",
         "direction": "LF → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 112
       },
       {
@@ -11505,7 +11505,7 @@
         "description": "Rückmeldung/Anfrage Daten der SR",
         "direction": "LF → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 109
       },
       {
@@ -11513,7 +11513,7 @@
         "description": "Rückmeldung/Anfrage Daten der Tranche",
         "direction": "LF → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 84
       },
       {
@@ -11521,15 +11521,15 @@
         "description": "Rückmeldung/Anfrage Daten der MeLo",
         "direction": "LF → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 204
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 207
       },
       {
         "pruefidentifikator": "55659",
         "description": "Änderung Daten der NeLo",
         "direction": "MSB → weiteren MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 109
       },
       {
@@ -11537,7 +11537,7 @@
         "description": "Änderung Daten der MaLo",
         "direction": "MSB → weiteren MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 98
       },
       {
@@ -11545,7 +11545,7 @@
         "description": "Änderung Daten der SR",
         "direction": "MSB → weiteren MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 96
       },
       {
@@ -11553,7 +11553,7 @@
         "description": "Änderung Daten der Tranche",
         "direction": "MSB → weiteren MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 71
       },
       {
@@ -11561,15 +11561,15 @@
         "description": "Änderung Daten der MeLo",
         "direction": "MSB → weiteren MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 292
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 295
       },
       {
         "pruefidentifikator": "55664",
         "description": "Rückmeldung/Anfrage Daten der NeLo",
         "direction": "weiterer MSB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 124
       },
       {
@@ -11577,7 +11577,7 @@
         "description": "Rückmeldung/Anfrage Daten der MaLo",
         "direction": "weiteren MSB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 112
       },
       {
@@ -11585,7 +11585,7 @@
         "description": "Rückmeldung/Anfrage Daten der SR",
         "direction": "weiterer MSB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 110
       },
       {
@@ -11593,7 +11593,7 @@
         "description": "Rückmeldung/Anfrage Daten der Tranche",
         "direction": "weiteren MSB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 84
       },
       {
@@ -11601,15 +11601,15 @@
         "description": "Rückmeldung/Anfrage Daten der MeLo",
         "direction": "weiterer MSB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 320
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 323
       },
       {
         "pruefidentifikator": "55670",
         "description": "Stammdaten BK-Treue",
         "direction": "NB → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 110
       },
       {
@@ -11617,7 +11617,7 @@
         "description": "Rückmeldung auf Stammdaten BK-Treue",
         "direction": "ÜNB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 117
       },
       {
@@ -11625,7 +11625,7 @@
         "description": "Abr.-Daten BK-Abr. erz. Malo",
         "direction": "NB → LF, NBA → NBN",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 167
       },
       {
@@ -11633,7 +11633,7 @@
         "description": "Rückmeldung/Anfrage Abr.-Daten BK-Abr. erz. Malo",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 184
       },
       {
@@ -11641,7 +11641,7 @@
         "description": "Abr.-Daten BK-Abr. erz. Malo",
         "direction": "NB → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 122
       },
       {
@@ -11649,7 +11649,7 @@
         "description": "Rückmeldung/Anfrage Abr.-Daten BK-Abr. erz. Malo",
         "direction": "ÜNB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 134
       },
       {
@@ -11657,7 +11657,7 @@
         "description": "Änderung Daten der MaLo",
         "direction": "MSB → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 71
       },
       {
@@ -11665,7 +11665,7 @@
         "description": "Rückmeldung/Anfrage Daten der MaLo",
         "direction": "ÜNB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 84
       },
       {
@@ -11673,7 +11673,7 @@
         "description": "Änderung Daten der Tranche",
         "direction": "MSB → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 71
       },
       {
@@ -11681,7 +11681,7 @@
         "description": "Rückmeldung/Anfrage Daten der Tranche",
         "direction": "ÜNB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 84
       },
       {
@@ -11689,7 +11689,7 @@
         "description": "Änderung Daten der MaLo",
         "direction": "NB → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 67
       },
       {
@@ -11697,7 +11697,7 @@
         "description": "Rückmeldung/Anfrage Daten der MaLo",
         "direction": "ÜNB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 80
       },
       {
@@ -11705,7 +11705,7 @@
         "description": "Lokationsbündelstruktur und DB",
         "direction": "NBA → NBN",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 212
       },
       {
@@ -11713,7 +11713,7 @@
         "description": "Änderung Paket-ID der Malo",
         "direction": "NBA → LF, NBA → MSB, NBA → NBN, NBA → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 65
       },
       {
@@ -11721,7 +11721,7 @@
         "description": "Rückmeldung/Anfrage Paket-ID der Malo",
         "direction": "LF → NBA, MSB → NBA, ÜNB → NBA",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 79
       },
       {
@@ -11729,16 +11729,16 @@
         "description": "Änderung Daten der TR",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 68
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 67
       },
       {
         "pruefidentifikator": "55694",
         "description": "Rückmeldung/Anfrage Daten der TR",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 81
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 80
       }
     ]
   },
@@ -12415,8 +12415,8 @@
         "description": "Angebot Geräteübernahme",
         "direction": "MSBA → MSBN",
         "versionsnummer": "1.1a",
-        "veroeffentlichungsdatum": "2026-04-01",
-        "lines_count": 239
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 242
       }
     },
     "15002": {
@@ -12441,7 +12441,7 @@
         "description": "Angebot Abrechnung Messstellenbetrieb MSB",
         "direction": "MSB → LF",
         "versionsnummer": "1.1a",
-        "veroeffentlichungsdatum": "2026-04-01",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 93
       }
     },
@@ -12467,7 +12467,7 @@
         "description": "Angebot zur Anfrage von Werten",
         "direction": "MSB → ESA",
         "versionsnummer": "1.1a",
-        "veroeffentlichungsdatum": "2026-04-01",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 128
       }
     },
@@ -12493,7 +12493,7 @@
         "description": "Angebot einer Konfiguration",
         "direction": "MSB → NB, MSB → LF",
         "versionsnummer": "1.1a",
-        "veroeffentlichungsdatum": "2026-04-01",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 138
       }
     },
@@ -12519,7 +12519,7 @@
         "description": "Angebot Änderung Technik",
         "direction": "MSB → NB, MSB → LF",
         "versionsnummer": "1.1a",
-        "veroeffentlichungsdatum": "2026-04-01",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 129
       }
     },
@@ -12545,7 +12545,7 @@
         "description": "Bestellung Geräteübernahmeangebot",
         "direction": "MSBN → MSBA",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 79
       }
     },
@@ -12571,7 +12571,7 @@
         "description": "Weiterverpflichtung",
         "direction": "NB → MSBA",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 51
       }
     },
@@ -12615,7 +12615,7 @@
         "description": "Anforderung von Werten",
         "direction": "LF → MSB (Strom), LF → , NB → MSB (Strom), NB → , MSB → MSB (Strom), MSB → , NB → MSB (Gas)",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 57
       }
     },
@@ -12641,7 +12641,7 @@
         "description": "Bestellung Rechnungsabwicklung MSB über LF",
         "direction": "LF → MSB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 51
       }
     },
@@ -12667,7 +12667,7 @@
         "description": "Beendigung Rechnungsabwicklung MSB über LF",
         "direction": "LF → MSB, LF → , MSB → LF",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 54
       }
     },
@@ -12693,7 +12693,7 @@
         "description": "Bestellung von Werten",
         "direction": "ESA → MSB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 46
       }
     },
@@ -12719,7 +12719,7 @@
         "description": "Abbestellung von Werten",
         "direction": "ESA → MSB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 45
       }
     },
@@ -12745,7 +12745,7 @@
         "description": "Anzeige Gerätewechselabsicht",
         "direction": "MSBN → MSBA",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 66
       }
     },
@@ -12771,8 +12771,8 @@
         "description": "Bestellung Angebot Änderung Technik",
         "direction": "NB → MSB, LF → MSB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 110
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 114
       }
     },
     "17101": {
@@ -12797,7 +12797,7 @@
         "description": "Anfrage Stammdaten Marktlokation (Gas)",
         "direction": "LF → NB (Gas)",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 69
       }
     },
@@ -12823,7 +12823,7 @@
         "description": "Anfrage von Werten",
         "direction": "LF → MSB (Strom), LF → , LF → NB (Gas)",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 60
       }
     },
@@ -12849,7 +12849,7 @@
         "description": "Anforderung Brennwert / Zustandszahl",
         "direction": "LF → NB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 54
       }
     },
@@ -12875,7 +12875,7 @@
         "description": "Anfrage vom MSB Gas",
         "direction": "MSB (Gas) → NB (Strom)",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 60
       }
     },
@@ -12901,7 +12901,7 @@
         "description": "Anforderung Allokationsliste",
         "direction": "LF → NB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 42
       }
     },
@@ -12963,7 +12963,7 @@
         "description": "Reklamation von Werten",
         "direction": "LF → MSB (Strom), NB → MSB (Strom), ÜNB → MSB (Strom), MSB → MSB (Strom)",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 88
       }
     },
@@ -13007,7 +13007,7 @@
         "description": "Sperrauftrag",
         "direction": "LF → NB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 76
       }
     },
@@ -13033,7 +13033,7 @@
         "description": "Anfrage Sperrung",
         "direction": "NB → MSB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 72
       }
     },
@@ -13059,7 +13059,7 @@
         "description": "Entsperrauftrag",
         "direction": "LF → NB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 71
       }
     },
@@ -13085,7 +13085,7 @@
         "description": "Bestellung einer Konfigurationsänderung",
         "direction": "MSB → MSB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 77
       }
     },
@@ -13111,7 +13111,7 @@
         "description": "Bestellung Änderung Prognosegrundlage",
         "direction": "LF → NB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 54
       }
     },
@@ -13137,7 +13137,7 @@
         "description": "Bestellung Änderung",
         "direction": "NB → MSB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 126
       }
     },
@@ -13163,7 +13163,7 @@
         "description": "Reklamation einer Definition",
         "direction": "LF → NB, MSB → NB, MSB → LF, NB → LF",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 67
       }
     },
@@ -13189,7 +13189,7 @@
         "description": "Bestellung Änderung Zählzeitdefinition",
         "direction": "LF → NB, LF → MSB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 62
       }
     },
@@ -13251,7 +13251,7 @@
         "description": "Anfrage Stammdaten Messlokation (Gas)",
         "direction": "MSB → NB (Gas)",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 66
       }
     },
@@ -13277,7 +13277,7 @@
         "description": "Reklamation einer Konfiguration",
         "direction": "NB → MSB, LF → MSB, MSB → MSB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 137
       }
     },
@@ -13303,7 +13303,7 @@
         "description": "Bestellung Beendigung einer Konfiguration",
         "direction": "NB → MSB, LF → MSB, MSB → MSB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 47
       }
     },
@@ -13329,7 +13329,7 @@
         "description": "Bestellung einer Konfiguration",
         "direction": "NB → MSB, LF → MSB, MSB → MSB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 124
       }
     },
@@ -13355,7 +13355,7 @@
         "description": "Bestellung Angebot einer Konfiguration",
         "direction": "NB → MSB, LF → MSB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 39
       }
     },
@@ -13381,7 +13381,7 @@
         "description": "Anfrage Stammdaten (Strom)",
         "direction": "LF → NB, MSB → NB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 41
       }
     },
@@ -13407,7 +13407,7 @@
         "description": "Bestellung Änderung Abrechnungsdaten",
         "direction": "LF → NB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 70
       }
     },
@@ -13433,7 +13433,7 @@
         "description": "Einrichtung Konfiguration Zuordnung LF von NB",
         "direction": "NB → MSB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 158
       }
     },
@@ -13459,7 +13459,7 @@
         "description": "Einrichtung Konfiguration Zuordnung LF von MSB",
         "direction": "MSB → MSB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 101
       }
     },
@@ -13485,7 +13485,7 @@
         "description": "Anforder. normierter Profile und Profilscharen",
         "direction": "LF → NB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 47
       }
     },
@@ -13511,7 +13511,7 @@
         "description": "Anforder. Lieferantenclearingliste",
         "direction": "LF → NB, LF → ÜNB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 58
       }
     },
@@ -13537,7 +13537,7 @@
         "description": "Anforder. Bilanzkreiszuordnungsliste",
         "direction": "BKV → NB, BKV → ÜNB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 58
       }
     },
@@ -13563,7 +13563,7 @@
         "description": "Anforder. Clearingliste BAS",
         "direction": "BKV → BIKO",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 52
       }
     },
@@ -13589,7 +13589,7 @@
         "description": "Anforder. Clearingliste DZR",
         "direction": "NB → BIKO",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 52
       }
     },
@@ -13615,7 +13615,7 @@
         "description": "Anforderung Bilanzierungsgebiets clearingliste",
         "direction": "NB → ÜNB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 58
       }
     },
@@ -13641,7 +13641,7 @@
         "description": "Ab-/Bestellung BK-SZR auf Aggregationsebene RZ",
         "direction": "BKV → ÜNB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 49
       }
     },
@@ -13667,7 +13667,7 @@
         "description": "Anforderung Clearingliste ÜNB-DZR",
         "direction": "ÜNB → BIKO",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 52
       }
     },
@@ -13693,7 +13693,7 @@
         "description": "Anforderung Ausfallarbeit",
         "direction": "anfNB → ANB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 56
       }
     },
@@ -13719,7 +13719,7 @@
         "description": "Anforderung Lieferantenausfallarbeitsclearingliste",
         "direction": "LF → NB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 58
       }
     },
@@ -13745,7 +13745,7 @@
         "description": "Reklamation Profile bzw. Profilscharen",
         "direction": "LF → NB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 43
       }
     },
@@ -13771,7 +13771,7 @@
         "description": "Anforderung von Stammdaten bzw. Messwerten",
         "direction": "UBA → NB",
         "versionsnummer": "1.1b",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 51
       }
     },
@@ -17041,7 +17041,7 @@
         "description": "Anmeldung NN",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 207
       }
     },
@@ -17067,7 +17067,7 @@
         "description": "Bestätigung Anmeldung",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 420
       }
     },
@@ -17093,7 +17093,7 @@
         "description": "Ablehnung Anmeldung",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 80
       }
     },
@@ -17119,7 +17119,7 @@
         "description": "Abmeldung NN",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 66
       }
     },
@@ -17145,7 +17145,7 @@
         "description": "Bestätigung Abmeldung",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 72
       }
     },
@@ -17171,7 +17171,7 @@
         "description": "Ablehnung Abmeldung",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 63
       }
     },
@@ -17197,7 +17197,7 @@
         "description": "Abmeldung NN vom NB",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 55
       }
     },
@@ -17223,7 +17223,7 @@
         "description": "Bestätigung Abmeldung vom NB",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 60
       }
     },
@@ -17249,7 +17249,7 @@
         "description": "Ablehnung Abmeldung vom NB",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 55
       }
     },
@@ -17275,7 +17275,7 @@
         "description": "Abmeldeanfrage des NB",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 62
       }
     },
@@ -17301,7 +17301,7 @@
         "description": "Bestätigung Abmeldeanfrage",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 58
       }
     },
@@ -17327,7 +17327,7 @@
         "description": "Ablehnung Abmeldeanfrage",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 54
       }
     },
@@ -17353,7 +17353,7 @@
         "description": "Anmeldung EOG",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 452
       }
     },
@@ -17379,7 +17379,7 @@
         "description": "Bestätigung EOG Anmeldung",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 423
       }
     },
@@ -17405,7 +17405,7 @@
         "description": "Ablehnung EOG Anmeldung",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 68
       }
     },
@@ -17431,7 +17431,7 @@
         "description": "Kündigung beim alten Lieferanten",
         "direction": "LFN → LFA",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 85
       }
     },
@@ -17457,7 +17457,7 @@
         "description": "Bestätigung Kündigung",
         "direction": "LFA → LFN",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 85
       }
     },
@@ -17483,7 +17483,7 @@
         "description": "Ablehnung Kündigung",
         "direction": "LFA → LFN",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 73
       }
     },
@@ -17509,7 +17509,7 @@
         "description": "Bestandsliste zugeordnete Marktlokationenen",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 141
       }
     },
@@ -17535,7 +17535,7 @@
         "description": "Änderungsmeldung zur Bestandsliste",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 149
       }
     },
@@ -17561,7 +17561,7 @@
         "description": "Antwort auf Änderungsmeldung zur Bestandsliste",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 144
       }
     },
@@ -17587,7 +17587,7 @@
         "description": "Anfrage nach Stornierung",
         "direction": "MSCONS-Nachrichten können von verschiedenen Marktrollen gesendet und empfangen werden.",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 49
       }
     },
@@ -17613,7 +17613,7 @@
         "description": "Bestätigung Anfrage Stornierung",
         "direction": "zurück → den Absender",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 50
       }
     },
@@ -17639,7 +17639,7 @@
         "description": "Ablehnung Anfrage Stornierung",
         "direction": "zurück → den Absender",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 53
       }
     },
@@ -17665,7 +17665,7 @@
         "description": "Antwort auf die Geschäftsdatenanfrage",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 358
       }
     },
@@ -17691,7 +17691,7 @@
         "description": "Informationsmeldung über existierende Zuordnung",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 54
       }
     },
@@ -17717,7 +17717,7 @@
         "description": "Informationsmeldung zur Beendigung der Zuordnung",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 52
       }
     },
@@ -17743,7 +17743,7 @@
         "description": "Informationsmeldung zur Aufhebung einer zuk. Zuordnung",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 60
       }
     },
@@ -17769,7 +17769,7 @@
         "description": "Kündigung MSB",
         "direction": "MSBN → MSBA",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 76
       }
     },
@@ -17795,7 +17795,7 @@
         "description": "Bestätigung Kündigung MSB",
         "direction": "MSBA → MSBN",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 87
       }
     },
@@ -17821,7 +17821,7 @@
         "description": "Ablehnung Kündigung MSB",
         "direction": "MSBA → MSBN",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 66
       }
     },
@@ -17847,7 +17847,7 @@
         "description": "Anmeldung MSB",
         "direction": "MSB → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 100
       }
     },
@@ -17873,7 +17873,7 @@
         "description": "Bestätigung Anmeldung MSB",
         "direction": "NB → MSB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 294
       }
     },
@@ -17899,7 +17899,7 @@
         "description": "Ablehnung Anmeldung MSB",
         "direction": "NB → MSB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 54
       }
     },
@@ -17925,7 +17925,7 @@
         "description": "Ende MSB",
         "direction": "MSB → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 57
       }
     },
@@ -17951,7 +17951,7 @@
         "description": "Bestätigung Ende MSB",
         "direction": "NB → MSB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 65
       }
     },
@@ -17977,7 +17977,7 @@
         "description": "Ablehnung Ende MSB",
         "direction": "NB → MSB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 57
       }
     },
@@ -18003,7 +18003,7 @@
         "description": "Antwort auf die Geschäftsdatenanfrage",
         "direction": "NB → MSB (Strom bzw. Gas)",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 251
       }
     },
@@ -18029,7 +18029,7 @@
         "description": "Deklarationsliste",
         "direction": "NB → MGV",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 63
       }
     },
@@ -18055,7 +18055,7 @@
         "description": "Deklarationsliste",
         "direction": "MGV → BKV",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 69
       }
     },
@@ -18081,7 +18081,7 @@
         "description": "Stammdaten zur Messlokation",
         "direction": "NB → MSB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 66
       }
     },
@@ -18107,7 +18107,7 @@
         "description": "Aktualisierte Stammdaten zur Messlokation",
         "direction": "NB → MSB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 64
       }
     },
@@ -18133,7 +18133,7 @@
         "description": "Stammdaten zur Marktlokation",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 121
       }
     },
@@ -18159,7 +18159,7 @@
         "description": "Aktualisierte Stammdaten zur Marktlokation",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 119
       }
     },
@@ -18185,7 +18185,7 @@
         "description": "Ablehnung auf Stammdaten zur Marktlokation",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 59
       }
     },
@@ -18211,7 +18211,7 @@
         "description": "Nicht bila.rel. Änderung vom LF",
         "direction": "LF → NB [Berechtigter]",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 86
       }
     },
@@ -18255,7 +18255,7 @@
         "description": "",
         "direction": "NB [Berechtigter] → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 52
       }
     },
@@ -18281,7 +18281,7 @@
         "description": "Nicht bila.rel. Änderung vom NB",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 208
       }
     },
@@ -18307,8 +18307,8 @@
         "description": "Nicht bila.rel. Änderung vom NB",
         "direction": "NB → MSB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
-        "lines_count": 121
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 112
       }
     },
     "44115": {
@@ -18333,7 +18333,7 @@
         "description": "Antwort auf Änderung vom NB",
         "direction": "LF → NB, MSB → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 53
       }
     },
@@ -18359,7 +18359,7 @@
         "description": "Änderung vom MSB mit Abhängig keiten",
         "direction": "MSB → NB [Verteiler]",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 204
       }
     },
@@ -18385,7 +18385,7 @@
         "description": "Änderung vom MSB mit Abhängig keiten",
         "direction": "NB [Verteiler] → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 188
       }
     },
@@ -18411,7 +18411,7 @@
         "description": "Antwort auf Änderung vom MSB",
         "direction": "NB [Verteiler] → MSB, LF → NB [Verteiler]",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 53
       }
     },
@@ -18437,7 +18437,7 @@
         "description": "Bila.rel. Änderung vom LF",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 59
       }
     },
@@ -18463,7 +18463,7 @@
         "description": "Antwort auf Änderung vom LF",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 52
       }
     },
@@ -18489,7 +18489,7 @@
         "description": "Bila.rel. Änderung vom NB mit Abhängigkeiten",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 95
       }
     },
@@ -18515,7 +18515,7 @@
         "description": "Antwort auf Änderung vom NB",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 52
       }
     },
@@ -18595,7 +18595,7 @@
         "description": "Nicht bila.rel. Anfrage an LF",
         "direction": "NB [Berechtigt] → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 86
       }
     },
@@ -18621,7 +18621,7 @@
         "description": "Antwort auf Anfrage",
         "direction": "LF → NB [Berechtigt]",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 94
       }
     },
@@ -18647,7 +18647,7 @@
         "description": "Nicht bila.rel. Anfrage an NB",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 211
       }
     },
@@ -18673,8 +18673,8 @@
         "description": "Nicht bila.rel. Anfrage an NB",
         "direction": "MSB → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
-        "lines_count": 120
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 111
       }
     },
     "44142": {
@@ -18699,8 +18699,8 @@
         "description": "Antwort auf Anfrage",
         "direction": "NB → LF, NB → MSB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
-        "lines_count": 229
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 220
       }
     },
     "44143": {
@@ -18725,7 +18725,7 @@
         "description": "Anfrage an MSB mit Abhängigkeiten",
         "direction": "LF → NB [Verteiler]",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 188
       }
     },
@@ -18751,7 +18751,7 @@
         "description": "Antwort auf Anfrage",
         "direction": "NB [Verteiler] → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 196
       }
     },
@@ -18777,7 +18777,7 @@
         "description": "Ablehnung der Anfrage",
         "direction": "NB [Verteiler] → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 52
       }
     },
@@ -18803,7 +18803,7 @@
         "description": "Anfrage an MSB mit Abhängigkeiten",
         "direction": "NB [Verteiler] → MSB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 188
       }
     },
@@ -18829,7 +18829,7 @@
         "description": "Anfrage an MSB mit Abhängigkeiten",
         "direction": "NB [Berechtigt] → MSB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 204
       }
     },
@@ -18855,7 +18855,7 @@
         "description": "Antwort auf Anfrage",
         "direction": "MSB → NB [Verteiler], MSB → NB [Berechtigt]",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 212
       }
     },
@@ -18881,7 +18881,7 @@
         "description": "Bila.rel. Anfrage an LF",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 59
       }
     },
@@ -18907,7 +18907,7 @@
         "description": "Antwort auf Anfrage",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 67
       }
     },
@@ -18933,7 +18933,7 @@
         "description": "Ablehnung der Anfrage",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 52
       }
     },
@@ -18959,7 +18959,7 @@
         "description": "Bila.rel. Anfrage an NB mit Abhängigkeiten",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 95
       }
     },
@@ -18985,7 +18985,7 @@
         "description": "Antwort auf Anfrage",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 103
       }
     },
@@ -19011,8 +19011,8 @@
         "description": "Änderung vom MSB ohne Abhängigkeiten",
         "direction": "MSB → NB [Verteiler]",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
-        "lines_count": 89
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 98
       }
     },
     "44160": {
@@ -19037,7 +19037,7 @@
         "description": "Änderung vom MSB ohne Abhängigkeiten",
         "direction": "NB [Verteiler] → LF [Berechtigt]",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 65
       }
     },
@@ -19063,7 +19063,7 @@
         "description": "Antwort auf Änderung",
         "direction": "NB [Verteiler] → MSB, LF [Berechtigt] → NB [Verteiler]",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 53
       }
     },
@@ -19089,7 +19089,7 @@
         "description": "Anfrage an MSB ohne Abhängigkeiten",
         "direction": "LF [Berechtigt] → NB [Verteiler]",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 65
       }
     },
@@ -19115,7 +19115,7 @@
         "description": "Antwort auf Anfrage",
         "direction": "NB [Verteiler] → LF [Berechtigt]",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 73
       }
     },
@@ -19141,7 +19141,7 @@
         "description": "Ablehnung Anfrage",
         "direction": "NB [Verteiler] → LF [Berechtigt]",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 52
       }
     },
@@ -19167,7 +19167,7 @@
         "description": "Nicht bila.rel. Anfrage an MSB ohne Abhängigkeiten",
         "direction": "NB [Verteiler] → MSB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 65
       }
     },
@@ -19193,8 +19193,8 @@
         "description": "Nicht bila.rel. Anfrage an MSB ohne Abhängigkeiten",
         "direction": "NB [Berechtigt] → MSB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
-        "lines_count": 89
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 98
       }
     },
     "44167": {
@@ -19219,8 +19219,8 @@
         "description": "Antwort auf Anfrage",
         "direction": "MSB → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
-        "lines_count": 97
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 106
       }
     },
     "44168": {
@@ -19245,7 +19245,7 @@
         "description": "Verpflichtungsanfrage / Aufforderung",
         "direction": "NB → gMSB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 307
       }
     },
@@ -19271,7 +19271,7 @@
         "description": "Bestätigung Verpflichtungsanfrage",
         "direction": "gMSB → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 298
       }
     },
@@ -19297,7 +19297,7 @@
         "description": "Ablehnung Verpflichtungsanfrage",
         "direction": "gMSB → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 54
       }
     },
@@ -19341,7 +19341,7 @@
         "description": "Änderung der Marktlokationsstruktur",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 52
       }
     },
@@ -19367,7 +19367,7 @@
         "description": "Antwort auf Änderung der Marktlokationsstruktur",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 60
       }
     },
@@ -19393,7 +19393,7 @@
         "description": "Anfrage der Marktlokationsstruktur",
         "direction": "LF → NB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 52
       }
     },
@@ -19419,7 +19419,7 @@
         "description": "Antwort auf Anfrage der Marktlokationsstruktur",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 60
       }
     },
@@ -19445,7 +19445,7 @@
         "description": "Ablehnung der Anfrage der Marktlokationsstruktur",
         "direction": "NB → LF",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 52
       }
     },
@@ -19471,7 +19471,7 @@
         "description": "Anmeldung verb. MaLo",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 142
       }
     },
@@ -19497,7 +19497,7 @@
         "description": "Bestätigung Anmeldung verb. MaLo",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 154
       }
     },
@@ -19523,7 +19523,7 @@
         "description": "Ablehnung Anmeldung verb. MaLo",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 80
       }
     },
@@ -19549,7 +19549,7 @@
         "description": "Abmeldung",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 72
       }
     },
@@ -19575,7 +19575,7 @@
         "description": "Bestätigung Abmeldung",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 64
       }
     },
@@ -19601,7 +19601,7 @@
         "description": "Ablehnung Abmeldung",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 59
       }
     },
@@ -19627,7 +19627,7 @@
         "description": "Abmeldung / Beendigung der Zuordnung",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 71
       }
     },
@@ -19653,7 +19653,7 @@
         "description": "Bestätigung Abmeldung",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 58
       }
     },
@@ -19679,7 +19679,7 @@
         "description": "Ablehnung Abmeldung",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 53
       }
     },
@@ -19705,7 +19705,7 @@
         "description": "Anfrage zur Beendigung der Zuordnung",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 77
       }
     },
@@ -19731,7 +19731,7 @@
         "description": "Bestätigung Beendigung der Zuordnung",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 53
       }
     },
@@ -19757,7 +19757,7 @@
         "description": "Ablehnung Beendigung der Zuordnung",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 49
       }
     },
@@ -19783,7 +19783,7 @@
         "description": "Anmeldung / Zuordnung EOG",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 267
       }
     },
@@ -19809,7 +19809,7 @@
         "description": "Bestätigung EOG Anmeldung",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 155
       }
     },
@@ -19835,7 +19835,7 @@
         "description": "Ablehnung EOG Anmeldung",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 63
       }
     },
@@ -19861,7 +19861,7 @@
         "description": "Kündigung",
         "direction": "LFN → LFA",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 62
       }
     },
@@ -19887,7 +19887,7 @@
         "description": "Bestätigung Kündigung",
         "direction": "LFA → LFN",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 67
       }
     },
@@ -19913,7 +19913,7 @@
         "description": "Ablehnung Kündigung",
         "direction": "LFA → LFN",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 69
       }
     },
@@ -19939,7 +19939,7 @@
         "description": "Anfrage nach Stornierung",
         "direction": "MSCONS-Nachrichten können von verschiedenen Marktrollen gesendet und empfangen werden.",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 49
       }
     },
@@ -19965,7 +19965,7 @@
         "description": "Bestätigung Anfrage Stornierung",
         "direction": "zurück → den Absender",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 50
       }
     },
@@ -19991,7 +19991,7 @@
         "description": "Ablehnung Anfrage Stornierung",
         "direction": "zurück → den Absender",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 53
       }
     },
@@ -20017,8 +20017,8 @@
         "description": "Antwort auf GDA verb. MaLo",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 500
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 503
       }
     },
     "55036": {
@@ -20043,7 +20043,7 @@
         "description": "Existierende Zuordnung",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 58
       }
     },
@@ -20069,7 +20069,7 @@
         "description": "Beendigung der Zuordnung",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 56
       }
     },
@@ -20095,7 +20095,7 @@
         "description": "Aufhebung einer zuk. Zuordnung",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 63
       }
     },
@@ -20121,7 +20121,7 @@
         "description": "Kündigung MSB",
         "direction": "MSBN → MSBA",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 80
       }
     },
@@ -20147,7 +20147,7 @@
         "description": "Bestätigung Kündigung MSB",
         "direction": "MSBA → MSBN",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 93
       }
     },
@@ -20173,7 +20173,7 @@
         "description": "Ablehnung Kündigung MSB",
         "direction": "MSBA → MSBN",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 66
       }
     },
@@ -20199,7 +20199,7 @@
         "description": "Anmeldung MSB",
         "direction": "MSB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 112
       }
     },
@@ -20225,8 +20225,8 @@
         "description": "Bestätigung Anmeldung MSB",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 828
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 831
       }
     },
     "55044": {
@@ -20251,7 +20251,7 @@
         "description": "Ablehnung Anmeldung MSB",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 55
       }
     },
@@ -20277,7 +20277,7 @@
         "description": "Ende MSB",
         "direction": "MSB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 57
       }
     },
@@ -20303,7 +20303,7 @@
         "description": "Bestätigung Ende MSB",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 87
       }
     },
@@ -20329,7 +20329,7 @@
         "description": "Ablehnung Ende MSB",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 57
       }
     },
@@ -20355,8 +20355,8 @@
         "description": "Antwort auf GDA",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 624
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 627
       }
     },
     "55062": {
@@ -20381,7 +20381,7 @@
         "description": "Aktivierung von ZP",
         "direction": "NB → BIKO, NB → LF, NB → NB, NB → ÜNB, ÜNB → BIKO, ÜNB → LF, ÜNB → NB, ÜNB → BKV, BIKO → BKV, BIKO → NB, BIKO → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 114
       }
     },
@@ -20407,7 +20407,7 @@
         "description": "Deaktivierung von ZP",
         "direction": "NB → BIKO, NB → LF, NB → NB, NB → ÜNB, ÜNB → BIKO, ÜNB → LF, ÜNB → NB, ÜNB → BKV, BIKO → BKV, BIKO → NB, BIKO → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 45
       }
     },
@@ -20433,7 +20433,7 @@
         "description": "Antwort",
         "direction": "BIKO → NB, BIKO → ÜNB, NB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 68
       }
     },
@@ -20459,7 +20459,7 @@
         "description": "Lieferantenclearingliste",
         "direction": "NB → LF, ÜNB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 181
       }
     },
@@ -20485,7 +20485,7 @@
         "description": "Korrekturliste zur Lieferantenclearingliste",
         "direction": "LF → NB, LF → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 199
       }
     },
@@ -20511,7 +20511,7 @@
         "description": "Bilanzkreiszuordnungsliste",
         "direction": "NB → BKV, ÜNB → BKV",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 100
       }
     },
@@ -20537,7 +20537,7 @@
         "description": "Clearingliste DZR",
         "direction": "BIKO → NB, BIKO → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 105
       }
     },
@@ -20563,7 +20563,7 @@
         "description": "Clearingliste BAS",
         "direction": "BIKO → BKV",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 157
       }
     },
@@ -20589,7 +20589,7 @@
         "description": "Aktivierung der Zuordnungsermächtigung",
         "direction": "BKV → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 64
       }
     },
@@ -20615,7 +20615,7 @@
         "description": "Deaktivierung der Zuordnungsermächtigung",
         "direction": "BKV → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 64
       }
     },
@@ -20641,7 +20641,7 @@
         "description": "Übermittlung der Profildefinitionen",
         "direction": "NB → LF, NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 201
       }
     },
@@ -20667,8 +20667,8 @@
         "description": "Stammdaten auf eine ORDERS",
         "direction": "NB → UBA",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 259
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 260
       }
     },
     "55075": {
@@ -20693,8 +20693,8 @@
         "description": "Stammdaten aufgrund einer Änderung",
         "direction": "NB → UBA",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 269
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 270
       }
     },
     "55076": {
@@ -20719,8 +20719,8 @@
         "description": "Antwort auf Stammdatenänderung",
         "direction": "UBA → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 277
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 278
       }
     },
     "55077": {
@@ -20745,7 +20745,7 @@
         "description": "Anmeldung erz. MaLo",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 100
       }
     },
@@ -20771,7 +20771,7 @@
         "description": "Bestätigung Anmeldung erz. MaLo",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 161
       }
     },
@@ -20797,7 +20797,7 @@
         "description": "Ablehnung Anmeldung erz. MaLo",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 86
       }
     },
@@ -20823,8 +20823,8 @@
         "description": "Antwort auf GDA erz. MaLo",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 462
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 465
       }
     },
     "55109": {
@@ -20849,7 +20849,7 @@
         "description": "Änderung Daten der MaLo",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 125
       }
     },
@@ -20875,7 +20875,7 @@
         "description": "Änderung Daten der MaLo",
         "direction": "LF → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 87
       }
     },
@@ -20901,7 +20901,7 @@
         "description": "Abr.-Daten BK-Abr. verb. Malo",
         "direction": "NB → LF, NBA → NBN",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 145
       }
     },
@@ -20927,7 +20927,7 @@
         "description": "Rückmeldung/Anfrage Daten der MaLo",
         "direction": "MSB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 100
       }
     },
@@ -20953,7 +20953,7 @@
         "description": "Rückmeldung/Anfrage Daten der MaLo",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 141
       }
     },
@@ -20979,7 +20979,7 @@
         "description": "Rückmeldung/Anfrage Abr.-Daten BK-Abr. verb. MaLo",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 160
       }
     },
@@ -21005,8 +21005,8 @@
         "description": "Verpflichtungsanfrage / Aufforderung",
         "direction": "NB → gMSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 853
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 856
       }
     },
     "55169": {
@@ -21031,8 +21031,8 @@
         "description": "Bestätigung Verpflichtungsanfrage",
         "direction": "gMSB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 827
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 830
       }
     },
     "55170": {
@@ -21057,7 +21057,7 @@
         "description": "Ablehnung Verpflichtungsanfrage",
         "direction": "gMSB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 54
       }
     },
@@ -21083,7 +21083,7 @@
         "description": "Änderung der Lokationsbündelstruktur",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 113
       }
     },
@@ -21109,7 +21109,7 @@
         "description": "Änderung der Lokationsbündelstruktur",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 113
       }
     },
@@ -21135,7 +21135,7 @@
         "description": "Rückmeldung/Anfrage Lokationsbündelstruktur",
         "direction": "MSB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 127
       }
     },
@@ -21161,7 +21161,7 @@
         "description": "Rückmeldung/Anfrage Lokationsbündelstruktur",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 127
       }
     },
@@ -21187,7 +21187,7 @@
         "description": "Antwort auf GDA (Strom an Gas)",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 84
       }
     },
@@ -21213,7 +21213,7 @@
         "description": "Bilanzierungsgebietsclearingliste",
         "direction": "ÜNB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 188
       }
     },
@@ -21239,7 +21239,7 @@
         "description": "Antwort auf Bilanzierungsgebietsclearingliste",
         "direction": "NB → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 288
       }
     },
@@ -21265,7 +21265,7 @@
         "description": "Aktivierung ZP tägliche AAÜZ",
         "direction": "NB (ANB) → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 73
       }
     },
@@ -21291,7 +21291,7 @@
         "description": "Deaktivierung tägliche AAÜZ",
         "direction": "NB (ANB) → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 45
       }
     },
@@ -21317,7 +21317,7 @@
         "description": "Aktivierung ZP LF-AASZR",
         "direction": "NB (ANB) → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 73
       }
     },
@@ -21343,7 +21343,7 @@
         "description": "Deaktivierung ZP LF-AASZR",
         "direction": "NB (ANB) → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 45
       }
     },
@@ -21369,7 +21369,7 @@
         "description": "LF-AACL",
         "direction": "NB (ANB) → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 103
       }
     },
@@ -21395,7 +21395,7 @@
         "description": "Korrekturliste LF-AACL",
         "direction": "LF → NB (ANB)",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 117
       }
     },
@@ -21421,7 +21421,7 @@
         "description": "Aktivierung ZP monatliche AAÜZ",
         "direction": "NB (ANB) → BIKO",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 77
       }
     },
@@ -21447,7 +21447,7 @@
         "description": "Antwort auf Aktivierung ZP",
         "direction": "BIKO → NB (ANB)",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 53
       }
     },
@@ -21473,7 +21473,7 @@
         "description": "Weiterleitung Aktivierung ZP",
         "direction": "BIKO → BKV (des LF)",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 77
       }
     },
@@ -21499,7 +21499,7 @@
         "description": "Deaktivierung ZP monatliche AAÜZ",
         "direction": "NB (ANB) → BIKO",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 45
       }
     },
@@ -21525,7 +21525,7 @@
         "description": "Antwort auf Deaktivierung ZP",
         "direction": "BIKO → NB (ANB)",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 53
       }
     },
@@ -21551,7 +21551,7 @@
         "description": "Weiterleitung Deaktivierung ZP",
         "direction": "BIKO → BKV (des LF)",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 45
       }
     },
@@ -21577,7 +21577,7 @@
         "description": "Aktivierung ZP monatliche AAÜZ",
         "direction": "NB (ANB) → BIKO",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 77
       }
     },
@@ -21603,7 +21603,7 @@
         "description": "Antwort auf Aktivierung ZP",
         "direction": "BIKO → NB (ANB)",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 53
       }
     },
@@ -21629,7 +21629,7 @@
         "description": "Weiterleitung Aktivierung ZP",
         "direction": "BIKO → BKV (des anfNB)",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 77
       }
     },
@@ -21655,7 +21655,7 @@
         "description": "Deaktivierung ZP monatliche AAÜZ",
         "direction": "NB (ANB) → BIKO",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 45
       }
     },
@@ -21681,7 +21681,7 @@
         "description": "Antwort auf Deaktivierung ZP",
         "direction": "BIKO → NB (ANB)",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 53
       }
     },
@@ -21707,7 +21707,7 @@
         "description": "Weiterleitung Deaktivierung ZP",
         "direction": "BIKO → BKV (des anfNB)",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 45
       }
     },
@@ -21733,7 +21733,7 @@
         "description": "Abr.-Daten NNA",
         "direction": "NB → LF, NBA → NBN",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 149
       }
     },
@@ -21759,7 +21759,7 @@
         "description": "Rückmeldung/Anfrage Abr.-Daten NNA",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 165
       }
     },
@@ -21785,7 +21785,7 @@
         "description": "DZÜ Liste",
         "direction": "ÜNB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 223
       }
     },
@@ -21811,7 +21811,7 @@
         "description": "Antwort auf DZÜ Liste",
         "direction": "NB → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 132
       }
     },
@@ -21837,7 +21837,7 @@
         "description": "Änderung Blindabr.-Daten der NeLo",
         "direction": "NB → LF, NBA → NBN",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 76
       }
     },
@@ -21863,7 +21863,7 @@
         "description": "Rückmeldung/Anfrage Blindabr.-Daten der NeLo",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 89
       }
     },
@@ -21889,7 +21889,7 @@
         "description": "Änderung Blindabr.-Daten der NeLo",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 66
       }
     },
@@ -21915,7 +21915,7 @@
         "description": "Rückmeldung/Anfrage Blindabr.-Daten der NeLo",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 79
       }
     },
@@ -21941,7 +21941,7 @@
         "description": "Zuordnung ZP der NGZ zur NZR",
         "direction": "NB → NB, NB → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 73
       }
     },
@@ -21967,7 +21967,7 @@
         "description": "Beendigung Zuordnung ZP der NGZ zur NZR",
         "direction": "NB → NB, NB → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 45
       }
     },
@@ -21993,7 +21993,7 @@
         "description": "Antwort",
         "direction": "NB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 61
       }
     },
@@ -22019,7 +22019,7 @@
         "description": "Anmeldung in Modell 2",
         "direction": "NB (LPB) → NB (VNB)",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 65
       }
     },
@@ -22045,7 +22045,7 @@
         "description": "Antwort auf Anmeldung",
         "direction": "NB (VNB) → NB (LPB)",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 99
       }
     },
@@ -22071,7 +22071,7 @@
         "description": "Beendigung der Zuordnung zur MaLo",
         "direction": "NB (VNB) → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 56
       }
     },
@@ -22097,7 +22097,7 @@
         "description": "Antwort auf Beendigung",
         "direction": "LF → NB (VNB)",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 64
       }
     },
@@ -22123,7 +22123,7 @@
         "description": "Abmeldung aus dem Modell 2",
         "direction": "NB (LPB) → NB (VNB)",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 59
       }
     },
@@ -22149,7 +22149,7 @@
         "description": "Antwort auf Abmeldung",
         "direction": "NB (VNB) → NB (LPB)",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 67
       }
     },
@@ -22175,7 +22175,7 @@
         "description": "Daten auf individuelle Bestellung",
         "direction": "MSB → NB, MSB → LF, MSB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 160
       }
     },
@@ -22201,7 +22201,7 @@
         "description": "Rückmeldung/Anfrage Daten der individuellen Bestellung",
         "direction": "NB → MSB, LF → MSB, MSB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 175
       }
     },
@@ -22227,7 +22227,7 @@
         "description": "Änderung MSB-Abr.-Daten der MaLo",
         "direction": "MSB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 77
       }
     },
@@ -22253,7 +22253,7 @@
         "description": "Rückmeldung/Anfrage MSB-Abr.-Daten der MaLo",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 90
       }
     },
@@ -22279,7 +22279,7 @@
         "description": "Anmeldung neue verb. MaLo",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 149
       }
     },
@@ -22305,7 +22305,7 @@
         "description": "Anmeldung neue erz. MaLo",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 150
       }
     },
@@ -22331,7 +22331,7 @@
         "description": "Bestätigung Anmeldung neue verb. MaLo",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 148
       }
     },
@@ -22357,7 +22357,7 @@
         "description": "Bestätigung Anmeldung neue erz. MaLo",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 160
       }
     },
@@ -22383,7 +22383,7 @@
         "description": "Ablehnung Anmeldung neue verb. MaLo",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 70
       }
     },
@@ -22409,7 +22409,7 @@
         "description": "Ablehnung Anmeldung neue erz. MaLo",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 70
       }
     },
@@ -22435,7 +22435,7 @@
         "description": "(Ankündigung) Zuordnung des LF zur erz. MaLo/ Tranche",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 176
       }
     },
@@ -22461,7 +22461,7 @@
         "description": "Bestätigung Zuordnung des LF zur erz. MaLo/ Tranche",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 100
       }
     },
@@ -22487,7 +22487,7 @@
         "description": "Ablehnung Zuordnung des LF zur erz. MaLo/ Tranche",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 58
       }
     },
@@ -22513,7 +22513,7 @@
         "description": "Beendigung der Zuordnung",
         "direction": "NB → MSB, NB → MSBZ",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 57
       }
     },
@@ -22539,7 +22539,7 @@
         "description": "Abr.-Daten BK-Abr. verb. MaLo",
         "direction": "NB → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 120
       }
     },
@@ -22565,7 +22565,7 @@
         "description": "Rückmeldung/Anfrage Abr.-Daten BK-Abr. verb. MaLo",
         "direction": "ÜNB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 132
       }
     },
@@ -22591,7 +22591,7 @@
         "description": "Änderung Daten der NeLo",
         "direction": "NB → LF, NBA → NBN",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 70
       }
     },
@@ -22617,7 +22617,7 @@
         "description": "Änderung Daten der MaLo",
         "direction": "NB → LF, NBA → NBN",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 210
       }
     },
@@ -22643,7 +22643,7 @@
         "description": "Änderung Daten der TR",
         "direction": "NB → LF, NBA → NBN",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 132
       }
     },
@@ -22669,7 +22669,7 @@
         "description": "Änderung Daten der SR",
         "direction": "NB → LF, NBA → NBN",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 70
       }
     },
@@ -22695,7 +22695,7 @@
         "description": "Änderung Daten der Tranche",
         "direction": "NB → LF, NBA → NBN",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 67
       }
     },
@@ -22721,7 +22721,7 @@
         "description": "Änderung Daten der MeLo",
         "direction": "NB → LF, NBA → NBN",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 78
       }
     },
@@ -22747,7 +22747,7 @@
         "description": "Rückmeldung/Anfrage Daten zur NeLo",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 83
       }
     },
@@ -22773,7 +22773,7 @@
         "description": "Rückmeldung/Anfrage Daten der MaLo",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 230
       }
     },
@@ -22799,7 +22799,7 @@
         "description": "Rückmeldung/Anfrage Daten der TR",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 145
       }
     },
@@ -22825,7 +22825,7 @@
         "description": "Rückmeldung/Anfrage Daten der SR",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 83
       }
     },
@@ -22851,7 +22851,7 @@
         "description": "Rückmeldung/Anfrage Daten der Tranche",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 80
       }
     },
@@ -22877,7 +22877,7 @@
         "description": "Rückmeldung/Anfrage Daten der MeLo",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 91
       }
     },
@@ -22903,7 +22903,7 @@
         "description": "Änderung Daten der NeLo",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 70
       }
     },
@@ -22929,7 +22929,7 @@
         "description": "Änderung Daten der MaLo",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 219
       }
     },
@@ -22955,7 +22955,7 @@
         "description": "Änderung Daten der TR",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 119
       }
     },
@@ -22981,7 +22981,7 @@
         "description": "Änderung Daten der SR",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 70
       }
     },
@@ -23007,7 +23007,7 @@
         "description": "Änderung Daten der MeLo",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 81
       }
     },
@@ -23033,7 +23033,7 @@
         "description": "Rückmeldung/Anfrage Daten zur NeLo",
         "direction": "MSB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 83
       }
     },
@@ -23059,7 +23059,7 @@
         "description": "Rückmeldung/Anfrage Daten der MaLo",
         "direction": "MSB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 239
       }
     },
@@ -23085,7 +23085,7 @@
         "description": "Rückmeldung/Anfrage Daten der TR",
         "direction": "MSB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 132
       }
     },
@@ -23111,7 +23111,7 @@
         "description": "Rückmeldung/Anfrage Daten der SR",
         "direction": "MSB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 83
       }
     },
@@ -23137,7 +23137,7 @@
         "description": "Rückmeldung/Anfrage Daten der MeLo",
         "direction": "MSB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 94
       }
     },
@@ -23163,7 +23163,7 @@
         "description": "Änderung Daten der NeLo",
         "direction": "MSB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 108
       }
     },
@@ -23189,7 +23189,7 @@
         "description": "Änderung Daten der MaLo",
         "direction": "MSB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 98
       }
     },
@@ -23215,7 +23215,7 @@
         "description": "Änderung Daten der SR",
         "direction": "MSB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 95
       }
     },
@@ -23241,7 +23241,7 @@
         "description": "Änderung Daten der Tranche",
         "direction": "MSB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 71
       }
     },
@@ -23267,8 +23267,8 @@
         "description": "Änderung Daten der MeLo",
         "direction": "MSB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 292
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 295
       }
     },
     "55644": {
@@ -23293,7 +23293,7 @@
         "description": "Rückmeldung/Anfrage Daten der NeLo",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 123
       }
     },
@@ -23319,7 +23319,7 @@
         "description": "Rückmeldung/Anfrage Daten der MaLo",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 112
       }
     },
@@ -23345,7 +23345,7 @@
         "description": "Rückmeldung/Anfrage Daten der SR",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 109
       }
     },
@@ -23371,7 +23371,7 @@
         "description": "Rückmeldung/Anfrage Daten der Tranche",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 84
       }
     },
@@ -23397,8 +23397,8 @@
         "description": "Rückmeldung/Anfrage Daten der MeLo",
         "direction": "NB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 316
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 319
       }
     },
     "55649": {
@@ -23423,7 +23423,7 @@
         "description": "Änderung Daten der NeLo",
         "direction": "MSB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 108
       }
     },
@@ -23449,7 +23449,7 @@
         "description": "Änderung Daten der MaLo",
         "direction": "MSB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 98
       }
     },
@@ -23475,7 +23475,7 @@
         "description": "Änderung Daten der SR",
         "direction": "MSB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 95
       }
     },
@@ -23501,7 +23501,7 @@
         "description": "Änderung Daten der Tranche",
         "direction": "MSB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 71
       }
     },
@@ -23527,8 +23527,8 @@
         "description": "Änderung Daten der MeLo",
         "direction": "MSB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 186
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 189
       }
     },
     "55654": {
@@ -23553,7 +23553,7 @@
         "description": "Rückmeldung/Anfrage Daten der NeLo",
         "direction": "LF → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 123
       }
     },
@@ -23579,7 +23579,7 @@
         "description": "Rückmeldung/Anfrage Daten der MaLo",
         "direction": "LF → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 112
       }
     },
@@ -23605,7 +23605,7 @@
         "description": "Rückmeldung/Anfrage Daten der SR",
         "direction": "LF → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 109
       }
     },
@@ -23631,7 +23631,7 @@
         "description": "Rückmeldung/Anfrage Daten der Tranche",
         "direction": "LF → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 84
       }
     },
@@ -23657,8 +23657,8 @@
         "description": "Rückmeldung/Anfrage Daten der MeLo",
         "direction": "LF → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 204
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 207
       }
     },
     "55659": {
@@ -23683,7 +23683,7 @@
         "description": "Änderung Daten der NeLo",
         "direction": "MSB → weiteren MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 109
       }
     },
@@ -23709,7 +23709,7 @@
         "description": "Änderung Daten der MaLo",
         "direction": "MSB → weiteren MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 98
       }
     },
@@ -23735,7 +23735,7 @@
         "description": "Änderung Daten der SR",
         "direction": "MSB → weiteren MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 96
       }
     },
@@ -23761,7 +23761,7 @@
         "description": "Änderung Daten der Tranche",
         "direction": "MSB → weiteren MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 71
       }
     },
@@ -23787,8 +23787,8 @@
         "description": "Änderung Daten der MeLo",
         "direction": "MSB → weiteren MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 292
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 295
       }
     },
     "55664": {
@@ -23813,7 +23813,7 @@
         "description": "Rückmeldung/Anfrage Daten der NeLo",
         "direction": "weiterer MSB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 124
       }
     },
@@ -23839,7 +23839,7 @@
         "description": "Rückmeldung/Anfrage Daten der MaLo",
         "direction": "weiteren MSB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 112
       }
     },
@@ -23865,7 +23865,7 @@
         "description": "Rückmeldung/Anfrage Daten der SR",
         "direction": "weiterer MSB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 110
       }
     },
@@ -23891,7 +23891,7 @@
         "description": "Rückmeldung/Anfrage Daten der Tranche",
         "direction": "weiteren MSB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 84
       }
     },
@@ -23917,8 +23917,8 @@
         "description": "Rückmeldung/Anfrage Daten der MeLo",
         "direction": "weiterer MSB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 320
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 323
       }
     },
     "55670": {
@@ -23943,7 +23943,7 @@
         "description": "Stammdaten BK-Treue",
         "direction": "NB → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 110
       }
     },
@@ -23969,7 +23969,7 @@
         "description": "Rückmeldung auf Stammdaten BK-Treue",
         "direction": "ÜNB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 117
       }
     },
@@ -23995,7 +23995,7 @@
         "description": "Abr.-Daten BK-Abr. erz. Malo",
         "direction": "NB → LF, NBA → NBN",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 167
       }
     },
@@ -24021,7 +24021,7 @@
         "description": "Rückmeldung/Anfrage Abr.-Daten BK-Abr. erz. Malo",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 184
       }
     },
@@ -24047,7 +24047,7 @@
         "description": "Abr.-Daten BK-Abr. erz. Malo",
         "direction": "NB → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 122
       }
     },
@@ -24073,7 +24073,7 @@
         "description": "Rückmeldung/Anfrage Abr.-Daten BK-Abr. erz. Malo",
         "direction": "ÜNB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 134
       }
     },
@@ -24099,7 +24099,7 @@
         "description": "Änderung Daten der MaLo",
         "direction": "MSB → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 71
       }
     },
@@ -24125,7 +24125,7 @@
         "description": "Rückmeldung/Anfrage Daten der MaLo",
         "direction": "ÜNB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 84
       }
     },
@@ -24151,7 +24151,7 @@
         "description": "Änderung Daten der Tranche",
         "direction": "MSB → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 71
       }
     },
@@ -24177,7 +24177,7 @@
         "description": "Rückmeldung/Anfrage Daten der Tranche",
         "direction": "ÜNB → MSB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 84
       }
     },
@@ -24203,7 +24203,7 @@
         "description": "Änderung Daten der MaLo",
         "direction": "NB → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 67
       }
     },
@@ -24229,7 +24229,7 @@
         "description": "Rückmeldung/Anfrage Daten der MaLo",
         "direction": "ÜNB → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 80
       }
     },
@@ -24255,7 +24255,7 @@
         "description": "Lokationsbündelstruktur und DB",
         "direction": "NBA → NBN",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 212
       }
     },
@@ -24281,7 +24281,7 @@
         "description": "Änderung Paket-ID der Malo",
         "direction": "NBA → LF, NBA → MSB, NBA → NBN, NBA → ÜNB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 65
       }
     },
@@ -24307,7 +24307,7 @@
         "description": "Rückmeldung/Anfrage Paket-ID der Malo",
         "direction": "LF → NBA, MSB → NBA, ÜNB → NBA",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 79
       }
     },
@@ -24443,7 +24443,7 @@
         "description": "Ende MSB von NB",
         "direction": "NB → MSB",
         "versionsnummer": "1.2",
-        "veroeffentlichungsdatum": "2026-08-06",
+        "veroeffentlichungsdatum": "2026-11-19",
         "lines_count": 48
       }
     },
@@ -24453,8 +24453,8 @@
         "description": "Änderung Daten der TR",
         "direction": "LF → NB",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 68
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 67
       }
     },
     "55694": {
@@ -24463,8 +24463,8 @@
         "description": "Rückmeldung/Anfrage Daten der TR",
         "direction": "NB → LF",
         "versionsnummer": "2.2",
-        "veroeffentlichungsdatum": "2026-06-29",
-        "lines_count": 81
+        "veroeffentlichungsdatum": "2026-11-19",
+        "lines_count": 80
       }
     }
   }
